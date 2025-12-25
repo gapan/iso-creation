@@ -155,6 +155,7 @@ lm_sensors
 lndir
 logrotate
 lrzip
+lsb-release
 lsof
 lsscsi
 lvm2
