@@ -30,6 +30,11 @@ cp README.iso iso/README
 
 if [ $arch == "x86_64" ]; then
 	cp -r efi/EFI iso/
+
+	if [ `ls flatpak/flatpak-repo-*-x86_64-*.tbr | wc -l` -gt 0 ];
+		mkdir -p iso/flatpak
+		mv flatpak/flatpak-repo-*-x86_64-*.tbr iso/flatpak/
+	fi
 fi
 
 if [ $edition == "none" ]; then
