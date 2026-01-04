@@ -68,6 +68,11 @@ fi
 "`gettext "Preparing to configure your new Linux system..."`" 0 0
 sleep 3
 
+# Run geninitrd if the generic kernel is installed
+if [ -h $T_PX/boot/vmlinuz-generic]; then
+  chroot $T_PX geninitrd
+fi
+
 # Let user choose Grub or Lilo Boot Loader only if both are installed 
 if [ -x $T_PX/sbin/liloconfig ] && [ -x $T_PX/sbin/grubconfig ]; then
  dialog --title "`gettext "Boot Loader"`" \
