@@ -2,7 +2,7 @@
 export TEXTDOMAIN=salix-installer
 . gettext.sh
 TMP=/var/log/setup/tmp
-T_PX="`cat $TMP/SeTT_PX`"
+T_PX="$(cat $TMP/SeTT_PX 2> /dev/null)"
 if [ ! -d $TMP ]; then
   mkdir -p $TMP
 fi
@@ -22,35 +22,54 @@ touch $TMP/SeTefipartitions
 # a GUID of C12A7328-F81F-11D2-BA4B-00A0C93EC93B for a GPT disk layout.
 # In case of a MBR disk layout instead, an ESP should have an OS type of
 # 0xEF. lsblk writes these values in the same field: PARTTYPE.
+#
+# The EFI partition of the Salix installer itself (labeled SALIXEFI) is
+# filtered out, so that it isn't added to /etc/fstab when installing from
+# a USB stick.
 ESPGUID=C12A7328-F81F-11D2-BA4B-00A0C93EC93B
 OSTYPE=0xEF
-lsblk -l -o parttype,name | \
-grep -i -F -e "$ESPGUID" -e "$OSTYPE" | \
-sed "s,[^ ]*[ ]*,/dev/," > $TMP/SeTefipartitions
+lsblk -Ml -o name,parttype,label | \
+grep -v 'SALIXEFI$' | \
+grep -iFe "$ESPGUID" -e "$OSTYPE" | \
+sed "s|^|/dev/|" | \
+cut -f 1 -d ' ' > $TMP/SeTefipartitions
 
-if [ ! -s $TMP/SeTefipartitions ]; then # No EFI partitions
+# Without an EFI System Partition, GRUB can't be installed:
+if [ ! -s $TMP/SeTefipartitions ]; then
   rm -f $TMP/SeTefipartitions
-  exit
+  dialog --title "`gettext "NO EFI SYSTEM PARTITION FOUND"`" \
+  --msgbox "`gettext "No EFI System Partition could be found, so the boot loader \
+cannot be installed. An EFI System Partition is a FAT formatted partition \
+with the partition type set to 'EFI System'. Create one using cfdisk, \
+gdisk or parted, and then run setup again."`" 10 68
+  exit 1
 fi
 
-# Initially, we will just take the first EFI partition found, which
-# will probably be on /dev/sda:
+# Sort /dev/s* last. Could be a USB stick or an optical disc.
+cat $TMP/SeTefipartitions | sort | grep -v "^/dev/s" > $TMP/SeTefipartitions-sort
+cat $TMP/SeTefipartitions | sort | grep "^/dev/s" >> $TMP/SeTefipartitions-sort
+mv $TMP/SeTefipartitions-sort $TMP/SeTefipartitions
+
+# Initially, we will just take the first EFI partition found:
 PREFERRED_EFI_PARTITION="$(cat $TMP/SeTefipartitions | head -n 1)"
 
 # But we will also test to see if there is an EFI partition on the same
 # device as the root partition, and if so, prefer that:
 if [ -r $TMP/SeTrootdev ]; then
-  if grep -q "$(cat $TMP/SeTrootdev | cut -b 1-8)" $TMP/SeTefipartitions ; then
-    PREFERRED_EFI_PARTITION="$(grep "$(cat $TMP/SeTrootdev | cut -b 1-8)" $TMP/SeTefipartitions | head -n 1)"
+  DEVLEN=8
+  grep -q -e nvme -e mmcblk $TMP/SeTrootdev && DEVLEN=12
+  PARENT_DEVICE="$(cat $TMP/SeTrootdev | cut -b 1-${DEVLEN})"
+  if grep -q "$PARENT_DEVICE" $TMP/SeTefipartitions ; then
+    PREFERRED_EFI_PARTITION="$(grep "$PARENT_DEVICE" $TMP/SeTefipartitions | head -n 1)"
   fi
 fi
 
 # This file is no longer needed:
 rm -f $TMP/SeTefipartitions
 
-# See if EFI partition is formatted.  If not, offer to format it:
+# See if EFI partition is formatted as FAT. If not, offer to format it:
 EFITMPMOUNT=$(mktemp -d)
-if ! mount $PREFERRED_EFI_PARTITION $EFITMPMOUNT 1> /dev/null 2> /dev/null ; then
+if ! mount -t vfat $PREFERRED_EFI_PARTITION $EFITMPMOUNT 1> /dev/null 2> /dev/null ; then
   # It didn't mount, so it must not be formatted:
   dialog --title "`eval_gettext "FORMAT EFI PARTITION \\\${PREFERRED_EFI_PARTITION}?"`" \
   --yesno "`eval_gettext "An EFI System Partition was found on \\\${PREFERRED_EFI_PARTITION}, \
@@ -65,13 +84,17 @@ but it has not yet been formatted.  Would you like to format this partition?"`" 
   "`eval_gettext "Formatting EFI System Partition \\\${PREFERRED_EFI_PARTITION} as FAT32."`" 3 80
   mkfs.vfat -F 32 -s 2 ${PREFERRED_EFI_PARTITION} 1> /dev/null 2> /dev/null
   sleep 1
-  mount ${PREFERRED_EFI_PARTITION} $EFITMPMOUNT 1> /dev/null 2> /dev/null
+  mount -t vfat ${PREFERRED_EFI_PARTITION} $EFITMPMOUNT 1> /dev/null 2> /dev/null
 fi
 if [ ! -d $EFITMPMOUNT/EFI -a ! -d $EFITMPMOUNT/efi ]; then
   mkdir $EFITMPMOUNT/EFI 1> /dev/null 2> /dev/null
 fi
 umount $PREFERRED_EFI_PARTITION 1> /dev/null 2> /dev/null
 rmdir $EFITMPMOUNT
+
+# Fix any differences between the boot sector and its backup, which may
+# otherwise cause warnings to fly by quickly below a dialog box:
+fsck -yf ${PREFERRED_EFI_PARTITION} > /dev/null 2>&1
 
 # Mount the partition on ${T_PX}/boot/efi:
 if [ ! -d ${T_PX}/boot/efi ]; then
@@ -82,7 +105,7 @@ mount ${PREFERRED_EFI_PARTITION} ${T_PX}/boot/efi 1> /dev/null 2> /dev/null
 # Add the EFI System Partition to /etc/fstab:
 printf "%-16s %-16s %-11s %-16s %-3s %s\n" "$PREFERRED_EFI_PARTITION" "/boot/efi" "vfat" "defaults" "1" "0" > $TMP/SeTEFI
 gettext "Adding this information to your /etc/fstab:" > $TMP/tempmsg
-echo "" > $TMP/tempmsg
+echo "" >> $TMP/tempmsg
 cat $TMP/SeTEFI >> $TMP/tempmsg
 dialog --backtitle "`gettext "Finished setting up EFI System Partition."`" \
 --title "`gettext "EFI SYSTEM PARTITION RECOGNIZED"`" \

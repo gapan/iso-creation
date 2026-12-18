@@ -158,8 +158,10 @@ while [ 0 ]; do # main partition selection loop
    if [ "$FS_UMASK" = "1" ]; then
      exit 1
    else
-     # Use the new ntfs3 type:
-     FS_TYPE="ntfs3"
+     # Use "ntfs" (ntfs-3g) instead of the kernel's ntfs3 driver, as
+     # Slackware does: ntfs3 may be prone to corruption, and it refuses to
+     # mount a filesystem with the dirty bit set without saying why.
+     FS_TYPE="$TYPE"
    fi
  else # Must be fat or exfat:
    fat_security

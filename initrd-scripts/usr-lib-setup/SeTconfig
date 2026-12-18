@@ -44,15 +44,20 @@ fi
 # Some of the install scripts need /proc and /sys.
 # Some disks will need /dev with module loaded devices.
 if [ ! "$T_PX" = "/" ]; then
-  mount --bind /proc $T_PX/proc 1> /dev/null 2> /dev/null
-  mount --bind /sys $T_PX/sys 1> /dev/null 2> /dev/null
-  mount --bind /dev $T_PX/dev 1> /dev/null 2> /dev/null
+  # setup has usually made these mounts already
+  for DIR in proc sys dev ; do
+    if ! mountpoint -q $T_PX/$DIR ; then
+      mount --bind /$DIR $T_PX/$DIR 1> /dev/null 2> /dev/null
+    fi
+  done
   # Needed for EFI boot menu operations (grub-install/efibootmgr):
   if [ -d /sys/firmware/efi/efivars ]; then
     if ! mountpoint -q /sys/firmware/efi/efivars ; then
       mount -o rw -t efivarfs none /sys/firmware/efi/efivars 1> /dev/null 2> /dev/null
     fi
-    mount --bind /sys/firmware/efi/efivars $T_PX/sys/firmware/efi/efivars 1> /dev/null 2> /dev/null
+    if ! mountpoint -q $T_PX/sys/firmware/efi/efivars ; then
+      mount --bind /sys/firmware/efi/efivars $T_PX/sys/firmware/efi/efivars 1> /dev/null 2> /dev/null
+    fi
   fi
 fi
 # These will be left connected rather than unmounting them to

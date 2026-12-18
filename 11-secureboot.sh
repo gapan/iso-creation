@@ -21,7 +21,7 @@ cp /boot/PreLoader.efi /secureboot-tmp/new/EFI/BOOT/bootx64.efi
 sizeb=$(du -bc secureboot-tmp/new | grep 'total$' | cut -f1)
 sizem=$((sizeb/1024/1024+10))
 truncate -s $sizem isolinux/x86_64/efiboot.img
-/sbin/mkfs.vfat -F16 -s 2 isolinux/x86_64/efiboot.img
+/sbin/mkfs.vfat -F16 -s 2 -n SALIXEFI isolinux/x86_64/efiboot.img
 mkdir -p secureboot-tmp/efiboot
 mount -o loop isolinux/x86_64/efiboot.img secureboot-tmp/efiboot
 mv secureboot-tmp/new/EFI secureboot-tmp/efiboot/

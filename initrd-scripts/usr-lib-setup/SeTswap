@@ -111,7 +111,7 @@ Would you like to check for bad blocks while running mkswap?"`" \
 
   # Add the swap partitions to the file that will go into /etc/fstab:
   for swappartition in $(cat $TMP/SeTuseswap) ; do
-   printf "%-16s %-16s %-11s %-16s %-3s %s\n" "$swappartition" "swap" "swap" "defaults" "0" "0" >> $TMP/SeTswap
+   printf "%-16s %-16s %-11s %-16s %-3s %s\n" "$swappartition" "swap" "swap" "pri=1" "0" "0" >> $TMP/SeTswap
   done
 
   gettext "Your swapspace has been configured. This information \
