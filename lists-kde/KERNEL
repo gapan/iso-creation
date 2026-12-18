@@ -1,4 +1,1 @@
-kernel-huge
-kernel-modules
-kernel-huge-smp
-kernel-modules-smp
+../lists-core/KERNEL

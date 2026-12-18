@@ -50,6 +50,10 @@ echo "on" > $TMP/SeTcolor # turn on color menus
 PATH="$PATH:/usr/lib/setup"
 export PATH;
 export COLOR=on
+# We'll export this variable so that the doinst.sh scripts can tell if we're
+# running from the installer (for example, the kernel-generic package then
+# leaves creating the initrd to setup.01.mkinitrd).
+export INSIDE_INSTALLER=true
 KMAP=$(<$TMP/SeTkeymap)
 dialog --title "`gettext "WELCOME TO THE SALIX INSTALLATION"`" \
 --yes-label "`gettext "Keep the current keymap"`" \

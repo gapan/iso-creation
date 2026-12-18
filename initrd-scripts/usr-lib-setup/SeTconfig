@@ -47,6 +47,13 @@ if [ ! "$T_PX" = "/" ]; then
   mount --bind /proc $T_PX/proc 1> /dev/null 2> /dev/null
   mount --bind /sys $T_PX/sys 1> /dev/null 2> /dev/null
   mount --bind /dev $T_PX/dev 1> /dev/null 2> /dev/null
+  # Needed for EFI boot menu operations (grub-install/efibootmgr):
+  if [ -d /sys/firmware/efi/efivars ]; then
+    if ! mountpoint -q /sys/firmware/efi/efivars ; then
+      mount -o rw -t efivarfs none /sys/firmware/efi/efivars 1> /dev/null 2> /dev/null
+    fi
+    mount --bind /sys/firmware/efi/efivars $T_PX/sys/firmware/efi/efivars 1> /dev/null 2> /dev/null
+  fi
 fi
 # These will be left connected rather than unmounting them to
 # make it easier to set up LVM/LUKS.
@@ -68,13 +75,17 @@ fi
 "`gettext "Preparing to configure your new Linux system..."`" 0 0
 sleep 3
 
-# Run geninitrd if the generic kernel is installed
-if [ -h $T_PX/boot/vmlinuz-generic]; then
-  chroot $T_PX geninitrd
+# The initrd for the generic kernel is created by setup.01.mkinitrd
+# (from the mkinitrd package) below, before the boot loader is set up.
+
+# Lilo can only be used on BIOS systems, elilo is not used any more
+HAVE_LILO=no
+if [ -x $T_PX/sbin/liloconfig ] && [ ! -d /sys/firmware/efi ]; then
+ HAVE_LILO=yes
 fi
 
-# Let user choose Grub or Lilo Boot Loader only if both are installed 
-if [ -x $T_PX/sbin/liloconfig ] && [ -x $T_PX/usr/sbin/grub-install ]; then
+# Let user choose Grub or Lilo Boot Loader only if both are installed
+if [ "$HAVE_LILO" = "yes" ] && [ -x $T_PX/usr/sbin/grub-install ]; then
  dialog --title "`gettext "Boot Loader"`" \
   --menu "`gettext "Please choose the Boot Loader that you would like to use"`" \
   0 0 0 \
@@ -91,7 +102,7 @@ if [ -x $T_PX/sbin/liloconfig ] && [ -x $T_PX/usr/sbin/grub-install ]; then
   BOOT_LOADER="None"
  fi
 # default to lilo if only lilo is installed
-elif [ -x $T_PX/sbin/liloconfig ]; then
+elif [ "$HAVE_LILO" = "yes" ]; then
  BOOT_LOADER="Lilo"
 # default to grub if only grub is installed
 elif [ -x $T_PX/usr/sbin/grub-install ]; then
@@ -118,49 +129,36 @@ if [ -d $T_PX/var/log/setup ]; then
     # Here, we call each script in /var/log/setup. Two arguments are provided:
     # 1 -- the target prefix (normally /, but ${T_PX} from the bootdisk)
     # 2 -- the name of the root device.
-    ( cd $T_PX 
+    ( cd $T_PX
       if [ -x var/log/setup/$SCRIPT ]; then
-        if [ -r $TMP/isAuto ] && [ "$BOOT_LOADER"=="Lilo" ] && [ "$SCRIPT" == "setup.liloconfig" ]; then
-         ./var/log/setup/$SCRIPT $T_PX $ROOT_DEVICE "auto"
-        elif [ -r $TMP/isAuto ] && [ "$BOOT_LOADER"=="Grub" ] && [ "$SCRIPT" == "setup.grubconfig" ]; then
-         ./var/log/setup/$SCRIPT $T_PX $ROOT_DEVICE "auto"
-      	else
-         # Do not run GPM configuration during installation. Most people
-         # would probably want this off and if someone wants it he can
-         # always run mouseconfig after installation,
-         # also do not run the consolefont dialog, netconfig and the
-         # time configuration dialog
-         if [ "$SCRIPT" == "setup.mouse" ] || \
-            [ "$SCRIPT" == "setup.setconsolefont" ] || \
-            [ "$SCRIPT" == "setup.netconfig" ] || \
-            [ "$SCRIPT" == "setup.timeconfig" ] || \
-            [ "$SCRIPT" == "setup.vi-ex" ] || \
-            [ "$SCRIPT" == "setup.80.make-bootdisk" ]; then
-          sleep 0
-         # netsetup should not be run in FULL mode
-         elif [ "$SCRIPT" == "setup.netsetup" ] && \
-           [ "$MODE" == "`gettext 'FULL'`" ]; then
-          sleep 0
-         # lilo should only be setup if it was selected as the bootloader
-         elif [ "$SCRIPT" == "setup.liloconfig" ] && [ "$BOOT_LOADER" != "Lilo" ]; then
-          sleep 0
-         # elilo should be setup only if lilo was selected and the
-         # system is actually an efi system
-         elif [ "$SCRIPT" == "setup.ll.eliloconfig" ] && [ "$BOOT_LOADER" != "Lilo" ]; then
-          sleep 0
-         elif [ "$SCRIPT" == "setup.ll.eliloconfig" ] && [ "$BOOT_LOADER" == "Lilo" ]; then
-          if [ ! -d /sys/firmware/efi ]; then
-           sleep 0
-          else
-           ./var/log/setup/setup.ll.eliloconfig $T_PX $ROOT_DEVICE
-          fi
-         # grub should only be setup if it was selected as the bootloader
-         elif [ "$SCRIPT" == "setup.grubconfig" ] && [ "$BOOT_LOADER" != "Grub" ]; then
-          sleep 0
-         else
-          chroot $T_PX /var/log/setup/$SCRIPT
-          sleep 2
-         fi
+        # Do not run GPM configuration during installation. Most people
+        # would probably want this off and if someone wants it he can
+        # always run mouseconfig after installation,
+        # also do not run the consolefont dialog, netconfig and the
+        # time configuration dialog
+        if [ "$SCRIPT" == "setup.mouse" ] || \
+           [ "$SCRIPT" == "setup.setconsolefont" ] || \
+           [ "$SCRIPT" == "setup.netconfig" ] || \
+           [ "$SCRIPT" == "setup.timeconfig" ] || \
+           [ "$SCRIPT" == "setup.vi-ex" ] || \
+           [ "$SCRIPT" == "setup.80.make-bootdisk" ]; then
+         sleep 0
+        # netsetup should not be run in FULL mode
+        elif [ "$SCRIPT" == "setup.netsetup" ] && \
+          [ "$MODE" == "`gettext 'FULL'`" ]; then
+         sleep 0
+        # lilo should only be setup if it was selected as the bootloader
+        elif [ "$SCRIPT" == "setup.liloconfig" ] && [ "$BOOT_LOADER" != "Lilo" ]; then
+         sleep 0
+        # elilo is not used any more, GRUB is used on UEFI systems
+        elif [ "$SCRIPT" == "setup.ll.eliloconfig" ]; then
+         sleep 0
+        else
+         # As in Slackware, the scripts are run from the target root
+         # directory with two arguments: the target prefix and the root
+         # device. They chroot themselves when they need to.
+         ./var/log/setup/$SCRIPT $T_PX $ROOT_DEVICE
+         sleep 2
         fi
       fi
     )
@@ -171,6 +169,104 @@ if [ -d $T_PX/var/log/setup ]; then
       mv $INSTALL_SCRIPTS $T_PX/var/log/setup/install
     fi
   done
+fi
+
+# Show the last lines of the GRUB installation log in an error dialog
+grub_error() {
+  dialog --title "`gettext "GRUB INSTALLATION FAILED"`" \
+  --msgbox "$1
+
+`tail -n 8 $GRUB_LOG`
+
+`gettext "The full log is in /var/log/setup/tmp/grub-install.log. You will need to install a boot loader manually, or your new system will not boot."`" 0 0
+}
+
+# Install GRUB on the target system and create its configuration file.
+# This runs after the setup scripts above, so the initrd for the generic
+# kernel (created by setup.01.mkinitrd) is already there and is picked
+# up by grub-mkconfig.
+install_grub() {
+  GRUB_LOG=$TMP/grub-install.log
+  rm -f $GRUB_LOG
+  if [ -d /sys/firmware/efi ]; then
+    # UEFI: install to the EFI System Partition, mounted by SeTEFI
+    if ! mountpoint -q $T_PX/boot/efi ; then
+      echo "No EFI System Partition mounted on $T_PX/boot/efi" > $GRUB_LOG
+      grub_error "`gettext "No EFI System Partition is mounted on /boot/efi, so GRUB cannot be installed."`"
+      return 1
+    fi
+    dialog --infobox "`gettext "Installing GRUB to the EFI System Partition..."`" 0 0
+    if ! chroot $T_PX /usr/sbin/grub-install --target=x86_64-efi \
+      --efi-directory=/boot/efi --bootloader-id=Salix --recheck \
+      >> $GRUB_LOG 2>&1 ; then
+      grub_error "`gettext "GRUB could not be installed to the EFI System Partition."`"
+      return 1
+    fi
+    # Some firmware (and VMs without persistent EFI variables) only boot
+    # the fallback boot loader, so install GRUB there as well, but only
+    # if there isn't one already, which may belong to another OS.
+    if [ ! -e $T_PX/boot/efi/EFI/BOOT/BOOTX64.EFI ]; then
+      chroot $T_PX /usr/sbin/grub-install --target=x86_64-efi \
+        --efi-directory=/boot/efi --removable --no-nvram \
+        >> $GRUB_LOG 2>&1
+    fi
+  else
+    # BIOS: install to the MBR of a disk. Suggest the disk that holds
+    # the root partition (this also works for LVM, RAID and LUKS).
+    ROOT_DISK="$(lsblk -nslo NAME,TYPE $ROOT_DEVICE 2> /dev/null | \
+      awk '$2 == "disk" { print "/dev/" $1 ; exit }')"
+    # The menu entries: disk device and size/model description
+    DISKMENU=()
+    lsblk -dnlo NAME,SIZE,TYPE,MODEL > $TMP/grubdisks 2> /dev/null
+    while read -r NAME SIZE TYPE MODEL ; do
+      [ "$TYPE" = "disk" ] || continue
+      case "$NAME" in
+        zram*|ram*|loop*) continue ;;
+      esac
+      DISKMENU+=("/dev/$NAME" "$SIZE $MODEL")
+    done < $TMP/grubdisks
+    rm -f $TMP/grubdisks
+    if [ ${#DISKMENU[@]} -eq 0 ]; then
+      echo "No disks found" > $GRUB_LOG
+      grub_error "`gettext "No disks were found to install GRUB to."`"
+      return 1
+    fi
+    DEFAULT_DISK="$ROOT_DISK"
+    [ -z "$DEFAULT_DISK" ] && DEFAULT_DISK="${DISKMENU[0]}"
+    dialog --title "`gettext "INSTALL GRUB"`" \
+      --default-item "$DEFAULT_DISK" \
+      --menu "`gettext "Select the disk where GRUB will be installed (in the Master Boot Record). This is usually the disk that holds your root partition:"` $ROOT_DEVICE" \
+      0 0 0 \
+      "${DISKMENU[@]}" \
+      "SKIP" "`gettext "(Do not install boot loader)"`" \
+      2> $TMP/reply
+    if [ $? -ne 0 ]; then
+      rm -f $TMP/reply
+      return 1
+    fi
+    GRUB_DISK="`cat $TMP/reply`"
+    rm -f $TMP/reply
+    if [ "$GRUB_DISK" = "SKIP" ] || [ -z "$GRUB_DISK" ]; then
+      return 1
+    fi
+    dialog --infobox "`gettext "Installing GRUB to"` $GRUB_DISK..." 0 0
+    if ! chroot $T_PX /usr/sbin/grub-install --target=i386-pc --recheck \
+      $GRUB_DISK >> $GRUB_LOG 2>&1 ; then
+      grub_error "`gettext "GRUB could not be installed to"` $GRUB_DISK."
+      return 1
+    fi
+  fi
+  dialog --infobox "`gettext "Creating the GRUB configuration file..."`" 0 0
+  if ! chroot $T_PX /usr/sbin/grub-mkconfig -o /boot/grub/grub.cfg \
+    >> $GRUB_LOG 2>&1 ; then
+    grub_error "`gettext "The GRUB configuration file could not be created."`"
+    return 1
+  fi
+  return 0
+}
+
+if [ "$BOOT_LOADER" = "Grub" ]; then
+  install_grub
 fi
 
 cat << EOF > $T_PX/etc/rc.d/rc.font
