@@ -76,6 +76,7 @@ gpm
 gptfdisk
 grep
 groff
+grub
 guile
 gzip
 haveged
@@ -150,7 +151,6 @@ libusb-compat
 libvorbis
 libxml2
 libzip
-lilo
 lm_sensors
 lndir
 logrotate
