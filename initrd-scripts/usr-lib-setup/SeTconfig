@@ -229,6 +229,18 @@ install_grub() {
       return 1
     fi
   fi
+  # mkinitrd creates /boot/initrd.gz for the generic kernel. GRUB only
+  # looks for initrd files named after the kernel version, so tell it to
+  # use initrd.gz as a fallback. This uses a drop-in file, so that
+  # /etc/default/grub stays as it is in the package.
+  if [ -e $T_PX/boot/initrd.gz ]; then
+    mkdir -p $T_PX/etc/default/grub.d
+    cat << EOF > $T_PX/etc/default/grub.d/initrd.cfg
+# Use the initrd created by mkinitrd/geninitrd for all kernels that
+# don't have their own initrd. Added by the Salix installer.
+GRUB_INITRD_FALLBACK_NAME=initrd.gz
+EOF
+  fi
   dialog --infobox "`gettext "Creating the GRUB configuration file..."`" 0 0
   if ! chroot $T_PX /usr/sbin/grub-mkconfig -o /boot/grub/grub.cfg \
     >> $GRUB_LOG 2>&1 ; then
