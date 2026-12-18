@@ -41,14 +41,7 @@ get_kernel() {
 
 # get the slack kernel
 echo "Getting the slackware kernel..."
-if [[ "$arch" == "i486" ]]; then
-	get_kernel hugesmp.s
-	if [ -f iso/salix/kernels/kernel-huge-*-i586-*.txz ]; then
-		get_kernel huge.s
-	fi
-else
-	get_kernel huge.s
-fi
+get_kernel generic.s
 
 echo "DONE!"
 set +e
