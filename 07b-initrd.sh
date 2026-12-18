@@ -105,6 +105,8 @@ fi
 echo "Replacing rc.d scripts..."
 rm $TREE/etc/rc.d/*
 cp $SCRIPTSDIR/etc-rc.d/* $TREE/etc/rc.d/
+# rc.S doesn't create /etc/mtab any more, use the kernel's mount table
+ln -sf /proc/mounts $TREE/etc/mtab
 # replace setup scripts
 echo "Replacing setup scripts..."
 rm $TREE/usr/lib/setup/*

@@ -1,17 +1,28 @@
 #!/bin/sh
 # rc.S:  Basic system initialization.
 
-# Any /etc/mtab that exists here is old, so we start with a new one:
-/bin/rm -f /etc/mtab{,~,.tmp} && /bin/touch /etc/mtab
-
-# Add (fake) entry for / to /etc/mtab:
-/sbin/mount -f -w /dev/initramfs / -t tmpfs 1> /dev/null
-
 # Mount /proc:
 /sbin/mount -v proc /proc -t proc 1> /dev/null
 
 # Mount sysfs next:
 /sbin/mount -v sysfs /sys -t sysfs 1> /dev/null
+
+# The efivarfs filesystem is used for reading and writing EFI variables, such
+# as the boot menu entries. By default efivarfs will be mounted read-write on
+# the /sys/firmware/efi/efivars directory.
+if [ -d /sys/firmware/efi/efivars ]; then
+  mount -o rw -t efivarfs none /sys/firmware/efi/efivars
+fi
+
+# Set a root password for the Slackware Installer if set as a Kernel cmdline:
+# This is intended for network installations where otherwise the root password
+# would be unset.
+# Note: this does not configure the OS root password.
+# Passwords should be set as follows within the Kernel cmdline:
+#   instrootpw=yourpassword
+if grep -qoP 'instrootpw=\K\S+' /proc/cmdline ; then
+  /bin/echo "root:$( grep -oP 'instrootpw=\K\S+' /proc/cmdline )" | /bin/busybox chpasswd
+fi
 
 # Activate swap:
 /sbin/swapon -a 1> /dev/null
@@ -34,99 +45,36 @@ sleep 1
 modprobe loop 1> /dev/null 2> /dev/null
 
 # Run udev:
-if ! grep -wq noudev /proc/cmdline ; then
-  /bin/bash /etc/rc.d/rc.udev start
+/bin/bash /etc/rc.d/rc.udev start
 
-  # Re-assemble RAID volumes:
-  /sbin/mdadm -E -s > /etc/mdadm.conf
-  /sbin/mdadm -S -s
-  /sbin/mdadm -A -s
-  # This seems to make the kernel see partitions more reliably:
-  fdisk -l /dev/md* 1> /dev/null 2> /dev/null
-else
-  # Run our old detection routines:
+# junk?
+## Re-assemble RAID volumes:
+#/sbin/mdadm -E -s > /etc/mdadm.conf
+#/sbin/mdadm -S -s
+#/sbin/mdadm -A -s
+## This seems to make the kernel see partitions more reliably:
+#fdisk -l /dev/md* 1> /dev/null 2> /dev/null
 
-  # Look for USB keyboard or storage:
-  /etc/rc.d/rc.usb start
-  sleep 3
-
-  # Look for IEEE1394 devices:
-  if grep 1394 /proc/pci 1> /dev/null 2> /dev/null ; then
-    /etc/rc.d/rc.ieee1394 start
-    #sleep 3
+# Set up some swap on a ZRAM device:
+ZRAMSIZE=$(echo $(cat /proc/meminfo | grep ^MemTotal:) | cut -f 2 -d ' ')
+ZRAMCOMPRESSION=zstd
+ZRAMPRIORITY=100
+if [ ! -d /sys/devices/virtual/block/zram0 ]; then
+  modprobe zram
+fi
+# In case of a 32-bit kernel, we are limited to 4G maximum ZRAM device size.
+# If the RAM size is greater than 4G, then use 4G for the ZRAMSIZE.
+if [ "$(uname -m)" = "i686" ]; then
+  if [ "$ZRAMSIZE" -gt "4194304" ]; then
+    ZRAMSIZE=4194304
   fi
-
-  # Load additional install floppies:
-  for NEWDISK in 2 ; do
-    if [ ! -r /etc/disk${NEWDISK} ]; then
-      while [ 0 ]; do
-        echo
-        echo -n "Insert install.${NEWDISK} floppy disk to be loaded into RAM disk and press ENTER"
-        read readfoo;
-        if [ "$readfoo" = "Q" -o "$readfoo" = "q" ]; then
-          break;
-        fi
-        echo -n "Loading install.${NEWDISK} floppy into RAM disk...  "
-        ( cd / ; cat /dev/fd0 | zcat 2> /dev/null | tar xf - )
-        if [ -r /etc/disk${NEWDISK} ]; then
-          echo "done."
-          echo
-          break;
-        else
-          echo "Error. (reload or enter Q)"
-          echo
-          continue;
-        fi
-      done
-    fi
-  done
-
-  ### PROBABLY USELESS WITHOUT SOME TIMED DELAY ABOVE
-  ## Start USB again (in case we missed a USB keyboard)
-  #/etc/rc.d/rc.usb start
-
-  # Make detected partitions:
-  /dev/makedevs.sh
-
-  ## Not needed with CONFIG_SCSI_MULTI_LUN=y
-  #unset SCAN
-  ## Now we should rescan the "SCSI" bus to look for new USB or firewire devices
-  ## that look like SCSI devices:
-  #if [ -r /proc/bus/usb/devices ]; then
-  #  if cat /proc/bus/usb/devices | grep -w usb-storage 1> /dev/null 2> /dev/null ; then
-  #    SCAN="true"
-  #  fi
-  #fi
-  #if [ -r /proc/bus/ieee1394/devices ]; then
-  #  if cat /proc/bus/ieee1394/devices | grep -w SBP2 1> /dev/null 2> /dev/null ; then
-  #    SCAN="true"
-  #  fi
-  #fi
-  #if [ "$SCAN" = "true" ]; then
-  #  if ! cat /proc/cmdline | grep -q noscanluns 2> /dev/null ; then
-  #    echo "Detected new USB/IEEE1394 storage devices...  scanning all LUNs."
-  #    echo "(to skip, give a 'noscanluns' kernel option at boot)"  
-  #    #sleep 5
-  #    sh /sbin/rescan-scsi-bus -l
-  #    #sleep 1
-  #  fi
-  #fi
-  #unset SCAN
-
-  # Re-assemble RAID volumes:
-  /sbin/mdadm -E -s > /etc/mdadm.conf
-  /sbin/mdadm -S -s
-  /sbin/mdadm -A -s
-  # This seems to make the kernel see partitions more reliably:
-  fdisk -l /dev/md* 1> /dev/null 2> /dev/null
-
-  # Check /proc/partitions again:
-  /dev/makedevs.sh
-
-  # Create LVM nodes:
-  /dev/devmap_mknod.sh
-
-fi # End Run udev:
+fi
+ZRAM_DEVICE=$(/sbin/zramctl -f -a $ZRAMCOMPRESSION -s ${ZRAMSIZE}K)
+if [ ! -z $ZRAM_DEVICE ]; then
+  /sbin/mkswap $ZRAM_DEVICE
+  /sbin/swapon -p $ZRAMPRIORITY $ZRAM_DEVICE
+fi
+unset ZRAMCOMPRESSION ZRAM_DEVICE ZRAMPRIORITY ZRAMSIZE
 
 # Here's the situation. Because of the practice of keeping the local
 # time (rather than UTC) in the system's clock, at any given time half
@@ -171,8 +119,9 @@ rm -f /tmp/foo
 echo "Activating LVM volumes:"
 vgchange -ay
 
+# Load a properly-sized screen font:
 if [ -x /etc/rc.d/rc.font ]; then
-  /bin/sh /etc/rc.d/rc.font
+  /etc/rc.d/rc.font
 fi
 
 # Don't automatically blank the screen, or it will go black during the install

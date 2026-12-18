@@ -16,7 +16,8 @@
 #   SLACKREPO     the Slackware package tree to use
 #                 (default: /mnt/repos/$arch/slackware-$VER)
 #   KERNELPKG     the kernel-generic package to use
-#                 (default: the latest ../kernel/kernel-generic-*.t?z)
+#                 (default: the latest one in the kernel repository of
+#                 slapt-getrc.$arch, or else in ../kernel)
 #   INSTALLERSRC  the directory with the busybox, dropbear etc. sources
 #                 (default: ../installer/sources)
 #   WORK          the directory to build in, needs about 2GB of space
@@ -62,6 +63,13 @@ fi
 
 CWD=`pwd`
 SLACKREPO=${SLACKREPO:-/mnt/repos/$arch/slackware-$VER}
+# Use the kernel from the kernel repository in slapt-getrc, so that the
+# installer kernel is the same as the one that 01-downloadpackages.sh gets.
+# Fall back to a package in ../kernel.
+KERNELREPO=$(sed -n 's|^SOURCE=file://\([^:]*kernel[^:]*\):.*|\1|p' $CWD/slapt-getrc.$arch 2> /dev/null | tail -n 1)
+if [ -z "$KERNELPKG" ] && [ -n "$KERNELREPO" ]; then
+	KERNELPKG=$(find $KERNELREPO -name "kernel-generic-*-$arch-*.t?z" 2> /dev/null | sort -V | tail -n 1)
+fi
 KERNELPKG=${KERNELPKG:-$(ls -1 $CWD/../kernel/kernel-generic-*-$arch-*.t?z 2> /dev/null | tail -n 1)}
 INSTALLERSRC=${INSTALLERSRC:-$CWD/../installer/sources}
 WORK=${WORK:-$CWD/initrd/build-$arch}
