@@ -74,7 +74,7 @@ if [ -h $T_PX/boot/vmlinuz-generic]; then
 fi
 
 # Let user choose Grub or Lilo Boot Loader only if both are installed 
-if [ -x $T_PX/sbin/liloconfig ] && [ -x $T_PX/sbin/grubconfig ]; then
+if [ -x $T_PX/sbin/liloconfig ] && [ -x $T_PX/usr/sbin/grub-install ]; then
  dialog --title "`gettext "Boot Loader"`" \
   --menu "`gettext "Please choose the Boot Loader that you would like to use"`" \
   0 0 0 \
@@ -94,7 +94,7 @@ if [ -x $T_PX/sbin/liloconfig ] && [ -x $T_PX/sbin/grubconfig ]; then
 elif [ -x $T_PX/sbin/liloconfig ]; then
  BOOT_LOADER="Lilo"
 # default to grub if only grub is installed
-elif [ -x $T_PX/sbin/grubconfig ]; then
+elif [ -x $T_PX/usr/sbin/grub-install ]; then
  BOOT_LOADER="Grub"
 # funny thing. No boot loader.
 else
@@ -158,7 +158,7 @@ if [ -d $T_PX/var/log/setup ]; then
          elif [ "$SCRIPT" == "setup.grubconfig" ] && [ "$BOOT_LOADER" != "Grub" ]; then
           sleep 0
          else
-          ./var/log/setup/$SCRIPT $T_PX $ROOT_DEVICE
+          chroot $T_PX /var/log/setup/$SCRIPT
           sleep 2
          fi
         fi
