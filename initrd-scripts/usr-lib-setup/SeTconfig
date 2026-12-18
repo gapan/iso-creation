@@ -78,34 +78,9 @@ sleep 3
 # The initrd for the generic kernel is created by setup.01.mkinitrd
 # (from the mkinitrd package) below, before the boot loader is set up.
 
-# Lilo can only be used on BIOS systems, elilo is not used any more
-HAVE_LILO=no
-if [ -x $T_PX/sbin/liloconfig ] && [ ! -d /sys/firmware/efi ]; then
- HAVE_LILO=yes
-fi
-
-# Let user choose Grub or Lilo Boot Loader only if both are installed
-if [ "$HAVE_LILO" = "yes" ] && [ -x $T_PX/usr/sbin/grub-install ]; then
- dialog --title "`gettext "Boot Loader"`" \
-  --menu "`gettext "Please choose the Boot Loader that you would like to use"`" \
-  0 0 0 \
-  "Lilo" "`gettext "Install Lilo"`" \
-  "Grub" "`gettext "Install Grub"`" \
-  "EXIT" "`gettext "(Do not install boot loader)"`" \
-  2> $TMP/reply
- OPTION="`cat $TMP/reply`"
- if [ "$OPTION" = "Lilo" ]; then
-  BOOT_LOADER="Lilo"
- elif [ "$OPTION" = "Grub" ]; then
-  BOOT_LOADER="Grub"
- else
-  BOOT_LOADER="None"
- fi
-# default to lilo if only lilo is installed
-elif [ "$HAVE_LILO" = "yes" ]; then
- BOOT_LOADER="Lilo"
-# default to grub if only grub is installed
-elif [ -x $T_PX/usr/sbin/grub-install ]; then
+# GRUB is the only boot loader we use, on both BIOS and UEFI systems.
+# Lilo and elilo are not used any more.
+if [ -x $T_PX/usr/sbin/grub-install ]; then
  BOOT_LOADER="Grub"
 # funny thing. No boot loader.
 else
@@ -147,11 +122,9 @@ if [ -d $T_PX/var/log/setup ]; then
         elif [ "$SCRIPT" == "setup.netsetup" ] && \
           [ "$MODE" == "`gettext 'FULL'`" ]; then
          sleep 0
-        # lilo should only be setup if it was selected as the bootloader
-        elif [ "$SCRIPT" == "setup.liloconfig" ] && [ "$BOOT_LOADER" != "Lilo" ]; then
-         sleep 0
-        # elilo is not used any more, GRUB is used on UEFI systems
-        elif [ "$SCRIPT" == "setup.ll.eliloconfig" ]; then
+        # lilo and elilo are not used any more, GRUB is set up below
+        elif [ "$SCRIPT" == "setup.liloconfig" ] || \
+          [ "$SCRIPT" == "setup.ll.eliloconfig" ]; then
          sleep 0
         else
          # As in Slackware, the scripts are run from the target root

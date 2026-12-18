@@ -25,10 +25,9 @@ DISK=$(dialog \
 select a disk and select Go to start partitioning. If you don't want to \
 alter the partition layout, select Exit."`
 
-`gettext "NOTE: If you are planning to use BTRFS for your / \
-filesystem, LILO the default boot loader will not be able to boot it. \
-In that case, you will need a separate /boot partition with another \
-filesystem."`
+`gettext "NOTE: The GRUB boot loader needs an EFI System Partition \
+on UEFI systems. On BIOS systems with a GPT partition table, it needs a \
+small (1MB) BIOS boot partition instead."`
 
 `gettext "You usually need at least 2 partitions:"`
 - `gettext "1 LINUX bootable partition (10GB minimum recommended)"`
