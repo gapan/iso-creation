@@ -1,6 +1,4 @@
 GConf
-LibRaw
-SDL2
 aalib
 accountsservice
 alsa-lib
@@ -14,15 +12,11 @@ at-spi2-atk
 at-spi2-core
 atk
 audiofile
-babl
 bdftopcf
-bluez
-boost
 bubblewrap
 c-ares
 cairo
 cmake-nogui
-colord
 cups
 cups-filters
 dconf
@@ -31,9 +25,7 @@ desktop-file-utils
 enchant
 encodings
 esound
-exiv2
 exo
-ffmpeg
 fftw
 flac
 flatpak
@@ -67,11 +59,7 @@ gcr
 gd
 gdk-pixbuf2
 gdk-pixbuf2-xlib
-gegl
-gexiv2
 giflib
-gjs
-glade
 glew
 glib-networking
 glu
@@ -146,11 +134,8 @@ libatasmart
 libblockdev
 libbluray
 libbytesize
-libcaca
-libcanberra
 libcdio-paranoia
 libdbusmenu
-libdisplay-info
 libdmx
 libdrm
 libepoxy
@@ -164,8 +149,6 @@ libgnome-keyring
 libgphoto2
 libgsf
 libgtop
-libgusb
-libical
 libidl
 libimobiledevice
 libimobiledevice-glue
@@ -199,7 +182,6 @@ libx86
 libxcb
 libxfce4ui
 libxfce4util
-libxfce4windowing
 libxkbcommon
 libxkbfile
 libxklavier
@@ -211,7 +193,6 @@ lightdm-gtk-greeter
 lightdm-gtk-greeter-settings
 listres
 llvm
-llvm13-compat
 lmdb
 luit
 makedepend
@@ -224,9 +205,6 @@ mozjs78
 mtdev
 mugshot
 numlockx
-ocl-icd
-openal-soft
-openexr
 openjpeg
 opus
 orc
@@ -237,7 +215,6 @@ pixman
 polkit
 polkit-gnome
 poppler
-psutil
 pulseaudio
 pycairo
 pygobject
@@ -259,7 +236,6 @@ salix-polkit-settings
 salix-xfwm4-theme
 salixtools-gtk
 samba
-sane
 sazanami-fonts-ttf
 sbc
 sessreg
@@ -268,7 +244,6 @@ shared-mime-info
 showfont
 sinhala_lklug-font-ttf
 smproxy
-speex
 speexdsp
 startup-notification
 svgalib
@@ -283,9 +258,7 @@ udisks
 udisks2
 upower
 util-macros
-v4l-utils-nogui
 vbetool
-vid.stab
 viewres
 volume_key
 vte
