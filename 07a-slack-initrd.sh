@@ -19,7 +19,7 @@
 #                 (default: the latest one in the kernel repository of
 #                 slapt-getrc.$arch, or else in ../kernel)
 #   INSTALLERSRC  the directory with the busybox, dropbear etc. sources
-#                 (default: ../installer/sources)
+#                 (default: slack-installer/sources)
 #   WORK          the directory to build in, needs about 2GB of space
 #                 (default: initrd/build-$arch)
 
@@ -71,7 +71,7 @@ if [ -z "$KERNELPKG" ] && [ -n "$KERNELREPO" ]; then
 	KERNELPKG=$(find $KERNELREPO -name "kernel-generic-*-$arch-*.t?z" 2> /dev/null | sort -V | tail -n 1)
 fi
 KERNELPKG=${KERNELPKG:-$(ls -1 $CWD/../kernel/kernel-generic-*-$arch-*.t?z 2> /dev/null | tail -n 1)}
-INSTALLERSRC=${INSTALLERSRC:-$CWD/../installer/sources}
+INSTALLERSRC=${INSTALLERSRC:-$CWD/slack-installer/sources}
 WORK=${WORK:-$CWD/initrd/build-$arch}
 SLACKROOT=$WORK/slackroot
 
