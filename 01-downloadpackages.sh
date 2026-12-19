@@ -23,59 +23,84 @@ slapt() {
 		"$SLAPTDIR/gnupg" "$@"
 }
 
-unlink lists
-rm -f EDITION ARCH VERSION
+EDITIONS="Xfce KDE MATE Ratpoison Openbox Fluxbox LXDE Core None"
 
-answer="$(eval dialog \
-	--title \"Enter Salix version\" \
-	--stdout \
-	--inputbox \
-	\"Enter the salix version you want to create the iso for:\" \
-	0 0 )"
-retval=$?
-if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
-	exit 0
+usage() {
+	echo "Usage: $0 [VERSION EDITION ARCH]"
+	echo "EDITION is one of: $EDITIONS"
+	echo "ARCH is i486 or x86_64"
+	echo "Without arguments, the values are asked for interactively."
+}
+
+if [ $# -eq 3 ]; then
+	VER=$1
+	EDITIONNAME=""
+	for e in $EDITIONS; do
+		if [ "${e,,}" = "${2,,}" ]; then
+			EDITIONNAME=$e
+		fi
+	done
+	if [ -z "$EDITIONNAME" ]; then
+		echo "Unknown edition: $2"
+		usage
+		exit 1
+	fi
+	arch=$3
+	case "$arch" in
+		i486|x86_64) ;;
+		*)
+			echo "Unknown arch: $arch"
+			usage
+			exit 1
+			;;
+	esac
+elif [ $# -ne 0 ]; then
+	usage
+	exit 1
 else
-	echo "$answer" > VERSION
+	answer="$(eval dialog \
+		--title \"Enter Salix version\" \
+		--stdout \
+		--inputbox \
+		\"Enter the salix version you want to create the iso for:\" \
+		0 0 )"
+	retval=$?
+	if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
+		exit 0
+	fi
 	VER=$answer
-fi
 
-answer="$(eval dialog \
-	--stdout \
-	--title \"Select edition\" \
-	--menu \"Select the edition you want to download packages for:\" \
-	0 0 0 \
-	'Xfce' 'o' \
-	'KDE' 'o' \
-	'MATE' 'o' \
-	'Ratpoison' 'o' \
-	'Openbox' 'o' \
-	'Fluxbox' 'o' \
-	'LXDE' 'o' \
-	'Core' 'o' \
-	'None' 'o' )"
-retval=$?
-if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
-	exit 0
-else
-	echo "$answer" > EDITION
-	edition=`echo $answer | tr '[:upper:]' '[:lower:]'`
-fi
-ln -sf lists-$edition lists
+	answer="$(eval dialog \
+		--stdout \
+		--title \"Select edition\" \
+		--menu \"Select the edition you want to download packages for:\" \
+		0 0 0 \
+		$(for e in $EDITIONS; do echo -n "'$e' 'o' "; done) )"
+	retval=$?
+	if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
+		exit 0
+	fi
+	EDITIONNAME=$answer
 
-answer="$(eval dialog --title \"Select arch\" \
-	--stdout \
-	--menu \"Select the target architecture:\" \
-	0 0 0 \
-	'i486' 'o' \
-	'x86_64' 'o')"
-retval=$?
-if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
-	exit 0
-else
-	echo "$answer" > ARCH
+	answer="$(eval dialog --title \"Select arch\" \
+		--stdout \
+		--menu \"Select the target architecture:\" \
+		0 0 0 \
+		'i486' 'o' \
+		'x86_64' 'o')"
+	retval=$?
+	if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
+		exit 0
+	fi
 	arch=$answer
 fi
+
+rm -f lists
+echo "$VER" > VERSION
+echo "$EDITIONNAME" > EDITION
+echo "$arch" > ARCH
+edition=`echo $EDITIONNAME | tr '[:upper:]' '[:lower:]'`
+ln -sf lists-$edition lists
 
 mkdir -p $SLAPTDIR/cache $SLAPTDIR/gnupg
 chmod 700 $SLAPTDIR/gnupg

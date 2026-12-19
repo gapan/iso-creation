@@ -35,16 +35,24 @@ else
 	arch=`cat ARCH`
 fi
 
-answer="$(eval dialog \
-	--title \"Enter Salix version\" \
-	--stdout \
-	--inputbox \
-	\"Enter the salix version you want to create the iso for. You can add suffixes like alpha1, beta1, RC1 etc here.:\" \
-	0 0 )"
-retval=$?
-if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
-	exit 0
+# The version can be given as an argument. Otherwise it is asked for,
+# with the one in the VERSION file as the default.
+if [ $# -gt 1 ]; then
+	echo "Usage: $0 [VERSION]"
+	exit 1
+elif [ -n "$1" ]; then
+	ver=$1
 else
+	answer="$(eval dialog \
+		--title \"Enter Salix version\" \
+		--stdout \
+		--inputbox \
+		\"Enter the salix version you want to create the iso for. You can add suffixes like alpha1, beta1, RC1 etc here.:\" \
+		0 0 \"$(cat VERSION 2> /dev/null)\" )"
+	retval=$?
+	if [ $retval -eq 1 ] || [ $retval -eq 255 ]; then
+		exit 0
+	fi
 	ver=$answer
 fi
 
