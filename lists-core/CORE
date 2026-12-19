@@ -94,6 +94,7 @@ inotify-tools
 iproute2
 iptables
 iputils
+isapnptools
 ispell
 jfsutils
 json-c
