@@ -1,4 +1,4 @@
-#/bin/sh
+#!/bin/sh
 
 if [ "$UID" -eq "0" ]; then
 	echo "Don't run this script as root"
