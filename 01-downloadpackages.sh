@@ -2,21 +2,26 @@
 
 export LANG=en_US
 
-if [ "$UID" != "0" ]; then
-	echo "You need to be root to run this"
+if [ "$UID" -eq "0" ]; then
+	echo "Don't run this script as root"
 	exit 1
 fi
 
-if [ -x /usr/bin/salix-update-notifier ]; then
-	echo "ERROR: salix-update-notifier should not be installed"
+# slapt-get keeps its GPG keyring in /etc/slapt-get, which only root can
+# write to. Run it in a user namespace with a private keyring mounted over
+# /etc/slapt-get, and with a private cache in WORKINGDIR, so no root
+# access is needed.
+if ! unshare -rm true 2> /dev/null; then
+	echo "ERROR: unshare -rm does not work, user namespaces are needed"
 	exit 1
 fi
-
-if [ ! -f USER ]; then
-	echo "No USER file."
-	exit 1
-fi
-user=`cat USER`
+CWD=`pwd`
+SLAPTDIR=$CWD/slapt
+slapt() {
+	unshare -rm sh -c \
+		'mount --bind "$0" /etc/slapt-get && exec /usr/sbin/slapt-get "$@"' \
+		"$SLAPTDIR/gnupg" "$@"
+}
 
 unlink lists
 rm -f EDITION ARCH VERSION
@@ -72,8 +77,18 @@ else
 	arch=$answer
 fi
 
-slapt-get -u -c slapt-getrc.$arch
-slapt-get --clean
+mkdir -p $SLAPTDIR/cache $SLAPTDIR/gnupg
+chmod 700 $SLAPTDIR/gnupg
+RC=$SLAPTDIR/slapt-getrc.$arch
+sed "s|^WORKINGDIR=.*|WORKINGDIR=$SLAPTDIR/cache|" slapt-getrc.$arch > $RC
+
+slapt --add-keys -c $RC
+# Importing the keys starts a gpg-agent, stop it
+unshare -rm sh -c \
+	'mount --bind "$0" /etc/slapt-get && gpgconf --homedir /etc/slapt-get --kill gpg-agent' \
+	"$SLAPTDIR/gnupg"
+slapt -u -c $RC
+slapt --clean -c $RC
 {
 	AAAPKG=`cat lists/AAA`
 	KERNELPKG=`cat lists/KERNEL`
@@ -103,12 +118,9 @@ slapt-get --clean
 	SETTINGSPKG=`cat lists/SETTINGS`
 	for i in $AAAPKG $KERNELPKG $COREPKG $BASICPKG $FULLPKG $EFIPKG \
 		$EFIGUIPKG $SETTINGSPKG; do
-		slapt-get -d --no-dep --reinstall -c slapt-getrc.$arch -i $i
+		slapt -d --no-dep --reinstall -c $RC -i $i
 	done
 } 2>&1 | tee download-$arch.log
-
-# chown everything back
-chown -R ${user}:users ./*
 
 grep "connect to server" download-$arch.log
 grep "No such" download-$arch.log

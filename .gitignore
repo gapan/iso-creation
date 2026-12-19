@@ -1,6 +1,7 @@
 ARCH
 EDITION
-USER
+lists
+slapt
 VERSION
 initrd
 iso
