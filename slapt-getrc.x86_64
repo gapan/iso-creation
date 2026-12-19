@@ -9,6 +9,9 @@ WORKINGDIR=/var/slapt-get
 SOURCE=file:///mnt/repos/x86_64/slackware-15.0/:OFFICIAL
 #SOURCE=file:///mnt/repos/x86_64/slackware-15.0/extra/:OFFICIAL
 
+# The Salix extra repository
+SOURCE=file:///mnt/repos/x86_64/extra-15.0/:OFFICIAL
+
 # The Salix repository
 SOURCE=file:///mnt/repos/x86_64/15.0/:PREFERRED
 

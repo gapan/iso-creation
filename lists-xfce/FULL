@@ -75,6 +75,7 @@ libndp
 libnice
 libnma
 libnumbertext
+libopenraw
 libqmi
 libreoffice
 libreoffice-l10n-ca
@@ -95,7 +96,6 @@ libreoffice-l10n-uk
 libreplaygain
 libshout
 libsigc++
-libsoup3
 libspectre
 libwmf
 libwpe

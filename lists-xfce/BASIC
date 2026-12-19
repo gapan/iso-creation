@@ -17,6 +17,7 @@ bubblewrap
 c-ares
 cairo
 cmake-nogui
+colord
 cups
 cups-filters
 dconf
@@ -136,6 +137,7 @@ libbluray
 libbytesize
 libcdio-paranoia
 libdbusmenu
+libdisplay-info
 libdmx
 libdrm
 libepoxy
@@ -149,6 +151,7 @@ libgnome-keyring
 libgphoto2
 libgsf
 libgtop
+libgusb
 libidl
 libimobiledevice
 libimobiledevice-glue
@@ -166,6 +169,7 @@ librsvg
 libsamplerate
 libsndfile
 libsoup
+libsoup3
 libtheora
 libtiff
 libunwind
@@ -182,6 +186,7 @@ libx86
 libxcb
 libxfce4ui
 libxfce4util
+libxfce4windowing
 libxkbcommon
 libxkbfile
 libxklavier
@@ -215,6 +220,7 @@ pixman
 polkit
 polkit-gnome
 poppler
+psutil
 pulseaudio
 pycairo
 pygobject
