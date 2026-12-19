@@ -7,6 +7,8 @@ to the upstream one, so it can simply be replaced with a newer version.
   package, and run ldconfig in an unprivileged user namespace, as
   fakeroot doesn't fake chroot().
 - Use xargs -P instead of GNU parallel, which Salix doesn't have.
+- With NOPACK=1, leave the initrd tree unpacked, for the Salix build
+  script to add its own files to it and pack it.
 - Add libpcre: build_installer.sh is from Slackware current, but the
   initrd is built from Slackware 15.0 packages, whose grep needs
   libpcre.so.1 (rc.udev fails without it).
@@ -74,14 +76,17 @@ to the upstream one, so it can simply be replaced with a newer version.
  
    # Add the firmware:
    for FMW in $NETFIRMWARE ; do
-@@ -2197,7 +2208,13 @@
+@@ -2197,7 +2208,16 @@
  /usr/lib${LIBDIRSUFFIX}
  EOF
  fi
 -ldconfig -r.
 +if [ -n "$FAKEROOTKEY" ]; then
 +  # Salix: chroot() is not faked by fakeroot, so run ldconfig inside an
-+  # unprivileged user namespace instead:
++  # unprivileged user namespace instead. Remove the old cache first, under
++  # fakeroot: fakeroot would otherwise keep its record of the old file,
++  # and give its type and mode to a new file that gets the same inode.
++  rm -f etc/ld.so.cache
 +  env -u LD_PRELOAD -u LD_LIBRARY_PATH unshare -r /sbin/ldconfig -r .
 +else
 +  ldconfig -r.
@@ -89,3 +94,16 @@ to the upstream one, so it can simply be replaced with a newer version.
  
  ## Find any remaining dangling symlinks.
  #echo "--- Finding any dangling symlinks ---"
+@@ -2237,7 +2257,11 @@
+   fi
+ fi
+ 
+-if [ $SPLIT_INITRD -eq 0 ]; then
++if [ "$NOPACK" = "1" ]; then
++  # Salix: the tree is changed further and packed by the Salix build script
++  echo "    Installer size (uncompressed): $( du -sh . )"
++  echo "    Not packing the initrd, the tree is in $(pwd)"
++elif [ $SPLIT_INITRD -eq 0 ]; then
+   # Determine the size of the installer:
+   echo "    Installer size (uncompressed): $( du -sh . )"
+   find . | cpio -o -H newc | xz -9fvv -C crc32 > $CWD/initrd.img

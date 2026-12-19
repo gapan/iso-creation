@@ -27,7 +27,7 @@ fi
 
 REPO=https://download.salixos.org/$arch/slackware-$VER/kernels
 
-# 07a-slack-initrd.sh puts the kernel that the initrd was built for in
+# 07-initrd.sh puts the kernel that the initrd was built for in
 # kernel/$arch/generic.s. Keep that one, the kernel modules in the
 # initrd must match it exactly.
 if [ -f kernel/$arch/generic.s/bzImage ]; then
