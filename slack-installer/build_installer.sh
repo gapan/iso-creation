@@ -61,7 +61,7 @@ fi
 # Make sure that loopback support is loaded, if it is modular.
 # Use traditional Q+D methodology...  i.e. shove a stick in it
 # Timmy, by the time anyone notices we'll be dead
-[ -z "$FAKEROOTKEY" ] && modprobe loop 1> /dev/null 2> /dev/null
+modprobe loop 1> /dev/null 2> /dev/null
 
 # Path to Slackware source tree:
 # (we need this to extract some packages - get libraries and stuff)
@@ -1030,7 +1030,6 @@ l/libxml2 \
 l/lz4 \
 l/lzo \
 l/parted \
-l/pcre \
 l/pcre2 \
 l/popt \
 l/readline \
@@ -1411,7 +1410,6 @@ cp  -fa${VERBOSE1} \
         libnsl.so* \
         libntfs-3g.so* \
         libpam*.so* \
-        libpcre.so* \
         libpcre2-8.so* \
         libpopt*.so* \
         liburcu-common.so.* \
@@ -1969,8 +1967,7 @@ compress_modules()
     cd $PKG/$ARCH-installer-filesystem
     #find ./lib/modules -type f -name "*.ko" -exec xz -9f -C crc32 {} \;
     # Do this one in parallel instead:
-    # Salix: use xargs -P, GNU parallel is not available on Salix:
-    find ./lib/modules -type f -name "*.ko" -print0 | xargs -0 -r -n 32 -P $(nproc) xz -9f -C crc32
+    find ./lib/modules -type f -name "*.ko" | parallel xz -9f -C crc32
     for i in $(find ./lib/modules -type l -name "*.ko") ; do ln -s $( readlink $i).xz $i.xz ; rm $i ; done
     cd - 1>/dev/null
   fi
@@ -1986,8 +1983,7 @@ compress_firmware()
     cd $PKG/$ARCH-installer-filesystem
     #find ./lib/firmware -type f -exec xz -9f -C crc32 {} \;
     # Do this one in parallel instead:
-    # Salix: use xargs -P, GNU parallel is not available on Salix:
-    find ./lib/firmware -type f -print0 | xargs -0 -r -n 32 -P $(nproc) xz -9f -C crc32
+    find ./lib/firmware -type f | parallel xz -9f -C crc32
     for i in $(find ./lib/firmware -type l) ; do ln -s $( readlink $i).xz $i.xz ; rm $i ; done
     cd - 1>/dev/null
   fi
@@ -2010,14 +2006,7 @@ add_netfirmware()
   mkdir -p -m755 $TMP/extract-packages
 
   # Unpack the kernel firmware:
-  if [ ! "$ADD_DRMFIRMWARE" = "1" ]; then
-    # Salix: only extract the firmware we need, the whole package needs
-    # about 2GB of disk space:
-    tar -C $TMP/extract-packages -xf ${KERNELFW_PKG} --wildcards \
-      $(for FMW in $NETFIRMWARE ; do echo "lib/firmware/${FMW}*" ; done)
-  else
-    installpkg --root $TMP/extract-packages ${KERNELFW_PKG}
-  fi
+  installpkg --root $TMP/extract-packages ${KERNELFW_PKG}
 
   # Add the firmware:
   for FMW in $NETFIRMWARE ; do
@@ -2208,13 +2197,7 @@ if [ ! -f etc/ld.so.conf ]; then
 /usr/lib${LIBDIRSUFFIX}
 EOF
 fi
-if [ -n "$FAKEROOTKEY" ]; then
-  # Salix: chroot() is not faked by fakeroot, so run ldconfig inside an
-  # unprivileged user namespace instead:
-  env -u LD_PRELOAD -u LD_LIBRARY_PATH unshare -r /sbin/ldconfig -r .
-else
-  ldconfig -r.
-fi
+ldconfig -r.
 
 ## Find any remaining dangling symlinks.
 #echo "--- Finding any dangling symlinks ---"

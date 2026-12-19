@@ -8,7 +8,9 @@
 #
 # It uses the build_installer.sh script from the Slackware installer
 # sources (in slack-installer/), and the busybox, dropbear, nano,
-# bricktick and dnsmasq sources that come with it.
+# bricktick and dnsmasq sources that come with it. build_installer.sh is
+# kept as it is upstream; the Salix changes to it are in
+# build_installer.sh.salix.patch, which is applied to a copy of it.
 #
 # No root privileges are needed, everything runs under fakeroot.
 #
@@ -50,7 +52,7 @@ if [[ "$arch" != "x86_64" ]]; then
 fi
 SLACKDIR=slackware64
 
-for i in fakeroot unshare xz cpio depmod; do
+for i in fakeroot unshare xz cpio depmod patch; do
 	if ! PATH=/sbin:/usr/sbin:$PATH which $i > /dev/null 2>&1; then
 		echo "$i is needed, but not found."
 		exit 1
@@ -151,6 +153,16 @@ for i in busybox dropbear nano bricktick dnsmasq; do
 	ln -s $INSTALLERSRC/$i $WORK/sources/$i
 done
 
+# Apply the Salix changes to a copy of build_installer.sh. It looks for
+# module-blacklist next to itself.
+if ! patch -s --no-backup-if-mismatch -o $WORK/build_installer.sh \
+	$CWD/slack-installer/build_installer.sh \
+	< $CWD/slack-installer/build_installer.sh.salix.patch; then
+	echo "build_installer.sh.salix.patch doesn't apply any more, update it."
+	exit 1
+fi
+ln -s $CWD/slack-installer/module-blacklist $WORK/module-blacklist
+
 mkdir -p $WORK/tmp $WORK/lock
 echo "Building the installer initrd (see $WORK/build.log)..."
 (
@@ -164,7 +176,7 @@ echo "Building the installer initrd (see $WORK/build.log)..."
 		KERNELFW_PKG="$SLACKROOT/$SLACKDIR/a/kernel-firmware-*.t?z" \
 		INSTALLERVERSION=$VER \
 		NUMJOBS="-j$(nproc)" \
-		bash $CWD/slack-installer/build_installer.sh -nu < /dev/null
+		bash $WORK/build_installer.sh -nu < /dev/null
 ) > $WORK/build.log 2>&1 || {
 	echo "Build failed, see $WORK/build.log"
 	exit 1
