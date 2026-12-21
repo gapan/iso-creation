@@ -14,7 +14,6 @@ atk
 audiofile
 bdftopcf
 bubblewrap
-c-ares
 cairo
 cmake-nogui
 colord
@@ -51,7 +50,6 @@ freetype
 fribidi
 fslsfonts
 fstobdf
-fuse3
 garcon
 gcc
 gcc-g++
@@ -135,6 +133,7 @@ libatasmart
 libblockdev
 libbluray
 libbytesize
+libcanberra
 libcdio-paranoia
 libdbusmenu
 libdisplay-info
