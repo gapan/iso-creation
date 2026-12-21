@@ -14,10 +14,7 @@ GRUB as the boot loader.
 ```sh
 ./01-downloadpackages.sh 15.0 xfce x86_64
 ./02-arrangepackages.sh
-./03-createdep.sh
-./04-md5andlist.sh
-./05-packagestxt.sh
-./06-cleanup.sh
+./03-metadata.sh
 ./07-initrd.sh
 ./08-isolinux.sh
 ./09-kernel.sh
@@ -96,24 +93,17 @@ Creates the `iso/salix/` package tree. Each package from the cache goes into
 the directory of the list it is in: `aaa`, `kernels`, `core`, `efi`, `basic`,
 `efi-gui`, `full` or `settings`.
 
-### 03-createdep.sh
+### 03-metadata.sh
 
-Writes a `.dep` file with the dependencies of every package, from the
-slapt-get package data.
+Creates the files that describe the packages in `iso/salix/`:
 
-### 04-md5andlist.sh
+- a `.md5` and a `.desc` file next to every package;
+- `iso/CHECKSUMS.md5` and `iso/PACKAGELIST`;
+- `iso/PACKAGES.TXT.gz`, so that the ISO can be used as a slapt-get repository
+  (see `README.iso`). The dependencies in it come from the slapt-get package
+  data.
 
-Writes `iso/CHECKSUMS.md5` and `iso/PACKAGELIST`.
-
-### 05-packagestxt.sh
-
-Writes `iso/PACKAGES.TXT.gz`, so that the ISO can be used as a slapt-get
-repository (see `README.iso`).
-
-### 06-cleanup.sh
-
-Removes the temporary `.dep`, `.txt` and `.meta` files from the package tree,
-and the `lists` symlink.
+It also removes the `lists` symlink.
 
 ### 07-initrd.sh
 
