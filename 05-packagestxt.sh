@@ -27,6 +27,8 @@ find ./iso/salix -type f -name '*.t[glx]z' -printf '%s %p\n' | awk '{
 	sub(/.*\//, "", name)
 	location = pkg
 	sub(/\/[^\/]*$/, "", location)
+	# The location has to be relative to the root of the ISO
+	sub(/^\.\/iso\//, "./", location)
 	pkgname = name
 	# Skip anything that is not named like a package
 	if (!sub(/-[^-]*-[^-]*-[^-]*$/, "", pkgname)) next
