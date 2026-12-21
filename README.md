@@ -161,7 +161,7 @@ Creates the UEFI boot files, without root:
 
 - `efi/EFI/BOOT/bootx64.efi`, a GRUB EFI image;
 - the GRUB menus, from `efi-files/grub` and the Slackware tree;
-- `isolinux/x86_64/efiboot.img`, the El Torito EFI boot image, labelled
+- `efi/efiboot.img`, the El Torito EFI boot image, labelled
   `SALIXEFI`.
 
 The installer ignores a partition with that label when it looks for EFI

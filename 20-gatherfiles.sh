@@ -19,9 +19,8 @@ else
 	edition=`cat EDITION | tr '[:upper:]' '[:lower:]'`
 fi
 
-# 08-isolinux.sh deletes efiboot.img, so 10-efi-grub.sh has to run after it
-if [ "$arch" = "x86_64" ] && [ ! -f isolinux/$arch/efiboot.img ]; then
-	echo "No isolinux/$arch/efiboot.img, run 10-efi-grub.sh first."
+if [ "$arch" = "x86_64" ] && [ ! -f efi/efiboot.img ]; then
+	echo "No efi/efiboot.img, run 10-efi-grub.sh first."
 	exit 1
 fi
 
@@ -36,6 +35,7 @@ cp README.iso iso/README
 
 if [ $arch == "x86_64" ]; then
 	cp -r efi/EFI iso/
+	cp efi/efiboot.img iso/isolinux/
 fi
 
 if [ $edition == "none" ]; then

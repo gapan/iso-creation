@@ -7,7 +7,7 @@
 #   that finds the iso by looking for the kernel and then loads
 #   /EFI/BOOT/grub.cfg from it
 # - efi/EFI/BOOT/{grub.cfg,osdetect.cfg,tools.cfg}, the GRUB menus
-# - isolinux/x86_64/efiboot.img, the El Torito EFI boot image, a FAT
+# - efi/efiboot.img, the El Torito EFI boot image, a FAT
 #   image that includes bootx64.efi
 #
 # The kernel and initrd are not copied in EFI/BOOT, the GRUB menu uses
@@ -63,7 +63,7 @@ SLACKREPO=${SLACKREPO:-/mnt/repos/$arch/slackware-$VER}
 MIRROR=https://download.salixos.org/$arch/slackware-$VER
 
 rm -rf efi
-mkdir -p efi/EFI/BOOT isolinux/$arch
+mkdir -p efi/EFI/BOOT
 
 # The embedded config finds the iso by looking for a file that only
 # exists there. This needs to match what is actually in the iso!
@@ -101,13 +101,12 @@ done
 # /EFI/BOOT. Files are copied in with mtools, so that we don't need to
 # mount it.
 echo "Creating efiboot.img..."
-rm -f isolinux/$arch/efiboot.img
 # Make it large enough for bootx64.efi, with some room to spare
 SIZE=$(( $(stat -c %s efi/EFI/BOOT/bootx64.efi) / 1024 + 512 ))
 [ $SIZE -lt 1440 ] && SIZE=1440
-/sbin/mkfs.fat -F 12 -n SALIXEFI -C isolinux/$arch/efiboot.img $SIZE > /dev/null
-mmd -i isolinux/$arch/efiboot.img ::/EFI ::/EFI/BOOT
-mcopy -i isolinux/$arch/efiboot.img efi/EFI/BOOT/bootx64.efi ::/EFI/BOOT/
+/sbin/mkfs.fat -F 12 -n SALIXEFI -C efi/efiboot.img $SIZE > /dev/null
+mmd -i efi/efiboot.img ::/EFI ::/EFI/BOOT
+mcopy -i efi/efiboot.img efi/EFI/BOOT/bootx64.efi ::/EFI/BOOT/
 
 echo "DONE!"
 set +e
