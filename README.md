@@ -99,7 +99,7 @@ the directory of the list it is in: `aaa`, `kernels`, `core`, `efi`, `basic`,
 ### 03-createdep.sh
 
 Writes a `.dep` file with the dependencies of every package, from the
-slapt-get package data. This takes a few minutes.
+slapt-get package data.
 
 ### 04-md5andlist.sh
 

@@ -7,73 +7,73 @@ if [ "$UID" -eq "0" ]; then
 	exit 1
 fi
 
-function gen_packages_txt {
-	echo '' > iso/PACKAGES.TXT
-	find ./iso/salix -type f -name '*.meta' -exec cat {} \; >> iso/PACKAGES.TXT
-	cat iso/PACKAGES.TXT | gzip -9 -c - > iso/PACKAGES.TXT.gz
-	rm iso/PACKAGES.TXT
-}
-
-function gen_meta {
-	unset REQUIRED CONFLICTS SUGGESTS
-	if [ ! -f $1 ]; then
-		echo "File not found: $1"
-		exit 1;
-	fi
-		if [ "`echo $1|grep -E '(.*{1,})\-(.*[\.\-].*[\.\-].*).t[glx]z[ ]{0,}$'`" == "" ]; then
-			return;
-		fi
-	NAME=$(echo $1|sed -re "s/(.*\/)(.*.t[glx]z)$/\2/")
-	PKGNAME=`echo $NAME | sed "s/\(.*\)-\(.*\)-\(.*\)-\(.*\)\.t[glx]z/\1/"`
-	LOCATION=$(echo $1|sed -re "s/(.*)\/(.*.t[glx]z)$/\1/")
-	if [[ `echo $1 | grep "tgz$"` ]]; then
-		SIZE=$( expr `gunzip -l $1 |tail -1|awk '{print $1}'` / 1024 )
-		USIZE=$( expr `gunzip -l $1 |tail -1|awk '{print $2}'` / 1024 )
-	elif [[ `echo $1 | grep "t[lx]z$"` ]]; then
-		SIZE=$( expr `ls -l $1 | awk '{print $5}'` / 1024 )
-		#USIZE is only an appoximation, nothing similar to gunzip -l for lzma yet
-		USIZE=$[$SIZE * 4 ]
-	fi
-	
-	METAFILE=${NAME%t[glx]z}meta
-	
-	if test -f $LOCATION/${NAME%t[glx]z}dep
-	then
-		REQUIRED="`cat $LOCATION/${NAME%t[glx]z}dep`"
-	fi
-	echo "PACKAGE NAME:  $NAME" > $LOCATION/$METAFILE
-	if [ -n "$DL_URL" ]; then
-		echo "PACKAGE MIRROR:  $DL_URL" >> $LOCATION/$METAFILE
-	fi
-	echo "PACKAGE LOCATION:  $LOCATION" >> $LOCATION/$METAFILE
-	echo "PACKAGE SIZE (compressed):  $SIZE K" >> $LOCATION/$METAFILE
-	echo "PACKAGE SIZE (uncompressed):  $USIZE K" >> $LOCATION/$METAFILE
-	echo "PACKAGE REQUIRED:  $REQUIRED" >> $LOCATION/$METAFILE
-	echo "PACKAGE DESCRIPTION:" >> $LOCATION/$METAFILE
-	if test -f $LOCATION/${NAME%t[glx]z}txt
-	then
-		cat $LOCATION/${NAME%t[glx]z}txt |grep -E '[^[:space:]]*\:'|grep -v '^#' >> $LOCATION/$METAFILE
-		sed "s/^$PKGNAME://" $LOCATION/${NAME%t[glx]z}txt > $LOCATION/${NAME%t[glx]z}desc 
-	else
-		if [[ `echo $1 | grep "tgz$"` ]]; then
-			tar xfO $1 install/slack-desc |grep -E '[^[:space:]]*\:'|grep -v '^#' > $LOCATION/${NAME%t[glx]z}txt
-			cat $LOCATION/${NAME%t[glx]z}txt |grep -E '[^[:space:]]*\:'|grep -v '^#' >> $LOCATION/$METAFILE
-			sed "s/^$PKGNAME://" $LOCATION/${NAME%t[glx]z}txt > $LOCATION/${NAME%t[glx]z}desc 
-		elif [[ `echo $1 | grep "t[x]z$"` ]]; then
-			xz -c -d $1 | tar xO install/slack-desc |grep -E '[^[:space:]]*\:'|grep -v '^#' > $LOCATION/${NAME%t[glx]z}txt
-			cat $LOCATION/${NAME%t[glx]z}txt |grep -E '[^[:space:]]*\:'|grep -v '^#' >> $LOCATION/$METAFILE
-			sed "s/^$PKGNAME://" $LOCATION/${NAME%t[glx]z}txt > $LOCATION/${NAME%t[glx]z}desc 
-		elif [[ `echo $1 | grep "t[l]z$"` ]]; then
-			lzma -c -d $1 | tar xO install/slack-desc |grep -E '[^[:space:]]*\:'|grep -v '^#' > $LOCATION/${NAME%t[glx]z}txt
-			cat $LOCATION/${NAME%t[glx]z}txt |grep -E '[^[:space:]]*\:'|grep -v '^#' >> $LOCATION/$METAFILE
-			sed "s/^$PKGNAME://" $LOCATION/${NAME%t[glx]z}txt > $LOCATION/${NAME%t[glx]z}desc 
-		fi
-	fi
-	echo "" >> $LOCATION/$METAFILE
-}
-
-for pkg in `find ./iso/salix -type f -name '*.t[glx]z' -print`
+# Get the descriptions of the packages that don't have a .txt file yet.
+# slack-desc is almost always near the start of a package, so stop reading
+# when it is found, instead of decompressing the whole package.
+find ./iso/salix -type f -name '*.t[glx]z' -print | while read pkg
 do
-	gen_meta $pkg
+	TXT=${pkg%t[glx]z}txt
+	[ -f $TXT ] || tar xOf $pkg --occurrence=1 install/slack-desc | \
+		awk '/:/ && !/^#/' > $TXT
 done
-gen_packages_txt
+
+# Write a .meta and a .desc file for every package
+find ./iso/salix -type f -name '*.t[glx]z' -printf '%s %p\n' | awk '{
+	bytes = $1
+	pkg = $2
+	base = pkg
+	sub(/t[glx]z$/, "", base)
+	name = pkg
+	sub(/.*\//, "", name)
+	location = pkg
+	sub(/\/[^\/]*$/, "", location)
+	# The location has to be relative to the root of the ISO
+	sub(/^\.\/iso\//, "./", location)
+	pkgname = name
+	# Skip anything that is not named like a package
+	if (!sub(/-[^-]*-[^-]*-[^-]*$/, "", pkgname)) next
+
+	size = int(bytes / 1024)
+	# This is only an approximation, there is nothing as fast as gunzip -l
+	# that works for all xz and lzma files
+	usize = size * 4
+	if (pkg ~ /tgz$/) {
+		cmd = "gunzip -l " pkg " | tail -n 1"
+		cmd | getline line
+		close(cmd)
+		split(line, sizes)
+		size = int(sizes[1] / 1024)
+		usize = int(sizes[2] / 1024)
+	}
+
+	required = ""
+	getline required < (base "dep")
+	close(base "dep")
+
+	meta = base "meta"
+	desc = base "desc"
+	print "PACKAGE NAME:  " name > meta
+	if (ENVIRON["DL_URL"] != "")
+		print "PACKAGE MIRROR:  " ENVIRON["DL_URL"] > meta
+	print "PACKAGE LOCATION:  " location > meta
+	print "PACKAGE SIZE (compressed):  " size " K" > meta
+	print "PACKAGE SIZE (uncompressed):  " usize " K" > meta
+	print "PACKAGE REQUIRED:  " required > meta
+	print "PACKAGE DESCRIPTION:" > meta
+	printf "" > desc
+	while ((getline line < (base "txt")) > 0) {
+		if (line ~ /:/ && line !~ /^#/) print line > meta
+		if (index(line, pkgname ":") == 1)
+			line = substr(line, length(pkgname) + 2)
+		print line > desc
+	}
+	close(base "txt")
+	print "" > meta
+	close(meta)
+	close(desc)
+}'
+
+{
+	echo ''
+	find ./iso/salix -type f -name '*.meta' -exec cat {} +
+} | gzip -9 -c - > iso/PACKAGES.TXT.gz
