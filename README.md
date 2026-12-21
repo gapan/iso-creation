@@ -23,6 +23,12 @@ GRUB as the boot loader.
 ./99-createiso.sh 15.0
 ```
 
+or all of them in one go, stopping if one of them fails:
+
+```sh
+./build.sh 15.0 xfce
+```
+
 This creates `salix64-xfce-15.0.iso` and `salix64-xfce-15.0.pkglist` (the
 package list, for Distrowatch) in this directory. A full Xfce build takes
 about 20 minutes.
@@ -63,6 +69,15 @@ Disk space: the downloaded packages, the `iso` tree and the ISO need about 2
 GB each for Xfce. 07 needs about 2 GB more while it runs (see `WORK` below).
 
 ## The scripts
+
+### build.sh VERSION EDITION [ISOVERSION]
+
+Runs all the scripts below in order, except for 11, and stops at the first one
+that fails. After fixing the problem, the build can be continued by running
+the rest of the scripts by hand.
+
+ISOVERSION is the version for 99, for example `15.0beta1`. The default is
+VERSION. Only x86_64 ISOs can be built, because 07 doesn't support i486.
 
 ### 01-downloadpackages.sh VERSION EDITION ARCH
 
