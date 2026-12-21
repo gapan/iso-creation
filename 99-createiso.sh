@@ -35,6 +35,11 @@ else
 	arch=`cat ARCH`
 fi
 
+if [ "$arch" = "x86_64" ] && [ ! -f iso/isolinux/efiboot.img ]; then
+	echo "No iso/isolinux/efiboot.img, run 10-efi-grub.sh and 20-gatherfiles.sh first."
+	exit 1
+fi
+
 # The version can be given as an argument. Otherwise it is asked for,
 # with the one in the VERSION file as the default.
 if [ $# -gt 1 ]; then

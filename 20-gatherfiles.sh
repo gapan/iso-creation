@@ -19,6 +19,12 @@ else
 	edition=`cat EDITION | tr '[:upper:]' '[:lower:]'`
 fi
 
+# 08-isolinux.sh deletes efiboot.img, so 10-efi-grub.sh has to run after it
+if [ "$arch" = "x86_64" ] && [ ! -f isolinux/$arch/efiboot.img ]; then
+	echo "No isolinux/$arch/efiboot.img, run 10-efi-grub.sh first."
+	exit 1
+fi
+
 rm -rf iso/{isolinux,kernels,README,EFI}
 
 mkdir -p iso/isolinux
