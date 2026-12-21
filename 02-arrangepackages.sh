@@ -12,6 +12,25 @@ else
 	export ARCH=`cat ARCH`
 fi
 
+if [ ! -d lists/ ]; then
+	echo "No lists, run 01-downloadpackages.sh first."
+	exit 1
+fi
+
+if [ -z "`find slapt/cache -name '*.t[gx]z' 2> /dev/null | head -n 1`" ]; then
+	echo "No packages in slapt/cache, run 01-downloadpackages.sh first."
+	exit 1
+fi
+
+set -e
+
+# A package can be in more than one list, it goes where the first one says
+move() {
+	if [ -f $1 ]; then
+		mv $1 $2
+	fi
+}
+
 rm -rf iso
 rm -rf temp
 mkdir -p iso/salix/{aaa,kernels,core,settings}
@@ -29,7 +48,7 @@ if [ -f lists/FULL ]; then
 fi
 mkdir -p temp
 
-find slapt/cache -name "*.t[gx]z" -exec cp {} temp/ \;
+find slapt/cache -name "*.t[gx]z" -exec cp -t temp/ {} +
 
 for i in `cat lists/AAA`; do
 	find temp/ | grep /$i- | sed "/$i-.*-.*-.*-.*/d" >> temp/AAALIST
@@ -71,41 +90,41 @@ for i in `cat lists/SETTINGS`; do
 done
 
 for i in `cat temp/AAALIST`; do
-	mv $i iso/salix/aaa/
+	move $i iso/salix/aaa/
 done
 
 for i in `cat temp/KERNELLIST`; do
-	mv $i iso/salix/kernels/
+	move $i iso/salix/kernels/
 done
 
 for i in `cat temp/CORELIST`; do
-	mv $i iso/salix/core/
+	move $i iso/salix/core/
 done
 
 if [[ "$ARCH" == "x86_64" ]]; then
 	for i in `cat temp/EFILIST`; do
-		mv $i iso/salix/efi/
+		move $i iso/salix/efi/
 	done
 fi
 
 if [ -f lists/BASIC ]; then
 	for i in `cat temp/BASICLIST`; do
-		mv $i iso/salix/basic/
+		move $i iso/salix/basic/
 	done
 	if [[ "$ARCH" == "x86_64" ]]; then
 		for i in `cat temp/EFIGUILIST`; do
-			mv $i iso/salix/efi-gui/
+			move $i iso/salix/efi-gui/
 		done
 	fi
 fi
 
 if [ -f lists/FULL ]; then
 	for i in `cat temp/FULLLIST`; do
-		mv $i iso/salix/full/
+		move $i iso/salix/full/
 	done
 fi
 
 for i in `cat temp/SETTINGSLIST`; do
-	mv $i iso/salix/settings/
+	move $i iso/salix/settings/
 done
 

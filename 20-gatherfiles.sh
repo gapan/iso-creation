@@ -24,6 +24,8 @@ if [ "$arch" = "x86_64" ] && [ ! -f efi/efiboot.img ]; then
 	exit 1
 fi
 
+set -e
+
 rm -rf iso/{isolinux,kernels,README,EFI}
 
 mkdir -p iso/isolinux

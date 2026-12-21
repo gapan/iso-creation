@@ -382,6 +382,7 @@ fi
 
 echo "Packing the initrd..."
 (
+	set -o pipefail
 	cd $TREE
 	find . -print | cpio -o --quiet --owner root:root -H newc \
 	| xz -9 -C crc32 > $CWD/initrd/$arch/initrd.img

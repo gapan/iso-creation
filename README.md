@@ -84,8 +84,9 @@ its GPG keyring, which is always `/etc/slapt-get`. 01 works around that:
 - it imports the repository keys into that keyring, so signatures are still
   checked.
 
-At the end it shows the packages that couldn't be found. The full log is in
-`download-$arch.log`.
+At the end it shows the packages that couldn't be found. They are skipped, but
+if any other package can't be downloaded it exits with an error. The full log
+is in `download-$arch.log`.
 
 ### 02-arrangepackages.sh
 

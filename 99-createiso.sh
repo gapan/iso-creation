@@ -69,8 +69,8 @@ if [ "$arch" = "x86_64" ]; then
 	EFIOPTIONS="-eltorito-alt-boot -e isolinux/efiboot.img"
 fi
 
-(
-  cd iso
+if ! (
+  cd iso && \
   xorriso -as mkisofs \
     -iso-level 3 \
     -full-iso9660-filenames \
@@ -85,7 +85,10 @@ fi
     -volid "Salix-${ver}" \
     -output ../salix${LIBDIRSUFFIX}-${edition}-${ver}.iso \
     .
-)
+); then
+	echo "ERROR: Creating the ISO failed"
+	exit 1
+fi
 
 # Distrowatch like to have this easily accessible
 cp iso/PACKAGELIST salix${LIBDIRSUFFIX}-${edition}-${ver}.pkglist
