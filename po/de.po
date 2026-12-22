@@ -1119,7 +1119,7 @@ msgstr "HINZUFÜGEN DER FAT- ODER NTFS-PARTITIONEN ABGESCHLOSSEN"
 
 #: ../initrd-scripts/usr-lib-setup/SeTEFI:40
 msgid "NO EFI SYSTEM PARTITION FOUND"
-msgstr ""
+msgstr "KEINE EFI SYSTEMPARTITION GEFUNDEN"
 
 #: ../initrd-scripts/usr-lib-setup/SeTEFI:41
 msgid ""
@@ -1128,6 +1128,11 @@ msgid ""
 "partition type set to 'EFI System'. Create one using cfdisk, gdisk or "
 "parted, and then run setup again."
 msgstr ""
+"Es wurde keine EFI-Systempartition gefunden, daher kann der Bootloader "
+"nicht installiert werden. Eine EFI-Systempartition ist eine "
+"FAT-formatierte Partition, deren Partitionstyp auf „EFI System“ gesetzt "
+"ist. Erstellen Sie eine mit cfdisk, gdisk oder parted und starten Sie "
+"danach setup erneut."
 
 #: ../initrd-scripts/usr-lib-setup/SeTEFI:74
 #, sh-format
@@ -1169,41 +1174,51 @@ msgstr "Vorbereiten zur Konfiguration des neuen Linuxsystems..."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:154
 msgid "GRUB INSTALLATION FAILED"
-msgstr ""
+msgstr "GRUB-INSTALLATION FEHLGESCHLAGEN"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:159
 msgid ""
 "The full log is in /var/log/setup/tmp/grub-install.log. You will need to "
 "install a boot loader manually, or your new system will not boot."
 msgstr ""
+"Das vollständige Protokoll finden Sie in "
+"/var/log/setup/tmp/grub-install.log. Sie müssen einen Bootloader manuell "
+"installieren, da Ihr neues System sonst nicht startet."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:173
 msgid ""
 "No EFI System Partition is mounted on /boot/efi, so GRUB cannot be "
 "installed."
 msgstr ""
+"Unter /boot/efi ist keine EFI-Systempartition eingehängt, daher kann GRUB "
+"nicht installiert werden."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:176
 msgid "Installing GRUB to the EFI System Partition..."
-msgstr ""
+msgstr "Installiere GRUB auf die EFI-Systempartition..."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:180
 msgid "GRUB could not be installed to the EFI System Partition."
-msgstr ""
+msgstr "GRUB konnte nicht auf der EFI-Systempartition installiert werden."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:209
 msgid "No disks were found to install GRUB to."
 msgstr ""
+"Es wurden keine Datenträger gefunden, auf denen GRUB installiert werden "
+"könnte."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:214
 msgid "INSTALL GRUB"
-msgstr ""
+msgstr "GRUB INSTALLIEREN"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:216
 msgid ""
 "Select the disk where GRUB will be installed (in the Master Boot Record). "
 "This is usually the disk that holds your root partition:"
 msgstr ""
+"Wählen Sie die Festplatte aus, auf der GRUB installiert werden soll (im "
+"Master Boot Record). Dies ist normalerweise die Festplatte, auf der sich "
+"Ihre Root-Partition befindet:"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:219
 msgid "(Do not install boot loader)"
@@ -1211,19 +1226,19 @@ msgstr "(Keinen Bootloader installieren)"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:230
 msgid "Installing GRUB to"
-msgstr ""
+msgstr "Installiere GRUB auf"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:233
 msgid "GRUB could not be installed to"
-msgstr ""
+msgstr "GRUB konnte nicht installiert werden auf"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:249
 msgid "Creating the GRUB configuration file..."
-msgstr ""
+msgstr "Erstelle die GRUB-Konfigurationsdatei..."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:252
 msgid "The GRUB configuration file could not be created."
-msgstr ""
+msgstr "Die GRUB-Konfigurationsdatei konnte nicht erstellt werden."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:297
 msgid "Loading locales..."
@@ -1298,6 +1313,9 @@ msgid ""
 " BIOS systems with a GPT partition table, it needs a small (1MB) BIOS boot "
 "partition instead."
 msgstr ""
+"HINWEIS: Der GRUB-Bootloader benötigt auf UEFI-Systemen eine "
+"EFI-Systempartition. Auf BIOS-Systemen mit GPT-Partitionstabelle benötigt "
+"er stattdessen eine kleine (1 MB) BIOS-Boot-Partition."
 
 #: ../initrd-scripts/usr-lib-setup/SeTdisk:32
 msgid "You usually need at least 2 partitions:"
@@ -1535,7 +1553,7 @@ msgstr "FORMATIERE"
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:29
 #, sh-format
 msgid "Formatting $ArG1 with filesystem f2fs."
-msgstr ""
+msgstr "Formatiere \"$ArG1\" mit dem Dateisystem f2fs."
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:30
 #, sh-format
@@ -1544,6 +1562,9 @@ msgid ""
 "Size: $SIZE \n"
 "Filesystem type: f2fs"
 msgstr ""
+"Formatiere \"$ArG1\"...\n"
+"Größe in 1K-Blöcken: $SIZE \n"
+"Dateisystem-Typ: f2fs"
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:48
 #, sh-format
@@ -1701,7 +1722,7 @@ msgstr "Btrfs ist ein B-tree Copy-On-Write-Dateisystem."
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:271
 msgid "F2FS is a Flash-Friendly File System."
-msgstr ""
+msgstr "F2FS ist ein Flash-freundliches Dateisystem."
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:276
 msgid ""
@@ -1754,7 +1775,7 @@ msgstr "Btrfs B-tree Copy-On-Write-Dateisystem"
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:312
 msgid "Flash-Friendly File System"
-msgstr ""
+msgstr "Flash-freundliches Dateisystem"
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:315
 msgid "SGI's Journaling Filesystem"
