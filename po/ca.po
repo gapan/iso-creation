@@ -3,166 +3,166 @@
 # This file is distributed under the same license as the PACKAGE package.
 # 
 # Translators:
-# Davidmp <medipas@gmail.com>, 2016
+# Davidmp <medipas@gmail.com>, 2016,2026
 # gapan <vlahavas@gmail.com>, 2022
 msgid ""
 msgstr ""
 "Project-Id-Version: Salix\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2016-08-08 18:53+0300\n"
+"POT-Creation-Date: 2026-12-22 18:53+0200\n"
 "PO-Revision-Date: 2016-05-26 20:33+0000\n"
-"Last-Translator: gapan <vlahavas@gmail.com>, 2022\n"
-"Language-Team: Catalan (http://www.transifex.com/gapan/salix/language/ca/)\n"
+"Last-Translator: Davidmp <medipas@gmail.com>, 2016,2026\n"
+"Language-Team: Catalan (http://app.transifex.com/gapan/salix/language/ca/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ca\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../initrd-scripts/usr-lib-setup/setup:51
+#: ../initrd-scripts/usr-lib-setup/setup:58
 msgid "WELCOME TO THE SALIX INSTALLATION"
 msgstr "BENVINGUT A LA INSTAL·LACIÓ DE SALIX"
 
-#: ../initrd-scripts/usr-lib-setup/setup:52
+#: ../initrd-scripts/usr-lib-setup/setup:59
 msgid "Keep the current keymap"
 msgstr "Mantén la disposició de teclat actual"
 
-#: ../initrd-scripts/usr-lib-setup/setup:53
+#: ../initrd-scripts/usr-lib-setup/setup:60
 msgid "Select another keymap"
 msgstr "Seleccioneu una altra disposició de teclat"
 
-#: ../initrd-scripts/usr-lib-setup/setup:54
+#: ../initrd-scripts/usr-lib-setup/setup:61
 #, sh-format
 msgid ""
 "Welcome to the installation of Salix, The Bonsai OS!\n"
 "Before you proceed with the rest of the installation, you might want to select your keyboard map (keymap). The current keymap is $KMAP."
 msgstr "Benvingut a la instal·lació de Salix, el sistema operatiu bonsai!\nAbans de procedir a la resta de la instal·lació, és possible que vulgueu seleccionar la disposició del teclat (mapa de tecles). El teclat actual és $KMAP."
 
-#: ../initrd-scripts/usr-lib-setup/setup:63
+#: ../initrd-scripts/usr-lib-setup/setup:69
 msgid "Salix Installation"
 msgstr "Instal·lació de Salix"
 
-#: ../initrd-scripts/usr-lib-setup/setup:64
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:117
+#: ../initrd-scripts/usr-lib-setup/setup:70
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:112
 #: ../initrd-scripts/usr-lib-setup/SeTkeymap:20
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:323
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:414
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:349
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:442
 msgid "Select"
 msgstr "Selecciona"
 
-#: ../initrd-scripts/usr-lib-setup/setup:65
+#: ../initrd-scripts/usr-lib-setup/setup:71
 msgid "Exit installation"
 msgstr "Surt de la instal·lació"
 
-#: ../initrd-scripts/usr-lib-setup/setup:67
+#: ../initrd-scripts/usr-lib-setup/setup:73
 msgid "You may now proceed with the installation by pressing the ENTER key."
 msgstr "Ara podeu procedir a la instal·lació prement la tecla de RETORN."
 
-#: ../initrd-scripts/usr-lib-setup/setup:69
+#: ../initrd-scripts/usr-lib-setup/setup:75
 msgid ""
 "If you want to exit the installation and drop to a linux console, select "
 "'Exit installation'"
 msgstr "Si voleu sortir de la instal·lació i passar a una consola de Linux, seleccioneu \"Surt de la instal·lació\"."
 
-#: ../initrd-scripts/usr-lib-setup/setup:71
+#: ../initrd-scripts/usr-lib-setup/setup:77
 msgid "Install Salix using a step-by-step guide"
 msgstr "Instal·la Salix usant una guia de cada pas"
 
-#: ../initrd-scripts/usr-lib-setup/setup:96
+#: ../initrd-scripts/usr-lib-setup/setup:102
 msgid "NO LINUX PARTITIONS DETECTED"
 msgstr "NO S'HAN DETECTAT PARTICIONS DE LINUX"
 
-#: ../initrd-scripts/usr-lib-setup/setup:97
+#: ../initrd-scripts/usr-lib-setup/setup:103
 msgid ""
 "There don't seem to be any Linux partitions on this machine. You'll need to "
 "make at least one of these to install Linux. Either select AUTOINSTALL from "
 "the menu, or select INSTALL and use the partition editor to create one."
 msgstr "No sembla que hi hagi cap partició Linux en aquesta màquina. N'haureu de fer almenys una per intal·lar-hi Linux. O bé seleccioneu la instal·lació automàtica al menú o bé seleccioneu instal·lar i useu l'editor de particions per crear-ne una."
 
-#: ../initrd-scripts/usr-lib-setup/setup:105
+#: ../initrd-scripts/usr-lib-setup/setup:111
 msgid "NO EFI SYSTEM PARTITION DETECTED"
 msgstr "NO S'HA DETECTAT CAP PARTICIÓ DE SISTEMA EFI"
 
-#: ../initrd-scripts/usr-lib-setup/setup:106
+#: ../initrd-scripts/usr-lib-setup/setup:112
 msgid ""
 "This machine appears to be using EFI/UEFI, but no EFI System Partition was "
 "found."
 msgstr "Sembla que aquesta màquina usa EFI/UEFI, però no s'ha trobat cap partició EFI al sistema."
 
-#: ../initrd-scripts/usr-lib-setup/setup:109
+#: ../initrd-scripts/usr-lib-setup/setup:115
 msgid ""
 "You'll need to make an EFI System Partition in order to boot from the hard "
 "drive."
 msgstr "Haureu de fer una partició EFI de sistema per tal d'arrencar des del disc dur."
 
-#: ../initrd-scripts/usr-lib-setup/setup:128
+#: ../initrd-scripts/usr-lib-setup/setup:138
 msgid "Can't umount /var/log/mount.  Reboot machine and run setup again."
 msgstr "No es pot desmuntar /var/log/mount. Reinicieu la màquina i inicieu la configuració un altre cop."
 
-#: ../initrd-scripts/usr-lib-setup/setup:135
+#: ../initrd-scripts/usr-lib-setup/setup:145
 msgid "Mount table corrupt.  Reboot machine and run setup again."
 msgstr "Taula de muntatges corrupta. Reinicieu la màquina i inicieu la configuració un altre cop."
 
-#: ../initrd-scripts/usr-lib-setup/setup:168
+#: ../initrd-scripts/usr-lib-setup/setup:178
 msgid "No Source Selected"
 msgstr "No s'ha seleccionat cap font"
 
-#: ../initrd-scripts/usr-lib-setup/setup:169
+#: ../initrd-scripts/usr-lib-setup/setup:179
 msgid "The installer does not know where to find the source packages..."
 msgstr "L'instal·lador no sap on trobar els paquets font..."
 
-#: ../initrd-scripts/usr-lib-setup/setup:170
-#: ../initrd-scripts/usr-lib-setup/setup:188
+#: ../initrd-scripts/usr-lib-setup/setup:180
+#: ../initrd-scripts/usr-lib-setup/setup:198
 msgid "Press ENTER to return to the main menu."
 msgstr "Premeu RETORN per tornar al menú principal."
 
-#: ../initrd-scripts/usr-lib-setup/setup:179
+#: ../initrd-scripts/usr-lib-setup/setup:189
 msgid "CANNOT INSTALL SOFTWARE YET"
 msgstr "ENCARA NO ES POT INSTAL·LAR EL PROGRAMARI"
 
-#: ../initrd-scripts/usr-lib-setup/setup:180
+#: ../initrd-scripts/usr-lib-setup/setup:190
 msgid "Before you can install software, complete the following tasks:"
 msgstr "Abans que pugueu instal·lar programari, completeu les tasques següents:"
 
-#: ../initrd-scripts/usr-lib-setup/setup:182
+#: ../initrd-scripts/usr-lib-setup/setup:192
 msgid "Select your source media."
 msgstr "Seleccioneu la font de mitjans."
 
-#: ../initrd-scripts/usr-lib-setup/setup:183
+#: ../initrd-scripts/usr-lib-setup/setup:193
 msgid "Set up your target Linux partition(s)."
 msgstr "Establiu les particions Linux de destinació."
 
-#: ../initrd-scripts/usr-lib-setup/setup:185
+#: ../initrd-scripts/usr-lib-setup/setup:195
 msgid ""
 "You may also optionally remap your keyboard and set up your swap "
 "partition(s)."
 msgstr "També podeu tornar a assignar opcionalment el teclat i configurar les particions d'intercanvi."
 
-#: ../initrd-scripts/usr-lib-setup/setup:199
-#: ../initrd-scripts/usr-lib-setup/setup:214
-#: ../initrd-scripts/usr-lib-setup/setup:236
-#: ../initrd-scripts/usr-lib-setup/slackinstall:147
+#: ../initrd-scripts/usr-lib-setup/setup:209
+#: ../initrd-scripts/usr-lib-setup/setup:224
+#: ../initrd-scripts/usr-lib-setup/setup:246
+#: ../initrd-scripts/usr-lib-setup/slackinstall:160
 msgid "CORE"
 msgstr "MÍNIMA"
 
-#: ../initrd-scripts/usr-lib-setup/setup:201
-#: ../initrd-scripts/usr-lib-setup/setup:218
+#: ../initrd-scripts/usr-lib-setup/setup:211
+#: ../initrd-scripts/usr-lib-setup/setup:228
 msgid "SELECT INSTALLATION MODE"
 msgstr "SELECCIONEU EL MODE D'INSTAL·LACIÓ"
 
-#: ../initrd-scripts/usr-lib-setup/setup:203
-#: ../initrd-scripts/usr-lib-setup/setup:221
+#: ../initrd-scripts/usr-lib-setup/setup:213
+#: ../initrd-scripts/usr-lib-setup/setup:231
 msgid "Please select the installation mode you prefer from the following:"
 msgstr "Si us plau, seleccioneu el mode d'instal·lació que preferiu:"
 
-#: ../initrd-scripts/usr-lib-setup/setup:205
-#: ../initrd-scripts/usr-lib-setup/setup:226
+#: ../initrd-scripts/usr-lib-setup/setup:215
+#: ../initrd-scripts/usr-lib-setup/setup:236
 msgid ""
 "BASIC will only install a minimal graphical environment and a web browser."
 msgstr "BÀSICA: només s'instal·larà un entorn gràfic mínim i un navagador."
 
-#: ../initrd-scripts/usr-lib-setup/setup:207
-#: ../initrd-scripts/usr-lib-setup/setup:228
+#: ../initrd-scripts/usr-lib-setup/setup:217
+#: ../initrd-scripts/usr-lib-setup/setup:238
 msgid ""
 "CORE will install only the minimum essentials for your system to start in "
 "console mode (no graphical environment included) and is ideal if you are an "
@@ -170,77 +170,77 @@ msgid ""
 "specific purpose."
 msgstr "MÍNIMA: només s'instal·laran els elements essencials mínims perquè el sistema s'iniciï en mode de consola (sense entorn gràfic inclòs), és ideal si sou un usuari experimentat i voleu personalitzar completament la vostra instal·lació amb qualsevol fi específic."
 
-#: ../initrd-scripts/usr-lib-setup/setup:213
-#: ../initrd-scripts/usr-lib-setup/setup:235
+#: ../initrd-scripts/usr-lib-setup/setup:223
+#: ../initrd-scripts/usr-lib-setup/setup:245
 msgid "BASIC"
 msgstr "BÀSICA"
 
-#: ../initrd-scripts/usr-lib-setup/setup:213
-#: ../initrd-scripts/usr-lib-setup/setup:235
+#: ../initrd-scripts/usr-lib-setup/setup:223
+#: ../initrd-scripts/usr-lib-setup/setup:245
 msgid "Install a minimal graphical environment"
 msgstr "Instal·la un entorn gràfic mínim"
 
-#: ../initrd-scripts/usr-lib-setup/setup:214
-#: ../initrd-scripts/usr-lib-setup/setup:236
+#: ../initrd-scripts/usr-lib-setup/setup:224
+#: ../initrd-scripts/usr-lib-setup/setup:246
 msgid "Install a minimal console system"
 msgstr "Instal·la un sistema mínim de consola"
 
-#: ../initrd-scripts/usr-lib-setup/setup:223
+#: ../initrd-scripts/usr-lib-setup/setup:233
 msgid ""
 "FULL (default) will install everything. That includes one application per "
 "task, such as an office suite, a multimedia player, a CD/DVD burner etc."
 msgstr "COMPLETA (per defecte): s'instal·la tot. Això inclou una aplicació per tasca, com ara una suite d'oficina, un reproductor multimèdia, un gravador de CD/DVD, etc."
 
-#: ../initrd-scripts/usr-lib-setup/setup:234
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:138
-#: ../initrd-scripts/usr-lib-setup/slackinstall:162
+#: ../initrd-scripts/usr-lib-setup/setup:244
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:128
+#: ../initrd-scripts/usr-lib-setup/slackinstall:188
 msgid "FULL"
 msgstr "COMPLETA"
 
-#: ../initrd-scripts/usr-lib-setup/setup:234
+#: ../initrd-scripts/usr-lib-setup/setup:244
 msgid "Install everything"
 msgstr "Intal·la-ho tot"
 
-#: ../initrd-scripts/usr-lib-setup/setup:262
+#: ../initrd-scripts/usr-lib-setup/setup:281
 msgid "REPLACE /etc/fstab?"
 msgstr "ES REEMPLAÇA /etc/fstab?"
 
-#: ../initrd-scripts/usr-lib-setup/setup:263
+#: ../initrd-scripts/usr-lib-setup/setup:282
 msgid "You already have an /etc/fstab on your install partition."
 msgstr "Ja teniu un /etc/fstab a la partició d'instal·lació."
 
-#: ../initrd-scripts/usr-lib-setup/setup:266
+#: ../initrd-scripts/usr-lib-setup/setup:285
 msgid ""
 "If you were just adding software, you should probably keep your old "
 "/etc/fstab."
 msgstr "Si només estàveu afegint programari, probablement hauríeu de mantenir l'antic /etc/fstab."
 
-#: ../initrd-scripts/usr-lib-setup/setup:269
+#: ../initrd-scripts/usr-lib-setup/setup:288
 msgid ""
 "If you've changed your partitioning scheme, you should use the new "
 "/etc/fstab."
 msgstr "Si heu canviat l'esquema de particions, hauríeu d'usar el nou /etc/fstab."
 
-#: ../initrd-scripts/usr-lib-setup/setup:272
+#: ../initrd-scripts/usr-lib-setup/setup:291
 msgid "Do you want to replace your old /etc/fstab with the new one?"
 msgstr "Voleu reemplaçar l'antic /etc/fstab pel nou?"
 
-#: ../initrd-scripts/usr-lib-setup/setup:336
-#: ../initrd-scripts/usr-lib-setup/setup:343
+#: ../initrd-scripts/usr-lib-setup/setup:357
+#: ../initrd-scripts/usr-lib-setup/setup:364
 msgid "SALIX INSTALLATION IS COMPLETE"
 msgstr "LA INSTAL·LACIÓ DE SALIX HA ACABAT"
 
-#: ../initrd-scripts/usr-lib-setup/setup:337
-#: ../initrd-scripts/usr-lib-setup/setup:344
+#: ../initrd-scripts/usr-lib-setup/setup:358
+#: ../initrd-scripts/usr-lib-setup/setup:365
 msgid "Reboot now"
 msgstr "Reinicia ara"
 
-#: ../initrd-scripts/usr-lib-setup/setup:338
-#: ../initrd-scripts/usr-lib-setup/setup:345
+#: ../initrd-scripts/usr-lib-setup/setup:359
+#: ../initrd-scripts/usr-lib-setup/setup:366
 msgid "Exit to command line"
 msgstr "Surt a la línia d'ordres"
 
-#: ../initrd-scripts/usr-lib-setup/setup:339
+#: ../initrd-scripts/usr-lib-setup/setup:360
 msgid ""
 "System configuration and installation is complete. Please remove the "
 "installation disc. You can either select to reboot your system now or choose"
@@ -248,7 +248,7 @@ msgid ""
 "manual tweaking."
 msgstr "S'ha acabat la instal·lació i la configuració del sistema. Si us plau, traieu el disc d'instal·lació. Podeu reiniciar el sistema ara o sortir de la instal·lació i anar a parar a la línia d'ordres si voleu fer cap ajustament manual."
 
-#: ../initrd-scripts/usr-lib-setup/setup:346
+#: ../initrd-scripts/usr-lib-setup/setup:367
 msgid ""
 "System configuration and installation is complete. You can either select to "
 "reboot your system now or choose to exit the installation to the command "
@@ -532,7 +532,7 @@ msgid ""
 msgstr "Bé! Ja estem pel que fa a la configuració local, però ara hem de saber on trobar els paquets de programari per instal·lar. En primer lloc, necessitem l'adreça IP de la màquina on s'emmagatzemen les fonts de Salix."
 
 #: ../initrd-scripts/usr-lib-setup/INSNFS:30
-#: ../initrd-scripts/usr-lib-setup/INSURL:72
+#: ../initrd-scripts/usr-lib-setup/INSURL:73
 msgid ""
 "Since you're already running on the network, you should be able to use the "
 "hostname instead of an IP address if you wish."
@@ -548,7 +548,7 @@ msgstr "ESCRIVIU L'ADREÇA IP DEL SERVIDOR NFS"
 
 #: ../initrd-scripts/usr-lib-setup/INSNFS:46
 #: ../initrd-scripts/usr-lib-setup/INSSMB:47
-#: ../initrd-scripts/usr-lib-setup/INSURL:86
+#: ../initrd-scripts/usr-lib-setup/INSURL:87
 msgid ""
 "There must be a directory on the server with the Salix packages and files "
 "arranged in a tree like the FTP site."
@@ -563,13 +563,13 @@ msgstr "L'script d'instal·lació necessita saber el nom del directori del servi
 
 #: ../initrd-scripts/usr-lib-setup/INSNFS:55
 #: ../initrd-scripts/usr-lib-setup/INSSMB:55
-#: ../initrd-scripts/usr-lib-setup/INSURL:96
+#: ../initrd-scripts/usr-lib-setup/INSURL:97
 msgid "What is the Salix source directory?"
 msgstr "Quin és el directori font de Salix?"
 
 #: ../initrd-scripts/usr-lib-setup/INSNFS:56
 #: ../initrd-scripts/usr-lib-setup/INSSMB:56
-#: ../initrd-scripts/usr-lib-setup/INSURL:97
+#: ../initrd-scripts/usr-lib-setup/INSURL:98
 #: ../initrd-scripts/usr-lib-setup/INShd:123
 msgid "SELECT SOURCE DIRECTORY"
 msgstr "SELECCIONEU EL DIRECTORI FONT"
@@ -680,111 +680,111 @@ msgstr "Voleu intentar de configurar Samba un altre cop?"
 msgid "MOUNT RESULT"
 msgstr "RESULTAT DEL MUNTATGE"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:63
+#: ../initrd-scripts/usr-lib-setup/INSURL:64
 msgid ""
 "Good! We're all set on the local end, but now we need to know where to find "
 "the software packages to install. First, we need the URL of the ftp or http "
 "server where the Salix sources are stored."
 msgstr "Bé! Estem preparats localment, però ara hem de saber on trobar els paquets de programari per a instal·lar. En primer lloc, necessitem l'adreça URL del servidor FTP o HTTP on s'emmagatzemen les fonts de Salix."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:68
+#: ../initrd-scripts/usr-lib-setup/INSURL:69
 msgid "URL examples are:"
 msgstr "Exemples d'URL:"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:76
+#: ../initrd-scripts/usr-lib-setup/INSURL:77
 msgid "What is the URL of your FTP/HTTP server?"
 msgstr "Quin és l'URL del servidor FTP/HTTP?"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:77
+#: ../initrd-scripts/usr-lib-setup/INSURL:78
 msgid "ENTER URL OF FTP/HTTP SERVER"
 msgstr "ESCRIVIU L'URL DEL SERVIDOR FTP/HTTP"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:90
+#: ../initrd-scripts/usr-lib-setup/INSURL:91
 msgid ""
 "The installation script needs to know the name of the directory on your "
 "server that contains the series subdirectories. For example, if your A "
 "series is found at /stuff/salix/a, then you would respond: /stuff/salix"
 msgstr "L'script d'instal·lació necessita saber el nom del directori del servidor que conté els subdirectoris de la sèrie. Per exemple, si les sèries A són a /stuff/salix/a, llavors respondríeu \"/stuff/salix\"."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:107
+#: ../initrd-scripts/usr-lib-setup/INSURL:108
 msgid "In the next screen you should watch for possible errors."
 msgstr "A la pantalla següent hauríeu de mirar si hi ha errors."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:110
+#: ../initrd-scripts/usr-lib-setup/INSURL:111
 msgid ""
 "First, we'll download the PACKAGES.TXT from the parent of the directory that you entered before (which should be the root of the remote Salix tree).  If that succeeds, then we use PACKAGES.TXT to reconstruct a local cache of the package tree (should take a minute or less on an average system).\n"
 "After that, we're all set to go!"
 msgstr "Primer es baixarà PACKAGES.TXT de l'arrel del directori que heu escrit abans (que hauria de ser l'arrel de l'arbre remot de Salix). Si surt bé, llavors es farà servir PACKAGES.TXT per reconstruir una cau local de l'arbre de paquets (hauria de trigar un minut o menys, en un sistema normal).\nDesprés d'això, ja estarem a punt!"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:117
+#: ../initrd-scripts/usr-lib-setup/INSURL:118
 msgid "Downloading PACKAGES.TXT at the Salix root starts after you press OK."
 msgstr "La baixada de PACKAGES.TXT a l'arrel de Salix comença després que premeu D'acord."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:119
+#: ../initrd-scripts/usr-lib-setup/INSURL:120
 msgid ""
 "That file is several hundreds of KB in size so it may take some time to get "
 "here..."
 msgstr "Aquest fitxer és de diversos centenars de KB de mida i pot trigar a arribar aquí..."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:121
+#: ../initrd-scripts/usr-lib-setup/INSURL:122
 msgid "DOWNLOAD INFORMATION"
 msgstr "INFORMACIÓ DE LA BAIXADA"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:130
+#: ../initrd-scripts/usr-lib-setup/INSURL:131
 msgid "Downloading PACKAGES.TXT ..."
 msgstr "Es baixa PACKAGES.TXT..."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:135
+#: ../initrd-scripts/usr-lib-setup/INSURL:136
 msgid "> Download failed. Going to try one directory lower."
 msgstr "> Error de baixada. Es provarà un directori inferior."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:141
+#: ../initrd-scripts/usr-lib-setup/INSURL:142
 msgid "> Download failed again."
 msgstr "La baixada ha tornat a fallar."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:148
+#: ../initrd-scripts/usr-lib-setup/INSURL:149
 msgid "A Salix 'PACKAGES.TXT' is available. Ready to continue!"
 msgstr "Hi ha disponible un \"PACKAGES.TXT\" de Salix. A punt per continuar!"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:153
+#: ../initrd-scripts/usr-lib-setup/INSURL:154
 msgid "No file 'PACKAGES.TXT' was found. Wrong URL?"
 msgstr "No s'ha trobat cap fitxer \"PACKAGES.TXT\". URL incorrecte?"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:158
+#: ../initrd-scripts/usr-lib-setup/INSURL:159
 msgid "Do you want to try setting up FTP/HTTP again? "
 msgstr "Voleu intentar de configurar FTP/HTTP un altre cop?"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:161
-#: ../initrd-scripts/usr-lib-setup/INSURL:165
+#: ../initrd-scripts/usr-lib-setup/INSURL:162
+#: ../initrd-scripts/usr-lib-setup/INSURL:166
 msgid "DOWNLOAD RESULT"
 msgstr "RESULTAT DE LA BAIXADA"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:186
-#: ../initrd-scripts/usr-lib-setup/INSURL:226
-#: ../initrd-scripts/usr-lib-setup/INSURL:230
+#: ../initrd-scripts/usr-lib-setup/INSURL:187
+#: ../initrd-scripts/usr-lib-setup/INSURL:227
+#: ../initrd-scripts/usr-lib-setup/INSURL:231
 msgid "INITIALIZING PACKAGE TREE"
 msgstr "S'INICIA L'ARBRE DE PAQUETS"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:187
+#: ../initrd-scripts/usr-lib-setup/INSURL:188
 msgid "Setting up local cache for the FTP/HTTP server's package tree ...\n"
 msgstr "S'estableix la cau local per a l'arbre de paquets del servidor FTP/HTTP...\n"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:227
+#: ../initrd-scripts/usr-lib-setup/INSURL:228
 #, sh-format
 msgid "processing ${TOTALP} Salix packages..."
 msgstr "es processen ${TOTALP} paquets de Salix..."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:231
+#: ../initrd-scripts/usr-lib-setup/INSURL:232
 msgid ""
 "\n"
 "Retrieving tagfile information for the package tree ..."
 msgstr "\nEs recupera la informació d'etiquetes de fitxers per a l'arbre de paquets..."
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:239
+#: ../initrd-scripts/usr-lib-setup/INSURL:240
 msgid "REMOTE SERVER CONFIGURATION"
 msgstr "CONFIGURACIÓ DE SERVIDOR REMOT"
 
-#: ../initrd-scripts/usr-lib-setup/INSURL:240
+#: ../initrd-scripts/usr-lib-setup/INSURL:241
 msgid "Failed to configure for installation from remote server."
 msgstr "Ha fallat la configuració per fer la instal·lació des d'un servidor remot."
 
@@ -898,7 +898,7 @@ msgstr "IMATGE ISO NO VÀLIDA"
 #: ../initrd-scripts/usr-lib-setup/INShd:107
 #: ../initrd-scripts/usr-lib-setup/INShd:169
 #: ../initrd-scripts/usr-lib-setup/INShd:188
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:540
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:570
 msgid "OK"
 msgstr "D'ACORD"
 
@@ -962,18 +962,18 @@ msgid ""
 "'/var/log/mount/salix-xfce' should be entered as '/salix-xfce'."
 msgstr "Nota: el camí que introduïu ha de ser relatiu al punt de muntatge. Per tant, \"/var/log/mount/salix-xfce\" hauria d'introduir-se com a \"/salix-xfce\"."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:28
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:29
 #, sh-format
 msgid "Setting permissions on NTFS partition $DOS_PART"
 msgstr "S'estableixen els permisos a la partició NTFS $DOS_PART"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:29
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:30
 #, sh-format
 msgid "SET SECURITY FOR NTFS PARTITION $DOS_PART"
 msgstr "ESTABLIMENT DE SEGURETAT PER A LA PARTICIÓ NTFS $DOS_PART"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:31
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:54
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:32
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:55
 #, sh-format
 msgid ""
 "Because users could go snooping through (or destroy, depending on the "
@@ -984,114 +984,108 @@ msgid ""
 "write for root only) is chosen, but you may set this any way that you like."
 msgstr "Atès que els usuaris podrien fer espionatge a través de (o destruir, depenent de la configuració) la partició de Windows, hauríeu de triar el nivell d'accés que us agradaria que els usuaris no root tinguessin a la partició $DOS_PART. El nivell d'accés pot anar d'un no-accés, a només de lectura per a tothom, o a accés de lectura i escriptura per a tots els usuaris de la màquina. Per defecte es tria un valor raonable (lectura i escriptura per a només root), però ho podeu establir de la manera que vulgueu."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:38
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:39
 msgid "Root has read/write access, users have no access (ntfs-3g)"
 msgstr "Root hi té accés de lectura i escriptrua, els usuaris no hi tenen accés (ntfs-3g)"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:39
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:40
 msgid "Everyone has read only access (built-in kernel ntfs driver)"
 msgstr "Tothom hi té accés només de lectura (controlador ntfs integrat al nucli)"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:40
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:41
 msgid "Everyone has read access, but only root can write (ntfs-3g)"
 msgstr "Tothom té accés de lectura, però només root hi pot escriure (ntfs-3g)"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:41
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:42
 msgid "All users can read/write to any file (ntfs-3g)"
 msgstr "Tots els usuaris poden llegir i escriure en qualsevol fitxer (ntfs-3g)."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:51
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:52
 #, sh-format
 msgid "Setting permissions on FAT partition $DOS_PART"
 msgstr "S'estableixen els permisos a la partició FAT $DOS_PART"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:52
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:53
 #, sh-format
 msgid "SET SECURITY FOR FAT PARTITION $DOS_PART"
 msgstr "ESTABLIMENT DE SEGURETAT PER A LA PARTICIÓ FAT $DOS_PART"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:61
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:62
 msgid "Root has read/write access, users have no access"
 msgstr "Root hi té accés de lectura i escriptrua, els usuaris no hi tenen accés."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:62
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:63
 msgid "Everyone has read only access"
 msgstr "Tothom té accés de només lectura."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:63
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:64
 msgid "Everyone has read access, but only root can write"
 msgstr "Tothom té accés de lectura, però només root hi pot escriure."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:64
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:65
 msgid "All users can read/write to any file"
 msgstr "Tots els usuaris poden llegir i escriure en qualsevol fitxer"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:99
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:94
 msgid "Setting up non-Linux partitions."
 msgstr "S'estableixen les particions no Linux."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:100
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:95
 msgid "FAT or NTFS PARTITIONS DETECTED"
 msgstr "S'HAN DETECTAT PARTICIONS FAT o NTFS"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:101
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:96
 msgid ""
 "Partitions of type FAT or NTFS (commonly used by DOS and Windows) have been "
 "found on your system.  Would you like to add these partitions to your "
 "/etc/fstab so that these partitions are visible from Linux?"
 msgstr "S'han trobat particions del tipus FAT o NTFS (generalment utilitzades per DOS i Windows). Us agradaria afegir aquestes particions al vostre /etc/fstab perquè aquestes particions siguin visibles des de Linux?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:113
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:108
 msgid "Selecting non-Linux partitions."
 msgstr "Selecció de particions no Linux."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:115
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:110
 msgid "SELECT PARTITION TO ADD TO /etc/fstab"
 msgstr "SELECCIONEU UNA PARTICIÓ PER AFEGIR A /etc/fstab"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:119
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:416
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:114
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:444
 msgid "Continue"
 msgstr "Continua"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:121
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:116
 msgid ""
 "In order to make these partitions visible from Linux, we  need to add them "
 "to your /etc/fstab.  Please pick a partition to  add to /etc/fstab, or "
 "select '---' to continue with the installation  process."
 msgstr "Per tal de fer que aquestes particions siguin visibles des de Linux, cal afegir-les a /etc/fstab. Si us plau, trieu una partició per afegir a /etc/fstab, o seleccioneu \"---\" per continuar amb el procés d'instal·lació."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:140
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:164
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:200
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:443
-msgid "IN USE"
-msgstr "EN ÚS"
-
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:140
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:193
-msgid "on"
-msgstr "a"
-
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:146
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:147
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:148
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:149
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:150
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:133
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:134
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:135
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:136
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:137
 msgid "done, continue with setup"
 msgstr "fet, es continua la configuració"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:185
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:151
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:220
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:471
+msgid "IN USE"
+msgstr "EN ÚS"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:176
 #, sh-format
 msgid "Selecting a location to mount $DOS_PART."
 msgstr "Selecció d'una ubicació per muntar-hi $DOS_PART."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:186
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:177
 #, sh-format
 msgid "PICK MOUNT POINT FOR $DOS_PART"
 msgstr "ESCOLLIU UN PUNT DE MUNTATGE PER A $DOS_PART"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:187
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:178
 #, sh-format
 msgid ""
 "Now this partition must be mounted somewhere in your  directory tree.  "
@@ -1101,121 +1095,171 @@ msgid ""
 "would you like to mount $DOS_PART?"
 msgstr "Ara aquesta partició s'ha de muntar en algun lloc del vostre arbre de directoris. Si us plau, escriviu el directori sota el qual la voleu posar. Per exemple, potser voldríeu escriure /fat-c o /fat-d o alguna cosa semblant. NOTA: aquesta partició no es muntarà fins que no reinicieu. On voleu muntar $DOS_PART?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:216
-#: ../initrd-scripts/usr-lib-setup/SeTEFI:73
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:535
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:207
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:107
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:565
 msgid "Adding this information to your /etc/fstab:"
 msgstr "S'afegeix aquesta informació al vostre /etc/fstab:"
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:219
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:210
 msgid "Finished setting up non-Linux partitions."
 msgstr "S'ha acabat l'establiment de particions no Linux."
 
-#: ../initrd-scripts/usr-lib-setup/SeTDOS:220
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:211
 msgid "DONE ADDING FAT or NTFS PARTITIONS"
 msgstr "AFEGIR PARTICIONS FAT o NTFS: FET"
 
-#: ../initrd-scripts/usr-lib-setup/SeTEFI:44
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:40
+msgid "NO EFI SYSTEM PARTITION FOUND"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:41
+msgid ""
+"No EFI System Partition could be found, so the boot loader cannot be "
+"installed. An EFI System Partition is a FAT formatted partition with the "
+"partition type set to 'EFI System'. Create one using cfdisk, gdisk or "
+"parted, and then run setup again."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:74
 #, sh-format
 msgid "FORMAT EFI PARTITION ${PREFERRED_EFI_PARTITION}?"
 msgstr "ES FORMATA LA PARTICIÓ EFI ${PREFERRED_EFI_PARTITION}?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTEFI:45
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:75
 #, sh-format
 msgid ""
 "An EFI System Partition was found on ${PREFERRED_EFI_PARTITION}, but it has "
 "not yet been formatted.  Would you like to format this partition?"
 msgstr "S'ha trobat una partició EFI de sistema a\n${PREFERRED_EFI_PARTITION}, però encara no s'ha formatat. Voleu formatar aquesta partició?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTEFI:53
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:83
 #, sh-format
 msgid "FORMATTING EFI PARTITION ${PREFERRED_EFI_PARTITION}"
 msgstr "ES FORMATA LA PARTICIÓ EFI ${PREFERRED_EFI_PARTITION}"
 
-#: ../initrd-scripts/usr-lib-setup/SeTEFI:54
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:84
 #, sh-format
 msgid "Formatting EFI System Partition ${PREFERRED_EFI_PARTITION} as FAT32."
 msgstr "Es formata la partició EFI del sistema ${PREFERRED_EFI_PARTITION} com a FAT32."
 
-#: ../initrd-scripts/usr-lib-setup/SeTEFI:76
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:110
 msgid "Finished setting up EFI System Partition."
 msgstr "S'ha acabat l'establiment de la partició EFI de sistema."
 
-#: ../initrd-scripts/usr-lib-setup/SeTEFI:77
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:111
 msgid "EFI SYSTEM PARTITION RECOGNIZED"
 msgstr "PARTICIÓ EFI DE SISTEMA RECONEGUDA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:67
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:79
 msgid "DONE INSTALLING PACKAGES"
 msgstr "INSTAL·LACIÓ DE PAQUETS FETA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:68
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:80
 msgid "Preparing to configure your new Linux system..."
 msgstr "Preparació per configurar el vostre nou sistema Linux..."
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:73
-msgid "Boot Loader"
-msgstr "Carregador d'arrencada"
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:154
+msgid "GRUB INSTALLATION FAILED"
+msgstr ""
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:74
-msgid "Please choose the Boot Loader that you would like to use"
-msgstr "Si us plau, escolliu el carregador d'arrencada que vulgueu usar."
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:159
+msgid ""
+"The full log is in /var/log/setup/tmp/grub-install.log. You will need to "
+"install a boot loader manually, or your new system will not boot."
+msgstr ""
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:76
-msgid "Install Lilo"
-msgstr "Instal·la el LILO"
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:173
+msgid ""
+"No EFI System Partition is mounted on /boot/efi, so GRUB cannot be "
+"installed."
+msgstr ""
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:77
-msgid "Install Grub"
-msgstr "Instal·la el Grub"
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:176
+msgid "Installing GRUB to the EFI System Partition..."
+msgstr ""
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:78
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:180
+msgid "GRUB could not be installed to the EFI System Partition."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:209
+msgid "No disks were found to install GRUB to."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:214
+msgid "INSTALL GRUB"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:216
+msgid ""
+"Select the disk where GRUB will be installed (in the Master Boot Record). "
+"This is usually the disk that holds your root partition:"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:219
 msgid "(Do not install boot loader)"
 msgstr "(No instal·lis un carregador d'arrencada)"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:207
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:230
+msgid "Installing GRUB to"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:233
+msgid "GRUB could not be installed to"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:249
+msgid "Creating the GRUB configuration file..."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:252
+msgid "The GRUB configuration file could not be created."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:297
 msgid "Loading locales..."
 msgstr "Es carreguen les llengües..."
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:211
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:301
 msgid "Updating caches..."
 msgstr "S'actualitza la cau..."
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:216
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:306
 msgid "Numlock configuration"
 msgstr "Configuració del bloqueig numèric"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:217
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:230
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:239
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:307
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:320
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:329
 msgid "Enabled"
 msgstr "Habilitat"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:217
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:230
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:239
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:307
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:320
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:329
 msgid "Disabled"
 msgstr "Inhabilitat"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:218
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:308
 msgid "Do you want to have numlock enabled or disabled on boot?"
 msgstr "Voleu tenir el bloqueig numèric habilitat o inhabilitat a l'arrencada?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:229
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:319
 msgid "IBus configuration"
 msgstr "Configuració d'IBus"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:232
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:322
 msgid ""
 "IBus is an input platform for Chinese, Japanese, Korean and many other "
 "languages. Do you want to have it enabled or disabled on boot?"
 msgstr "L'IBus és una plataforma d'entrada per a xinès, japonès, coreà i moltes altres llengües. Voleu tenir-lo activat o desactivat a l'arrencada?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:238
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:328
 msgid "SCIM configuration"
 msgstr "CONFIGURACIÓ D'SCIM"
 
-#: ../initrd-scripts/usr-lib-setup/SeTconfig:241
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:331
 msgid ""
 "SCIM is an input platform for Chinese, Japanese, Korean and many other "
 "languages. Do you want to have it enabled or disabled on boot?"
@@ -1242,20 +1286,20 @@ msgstr "Us donem la benvinguda a l'editor de particions del Salix. Premeu la <Ba
 
 #: ../initrd-scripts/usr-lib-setup/SeTdisk:28
 msgid ""
-"NOTE: If you are planning to use BTRFS for your / filesystem, LILO the "
-"default boot loader will not be able to boot it. In that case, you will need"
-" a separate /boot partition with another filesystem."
-msgstr "NOTA: si teniu pensat fer servir BTRFS per al sistema de fitxers /, el carregador d'arrencada per defecte LILO no serà capaç d'arrencar-lo. En aquest cas, necessitareu una partició /boot separada amb un altre sistema de fitxers."
+"NOTE: The GRUB boot loader needs an EFI System Partition on UEFI systems. On"
+" BIOS systems with a GPT partition table, it needs a small (1MB) BIOS boot "
+"partition instead."
+msgstr ""
 
-#: ../initrd-scripts/usr-lib-setup/SeTdisk:33
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:32
 msgid "You usually need at least 2 partitions:"
 msgstr "Normalment necessiteu com a mínim 2 particions:"
 
-#: ../initrd-scripts/usr-lib-setup/SeTdisk:34
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:33
 msgid "1 LINUX bootable partition (10GB minimum recommended)"
 msgstr "1 partició de LINUX arrencable (es recomanen com a mínim 10 GB)"
 
-#: ../initrd-scripts/usr-lib-setup/SeTdisk:35
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:34
 msgid "1 SWAP partition (1GB minimum recommended)"
 msgstr "1 partició d'intercanvi (recomanable com a mínim d'1 GB)"
 
@@ -1287,19 +1331,19 @@ msgid ""
 "keys and PageUp/PageDown to scroll through the whole list of choices."
 msgstr "Podeu seleccionar una de les disposicions de teclat següents.  Si no en seleccioneu cap, el valor actual és $DefaultKeyMap.  Useu les fletxes AMUNT i AVALL i les tecles d'avançar i retrocedir pàgines per desplaçar-vos per tota la llista."
 
-#: ../initrd-scripts/usr-lib-setup/SeTkeymap:198
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:201
 msgid "Test keyboard map"
 msgstr "Proveu la disposició del teclat"
 
-#: ../initrd-scripts/usr-lib-setup/SeTkeymap:199
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:202
 msgid "Accept keymap"
 msgstr "Accepta la disposició del teclat"
 
-#: ../initrd-scripts/usr-lib-setup/SeTkeymap:200
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:203
 msgid "Reject keymap"
 msgstr "Rebutja la disposició del teclat"
 
-#: ../initrd-scripts/usr-lib-setup/SeTkeymap:201
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:204
 msgid ""
 "You may now test the new keyboard map by typing some text. You can accept "
 "the keyboard map or reject it and select another one. The installer only "
@@ -1347,18 +1391,18 @@ msgstr "Instal·la des d'un NFS (Network File System)"
 msgid "Install from a Samba share"
 msgstr "Instal·la des d'una compartició de Samba"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:103
+#: ../initrd-scripts/usr-lib-setup/SeTnet:105
 msgid ""
 "\n"
 "You will now get a chance to probe your network interfaces.\n"
 msgstr "\nAra tindreu l'oportunitat de provar les interfícies de xarxa.\n"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:106
-#: ../initrd-scripts/usr-lib-setup/SeTnet:119
+#: ../initrd-scripts/usr-lib-setup/SeTnet:108
+#: ../initrd-scripts/usr-lib-setup/SeTnet:121
 msgid "PROBING NETWORK DEVICES"
 msgstr "SONDEJANT DISPOSITIUS DE XARXA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:113
+#: ../initrd-scripts/usr-lib-setup/SeTnet:115
 msgid ""
 "\n"
 "Are you OK with the network interface which was detected? If not, select 'No' to get back to the network probe program. You can try to load another driver explicitly, by using 'P <driver_name>'.\n"
@@ -1366,30 +1410,30 @@ msgid ""
 "If you are satisfied, select 'Yes' to continue with network configuration."
 msgstr "\nEsteu d'acord en la interfície de xarxa que s'ha detectat? Si no, seleccioneu \"No\" per tornar al programa de sondeig de xarxes. Podeu intentar carregar un altre connector de manera explícita usant \"P <nom_del_connector>\".\n\nSi ja us sembla bé, seleccioneu \"Sí\" per continuar la configuració de la xarxa."
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:135
-#: ../initrd-scripts/usr-lib-setup/SeTnet:291
+#: ../initrd-scripts/usr-lib-setup/SeTnet:137
+#: ../initrd-scripts/usr-lib-setup/SeTnet:293
 msgid "INITIALIZING NETWORK"
 msgstr "S'INICIA LA XARXA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:136
+#: ../initrd-scripts/usr-lib-setup/SeTnet:138
 msgid ""
 "\n"
 "Waiting a few seconds for DHCP polling to settle ..."
 msgstr "\nS'esperen uns segons perquè el sondeig DHCP es resolgui..."
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:159
+#: ../initrd-scripts/usr-lib-setup/SeTnet:161
 msgid ""
 "You're running off the hard drive filesystem. Is this machine currently running on the network you plan to install from? If so, we won't try to reconfigure your ethernet card.\n"
 "\n"
 "Are you up-and-running on the network?"
-msgstr "Esteu executant el sistema de fitxers del disc dur. Aquesta màquina s'està executant a la xarxa des de la qual voleu fer la instal·lació? Si és així, no s'intentarà reconfigurar la targeta ethernet.\n\nEsteu funcionant amb la xarxa?"
+msgstr "Esteu executant el sistema de fitxers del disc dur. Aquesta màquina s'executa a la xarxa des de la qual voleu fer la instal·lació? Si és així, no s'intentarà reconfigurar la targeta ethernet.\n\nEsteu funcionant amb la xarxa?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:164
-#: ../initrd-scripts/usr-lib-setup/SeTnet:284
+#: ../initrd-scripts/usr-lib-setup/SeTnet:166
+#: ../initrd-scripts/usr-lib-setup/SeTnet:286
 msgid "NETWORK CONFIGURATION"
 msgstr "CONFIGURACIÓ DE LA XARXA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:173
+#: ../initrd-scripts/usr-lib-setup/SeTnet:175
 #, sh-format
 msgid ""
 "\n"
@@ -1398,11 +1442,11 @@ msgid ""
 "If you select 'no' instead, then you will be able to assign the IP address, netmask and gateway manually.\n"
 msgstr "\nPuc configurar la interfície de xarxa $ENET_DEVICE de forma totalment automàtica mitjançant DHCP. Si ho voleu així; si us plau, seleccioneu \"sí\".\n\nSi en canvi seleccioneu \"no\", podreu assignar l'adreça IP, la màscara de xarxa i la passarel·la manualment.\n"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:180
+#: ../initrd-scripts/usr-lib-setup/SeTnet:182
 msgid "DHCP CONFIGURATION"
 msgstr "CONFIGURACIÓ DE DHCP"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:205
+#: ../initrd-scripts/usr-lib-setup/SeTnet:207
 msgid ""
 "\n"
 "You will need to enter the IP address you wish to assign to this machine. Example: 111.112.113.114\n"
@@ -1410,11 +1454,11 @@ msgid ""
 "What is your IP address?"
 msgstr "\nHaureu d'escriure l'adreça IP que vulgueu assignar a aquesta màquina. Exemple: 111.112.113.114\n\nQuina és la vostra adreça IP?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:213
+#: ../initrd-scripts/usr-lib-setup/SeTnet:215
 msgid "ASSIGN IP ADDRESS"
 msgstr "ASSIGNACIÓ DE L'ADREÇA IP"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:222
+#: ../initrd-scripts/usr-lib-setup/SeTnet:224
 msgid ""
 "\n"
 "Now we need to know your netmask. Typically this will be 255.255.255.0 but this can be different depending on your local setup.\n"
@@ -1422,25 +1466,25 @@ msgid ""
 "What is your netmask?"
 msgstr "\nAra necessitem saber la màscara de xarxa. Normalment, això serà 255.255.255.0 però pot ser diferent depenent de la configuració local.\n\nQuina és la màscara de xarxa?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:231
+#: ../initrd-scripts/usr-lib-setup/SeTnet:233
 msgid "ASSIGN NETMASK"
 msgstr "ASSIGNACIÓ DE MÀSCARA DE XARXA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:240
+#: ../initrd-scripts/usr-lib-setup/SeTnet:242
 msgid "Do you have a gateway?"
 msgstr "Teniu una passarel·la?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:251
+#: ../initrd-scripts/usr-lib-setup/SeTnet:253
 msgid "ASSIGN GATEWAY ADDRESS"
 msgstr "ASSIGNACIÓ DE L'ADREÇA DE LA PASSAREL·LA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:252
+#: ../initrd-scripts/usr-lib-setup/SeTnet:254
 msgid ""
 "\n"
 "What is the IP address for your gateway?"
 msgstr "\nQuina és l'adreça IP de la passarel·la?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:272
+#: ../initrd-scripts/usr-lib-setup/SeTnet:274
 #, sh-format
 msgid ""
 "\n"
@@ -1451,40 +1495,54 @@ msgid ""
 "* Netmask:    $LOCAL_NETMASK"
 msgstr "\nAquesta és la configuració de xarxa proposada per a $ENET_DEVICE. Si és correcta, seleccioneu \"Sí\".\nSi no és correcta i voleu tornar-la a configurar, seleccioneu \"No\".\n\n* Adreça IP: $LOCAL_IPADDR\n* Màscara de xarxa: $LOCAL_NETMASK"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:292
+#: ../initrd-scripts/usr-lib-setup/SeTnet:294
 #, sh-format
 msgid ""
 "\n"
 "Configuring your network interface $ENET_DEVICE ..."
 msgstr "\nEs configura la interfície de xarxa $ENET_DEVICE..."
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:329
+#: ../initrd-scripts/usr-lib-setup/SeTnet:331
 msgid "FETCHING CONFIGURATION"
 msgstr "S'OBTÉ LA CONFIGURACIÓ"
 
-#: ../initrd-scripts/usr-lib-setup/SeTnet:330
+#: ../initrd-scripts/usr-lib-setup/SeTnet:332
 #, sh-format
 msgid ""
 "\n"
 "Attempting to fetch a remote configuration file using $PROTO ..."
 msgstr "\nS'intenta obtenir un fitxer de configuració remot usant $PROTO..."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:27
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:48
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:73
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:98
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:123
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:146
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:165
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:28
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:47
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:68
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:93
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:118
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:143
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:166
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:185
 msgid "FORMATTING"
 msgstr "ES FORMATA"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:28
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:29
+#, sh-format
+msgid "Formatting $ArG1 with filesystem f2fs."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:30
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size: $SIZE \n"
+"Filesystem type: f2fs"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:48
 #, sh-format
 msgid "Formatting $ArG1 with filesystem btrfs."
 msgstr "Es formata $ArG1 amb el sistema de fitxers btrfs."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:29
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:49
 #, sh-format
 msgid ""
 "Formatting $ArG1\n"
@@ -1492,12 +1550,12 @@ msgid ""
 "Filesystem type: btrfs"
 msgstr "Es formata $ArG1\nMida en blocs d'1 K: $SIZE \nTipus de sistema de fitxers: btrfs"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:49
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:69
 #, sh-format
 msgid "Formatting $ArG1 with filesystem ext2."
 msgstr "Es formata $ArG1 amb el sistema de fitxers ext2."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:50
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:70
 #, sh-format
 msgid ""
 "Formatting $ArG1\n"
@@ -1505,12 +1563,12 @@ msgid ""
 "Filesystem type: ext2"
 msgstr "Es formata $ArG1\nMida en blocs d'1 K: $SIZE \nTipus de sistema de fitxers: ext2"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:74
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:94
 #, sh-format
 msgid "Formatting $ArG1 with filesystem ext3."
 msgstr "Es formata $ArG1 amb el sistema de fitxers ext3."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:75
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:95
 #, sh-format
 msgid ""
 "Formatting $ArG1\n"
@@ -1518,12 +1576,12 @@ msgid ""
 "Filesystem type: ext3"
 msgstr "Es formata $ArG1\nMida en blocs d'1 K: $SIZE \nTipus de sistema de fitxers: ext3"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:99
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:119
 #, sh-format
 msgid "Formatting $ArG1 with filesystem ext4."
 msgstr "Es formata $ArG1 amb el sistema de fitxers ext4."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:100
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:120
 #, sh-format
 msgid ""
 "Formatting $ArG1\n"
@@ -1531,12 +1589,12 @@ msgid ""
 "Filesystem type: ext4"
 msgstr "Es formata $ArG1\nMida en blocs d'1 K: $SIZE \nTipus de sistema de fitxers: ext4"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:124
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:144
 #, sh-format
 msgid "Formatting $ArG1 with filesystem jfs."
 msgstr "Es formata $ArG1 amb el sistema de fitxers jfs."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:125
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:145
 #, sh-format
 msgid ""
 "Formatting $ArG1\n"
@@ -1544,12 +1602,12 @@ msgid ""
 "Filesystem type: jfs"
 msgstr "Es formata $ArG1\nMida en blocs d'1 K: $SIZE \nTipus de sistema de fitxers: jfs"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:147
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:167
 #, sh-format
 msgid "Formatting $ArG1 with filesystem reiserfs."
 msgstr "Es formata $ArG1 amb el sistema de fitxers reiserfs."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:148
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:168
 #, sh-format
 msgid ""
 "Formatting $ArG1\n"
@@ -1557,12 +1615,12 @@ msgid ""
 "Filesystem type: reiserfs"
 msgstr "Es formata $ArG1\nMida en blocs d'1 K: $SIZE \nTipus de sistema de fitxers: reiserfs"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:166
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:186
 #, sh-format
 msgid "Formatting $ArG1 with filesystem xfs."
 msgstr "Es formata $ArG1 amb el sistema de fitxers xfs."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:167
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:187
 #, sh-format
 msgid ""
 "Formatting $ArG1\n"
@@ -1570,145 +1628,157 @@ msgid ""
 "Filesystem type: xfs"
 msgstr "Es formata $ArG1\nMida en blocs d'1 K: $SIZE \nTipus de sistema de fitxers: xfs"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:203
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:204
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:205
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:206
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:207
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:213
+msgid "on"
+msgstr "a"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:223
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:224
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:225
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:226
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:227
 msgid "done adding partitions, continue with setup"
 msgstr "addició de particions feta, es continua la configuració"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:214
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:234
 #, sh-format
 msgid "Do you want to format Linux partition ${ArG1}?"
 msgstr "Voleu formatar la partició de Linux ${ArG1}?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:215
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:235
 #, sh-format
 msgid "FORMAT PARTITION $ArG1"
 msgstr "FORMATA LA PARTICIÓ $ArG1"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:215
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:235
 #, sh-format
 msgid ""
 "If this partition has not been formatted, you should format it.  NOTE: This "
 "will erase all data on it.  Would you like to format this partition?"
 msgstr "Si aquesta partició no s'ha formatat, l'hauríeu de formatar. NOTA: això eliminarà totes les dades qui hi hagi. Voleu formatar-la?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:219
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:239
 msgid "Quick format with no bad block checking"
 msgstr "Formatatge ràpid sense comprovació de blocs incorrectes"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:220
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:240
 msgid "Slow format that checks for bad blocks"
 msgstr "Formatatge lent que comprova si hi ha blocs incorrectes"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:221
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:241
 msgid "No, do not format this partition"
 msgstr "No, no formatis aquesta partició."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:234
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:254
 msgid "Ext2 is the traditional Linux file system and is fast and stable."
 msgstr "Ext2 és el sistema de fitxers tradicional de Linux i és ràpid i estable."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:237
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:257
 msgid "Ext3 is the journaling version of the Ext2 filesystem."
 msgstr "Ext3 és la versió amb diari del sistema de fitxers Ext2."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:241
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:261
 msgid "Ext4 is the successor to the ext3 filesystem. "
 msgstr "Ext4 és el successor del sistema de fitxers ext3."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:245
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:265
 msgid ""
 "ReiserFS is a journaling filesystem that stores all files and filenames in a"
 " balanced tree structure."
 msgstr "ReiserFS és un sistema de fitxers amb diari que emmagatzema tots els fitxers i noms de fitxers en una estructura d'arbre d'equilibrada."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:248
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:268
 msgid "Btrfs is a B-tree copy-on-write filesystem."
 msgstr "Btrfs és un sistema de fitxers d'arbre-B de còpia en escriptura."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:253
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:271
+msgid "F2FS is a Flash-Friendly File System."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:276
 msgid ""
 "JFS is IBM's Journaled Filesystem, currently used in IBM enterprise servers."
 msgstr "JFS és el sistema de fitxers amb diari d'IBM que s'utilitza actualment en servidors de l'empresa IBM."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:256
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:279
 msgid "XFS is SGI's journaling filesystem that originated on IRIX."
 msgstr "XFS és un sistema de fitxers amb diari d'SGI que es va originar a IRIX."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:260
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:283
 #, sh-format
 msgid "SELECT FILESYSTEM FOR $ArG1 "
 msgstr "SELECCIONEU UN SISTEMA DE FITXERS PER A $ArG1"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:262
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:285
 #, sh-format
 msgid "Partition $ArG1 will be formatted."
 msgstr "Es formatarà la partició $ArG1."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:266
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:289
 msgid ""
 "Please select the type of filesystem to use for the specified device.  Here "
 "are descriptions of the available filesystems:"
 msgstr "Si us plau, seleccioneu el tipus de sistema de fitxers per al dispositiu especificat. Aquí teniu una descripció des sistemes de fitxers disponibles:"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:271
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:294
 msgid "Standard Linux Ext2 Filesystem"
 msgstr "Sistema de fitxers estàndard de Linux Ext2"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:274
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:297
 msgid "Ext3 Journaling Filesystem"
 msgstr "Sistema de fitxers amb diari Ext3"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:277
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:300
 msgid "Ext4 Journaling Filesystem"
 msgstr "Sistema de fitxers amb diari Ext4"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:280
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:303
 msgid "IBM's Journaled Filesystem"
 msgstr "Sistema de fitxers amb diari d'IBM"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:283
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:306
 msgid "ReiserFS Journaling Filesystem"
 msgstr "Sistema de fitxers amb diari ReiserFS"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:286
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:309
 msgid "Btrfs Copy-on-Write B-tree Filesystem"
 msgstr "Sistema de fitxers d'arbre-B de còpia en escriptura Btrfs"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:289
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:312
+msgid "Flash-Friendly File System"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:315
 msgid "SGI's Journaling Filesystem"
 msgstr "Sistema de fitxers amb diari d'SGI"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:319
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:345
 msgid "Setting up root Linux partition."
 msgstr "S'estableix la partició d'arrel de Linux."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:321
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:347
 msgid "Select Linux installation partition:"
 msgstr "Seleccioneu la partició d'instal·lació de Linux:"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:325
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:351
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:327
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:353
 msgid ""
 "Please select a partition from the following list to use for your root (/) "
 "Linux partition."
 msgstr "Si us plau, seleccioneu una partició de la llista següent per usar com a partició d'arrel de Linux (/)."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:410
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:438
 msgid "Setting up other Linux partitions."
 msgstr "S'estableixen altres particions de Linux."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:412
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:440
 msgid "Select other Linux partitions for /etc/fstab"
 msgstr "Seleccioneu altres particions de Linux per a /etc/fstab"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:418
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:446
 #, sh-format
 msgid ""
 "You seem to have more than one partition tagged as type Linux.  You may use "
@@ -1722,33 +1792,33 @@ msgid ""
 "if you're done, hit <Continue>."
 msgstr "Sembla que teniu més d'una partició etiquetada com a tipus de Linux. Les podeu usar per distribuir el sistema Linux a través de més d'una partició. Ara teniu $ROOT_DEVICE muntada com a partició /. Potser voldríeu muntar directoris com ara /home o /usr/local en particions separades. No hauríeu d'intentar muntar muntar /etc, /sbin o /bin en particions separades pròpies ja que contenen utilitats necessàries per fer funcionar el sistema i muntar particions. Tampoc no reutilitzeu una partició que ja hàgiu escrit abans. Si us plau, seleccioneu una de les particions de la llista següent o, si ja esteu, premeu <Continua>."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:453
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:481
 #, sh-format
 msgid "Partition $NEXT_PARTITION will not be reformatted."
 msgstr "La partició $NEXT_PARTITION no es formatarà."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:458
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:486
 #, sh-format
 msgid "Partition $NEXT_PARTITION will be formatted with $NEXT_SYS_TYPE."
 msgstr "La partició $NEXT_PARTITION es formatarà com a $NEXT_SYS_TYPE."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:495
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:525
 #, sh-format
 msgid "SELECT MOUNT POINT FOR $NEXT_PARTITION"
 msgstr "SELECCIONEU UN PUNT DE MUNTATGE PER A $NEXT_PARTITION"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:496
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:526
 #, sh-format
 msgid ""
 "OK, now you need to specify where you want the new partition mounted.  For example, if you want to put it under /usr/local, then respond:  /usr/local\n"
 "Where would you like to mount $NEXT_PARTITION?"
 msgstr "D'acord, ara heu d'especificar el punt de muntatge de la nova partició. Per exemple, si voleu que es posi sota /usr/local, responeu \"/usr/local\".\nOn voleu que es munti $NEXT_PARTITION?"
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:538
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:568
 msgid "Finished setting up Linux partitions."
 msgstr "S'ha acabat l'establiment de les particions de Linux."
 
-#: ../initrd-scripts/usr-lib-setup/SeTpartitions:539
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:569
 msgid "DONE ADDING LINUX PARTITIONS TO /etc/fstab"
 msgstr "S'HA ACABAT L'ADDICIÓ DE PARTICIONS DE LINUX A /etc/fstab"
 
@@ -1866,10 +1936,12 @@ msgstr "S'instal·la el conjunt de paquets:"
 
 #: ../initrd-scripts/usr-lib-setup/slackinstall:125
 #: ../initrd-scripts/usr-lib-setup/slackinstall:137
-#: ../initrd-scripts/usr-lib-setup/slackinstall:151
-#: ../initrd-scripts/usr-lib-setup/slackinstall:166
-#: ../initrd-scripts/usr-lib-setup/slackinstall:179
+#: ../initrd-scripts/usr-lib-setup/slackinstall:148
+#: ../initrd-scripts/usr-lib-setup/slackinstall:164
+#: ../initrd-scripts/usr-lib-setup/slackinstall:176
 #: ../initrd-scripts/usr-lib-setup/slackinstall:192
-#: ../initrd-scripts/usr-lib-setup/slackinstall:203
+#: ../initrd-scripts/usr-lib-setup/slackinstall:205
+#: ../initrd-scripts/usr-lib-setup/slackinstall:218
+#: ../initrd-scripts/usr-lib-setup/slackinstall:229
 msgid "Installing:"
 msgstr "S'instal·la "

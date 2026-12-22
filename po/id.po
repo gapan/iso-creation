@@ -1,0 +1,1946 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# 
+# Translators:
+# Arif Budiman <arifpedia@gmail.com>, 2026
+msgid ""
+msgstr ""
+"Project-Id-Version: Salix\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 18:53+0200\n"
+"PO-Revision-Date: 2016-05-26 20:33+0000\n"
+"Last-Translator: Arif Budiman <arifpedia@gmail.com>, 2026\n"
+"Language-Team: Indonesian (http://app.transifex.com/gapan/salix/language/id/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: ../initrd-scripts/usr-lib-setup/setup:58
+msgid "WELCOME TO THE SALIX INSTALLATION"
+msgstr "SELAMAT DATANG DI INSTALASI SALIX"
+
+#: ../initrd-scripts/usr-lib-setup/setup:59
+msgid "Keep the current keymap"
+msgstr "Pertahankan keymap saat ini"
+
+#: ../initrd-scripts/usr-lib-setup/setup:60
+msgid "Select another keymap"
+msgstr "Pilih keymap lain"
+
+#: ../initrd-scripts/usr-lib-setup/setup:61
+#, sh-format
+msgid ""
+"Welcome to the installation of Salix, The Bonsai OS!\n"
+"Before you proceed with the rest of the installation, you might want to select your keyboard map (keymap). The current keymap is $KMAP."
+msgstr "Selamat datang di instalasi Salix, The Bonsai OS!\nSebelum Anda melanjutkan dengan instalasi berikutnya, Anda mungkin ingin memilih peta Keyboard Anda (keymap). Keymap saat ini adalah $KMAP."
+
+#: ../initrd-scripts/usr-lib-setup/setup:69
+msgid "Salix Installation"
+msgstr "Instalasi Salix"
+
+#: ../initrd-scripts/usr-lib-setup/setup:70
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:112
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:20
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:349
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:442
+msgid "Select"
+msgstr "Pilih"
+
+#: ../initrd-scripts/usr-lib-setup/setup:71
+msgid "Exit installation"
+msgstr "Keluar dari instalasi"
+
+#: ../initrd-scripts/usr-lib-setup/setup:73
+msgid "You may now proceed with the installation by pressing the ENTER key."
+msgstr "Anda sekarang dapat melanjutkan instalasi dengan menekan tombol ENTER."
+
+#: ../initrd-scripts/usr-lib-setup/setup:75
+msgid ""
+"If you want to exit the installation and drop to a linux console, select "
+"'Exit installation'"
+msgstr "Jika Anda ingin keluar dari instalasi dan masuk ke konsol linux, pilih 'Keluar dari instalasi'"
+
+#: ../initrd-scripts/usr-lib-setup/setup:77
+msgid "Install Salix using a step-by-step guide"
+msgstr "Instal Salix menggunakan panduan langkah demi langkah"
+
+#: ../initrd-scripts/usr-lib-setup/setup:102
+msgid "NO LINUX PARTITIONS DETECTED"
+msgstr "TIDAK ADA PARTISI LINUX YANG TERDETEKSI"
+
+#: ../initrd-scripts/usr-lib-setup/setup:103
+msgid ""
+"There don't seem to be any Linux partitions on this machine. You'll need to "
+"make at least one of these to install Linux. Either select AUTOINSTALL from "
+"the menu, or select INSTALL and use the partition editor to create one."
+msgstr "Tampaknya tidak ada partisi Linux pada mesin ini. Anda perlu membuat setidaknya satu untuk menginstal Linux. Pilih AUTOINSTALL dari menu, atau pilih INSTALL dan gunakan editor partisi untuk membuatnya."
+
+#: ../initrd-scripts/usr-lib-setup/setup:111
+msgid "NO EFI SYSTEM PARTITION DETECTED"
+msgstr "TIDAK ADA PARTISI SISTEM EFI YANG TERDETEKSI"
+
+#: ../initrd-scripts/usr-lib-setup/setup:112
+msgid ""
+"This machine appears to be using EFI/UEFI, but no EFI System Partition was "
+"found."
+msgstr "Mesin ini tampaknya menggunakan EFI/UEFI, tetapi tidak ditemukan Partisi Sistem EFI."
+
+#: ../initrd-scripts/usr-lib-setup/setup:115
+msgid ""
+"You'll need to make an EFI System Partition in order to boot from the hard "
+"drive."
+msgstr "Anda perlu membuat Partisi Sistem EFI agar dapat boot dari hard drive."
+
+#: ../initrd-scripts/usr-lib-setup/setup:138
+msgid "Can't umount /var/log/mount.  Reboot machine and run setup again."
+msgstr "Tidak dapat umount /var/log/mount.  Reboot mesin dan jalankan setup lagi."
+
+#: ../initrd-scripts/usr-lib-setup/setup:145
+msgid "Mount table corrupt.  Reboot machine and run setup again."
+msgstr "Tabel mount rusak.  Reboot mesin dan jalankan setup lagi."
+
+#: ../initrd-scripts/usr-lib-setup/setup:178
+msgid "No Source Selected"
+msgstr "Tidak Ada Sumber yang Dipilih"
+
+#: ../initrd-scripts/usr-lib-setup/setup:179
+msgid "The installer does not know where to find the source packages..."
+msgstr "Penginstal tidak tahu di mana menemukan paket sumber..."
+
+#: ../initrd-scripts/usr-lib-setup/setup:180
+#: ../initrd-scripts/usr-lib-setup/setup:198
+msgid "Press ENTER to return to the main menu."
+msgstr "Tekan ENTER untuk kembali ke menu utama."
+
+#: ../initrd-scripts/usr-lib-setup/setup:189
+msgid "CANNOT INSTALL SOFTWARE YET"
+msgstr "BELUM DAPAT MENGINSTAL PERANGKAT LUNAK"
+
+#: ../initrd-scripts/usr-lib-setup/setup:190
+msgid "Before you can install software, complete the following tasks:"
+msgstr "Sebelum Anda dapat menginstal perangkat lunak, selesaikan tugas berikut:"
+
+#: ../initrd-scripts/usr-lib-setup/setup:192
+msgid "Select your source media."
+msgstr "Pilih media sumber Anda."
+
+#: ../initrd-scripts/usr-lib-setup/setup:193
+msgid "Set up your target Linux partition(s)."
+msgstr "Siapkan partisi Linux target Anda."
+
+#: ../initrd-scripts/usr-lib-setup/setup:195
+msgid ""
+"You may also optionally remap your keyboard and set up your swap "
+"partition(s)."
+msgstr "Anda juga dapat, secara opsional, memetakan ulang Keyboard Anda dan menyiapkan partisi swap Anda."
+
+#: ../initrd-scripts/usr-lib-setup/setup:209
+#: ../initrd-scripts/usr-lib-setup/setup:224
+#: ../initrd-scripts/usr-lib-setup/setup:246
+#: ../initrd-scripts/usr-lib-setup/slackinstall:160
+msgid "CORE"
+msgstr "INTI"
+
+#: ../initrd-scripts/usr-lib-setup/setup:211
+#: ../initrd-scripts/usr-lib-setup/setup:228
+msgid "SELECT INSTALLATION MODE"
+msgstr "PILIH MODE INSTALASI"
+
+#: ../initrd-scripts/usr-lib-setup/setup:213
+#: ../initrd-scripts/usr-lib-setup/setup:231
+msgid "Please select the installation mode you prefer from the following:"
+msgstr "Silakan pilih mode instalasi yang Anda inginkan dari berikut ini:"
+
+#: ../initrd-scripts/usr-lib-setup/setup:215
+#: ../initrd-scripts/usr-lib-setup/setup:236
+msgid ""
+"BASIC will only install a minimal graphical environment and a web browser."
+msgstr "DASAR hanya akan menginstal lingkungan grafis minimal dan browser web."
+
+#: ../initrd-scripts/usr-lib-setup/setup:217
+#: ../initrd-scripts/usr-lib-setup/setup:238
+msgid ""
+"CORE will install only the minimum essentials for your system to start in "
+"console mode (no graphical environment included) and is ideal if you are an "
+"experienced user and want to fully customize your installation for any "
+"specific purpose."
+msgstr "INTI akan menginstal hanya kebutuhan minimum agar sistem Anda dapat berjalan dalam mode konsol (tanpa lingkungan grafis) dan ideal jika Anda pengguna berpengalaman dan ingin mengustomisasi instalasi Anda sepenuhnya untuk tujuan tertentu."
+
+#: ../initrd-scripts/usr-lib-setup/setup:223
+#: ../initrd-scripts/usr-lib-setup/setup:245
+msgid "BASIC"
+msgstr "DASAR"
+
+#: ../initrd-scripts/usr-lib-setup/setup:223
+#: ../initrd-scripts/usr-lib-setup/setup:245
+msgid "Install a minimal graphical environment"
+msgstr "Instal lingkungan grafis minimal"
+
+#: ../initrd-scripts/usr-lib-setup/setup:224
+#: ../initrd-scripts/usr-lib-setup/setup:246
+msgid "Install a minimal console system"
+msgstr "Instal sistem konsol minimal"
+
+#: ../initrd-scripts/usr-lib-setup/setup:233
+msgid ""
+"FULL (default) will install everything. That includes one application per "
+"task, such as an office suite, a multimedia player, a CD/DVD burner etc."
+msgstr "LENGKAP (default) akan menginstal semuanya. Itu mencakup satu aplikasi per tugas, seperti suite perkantoran, pemutar multimedia, pembakar CD/DVD, dll."
+
+#: ../initrd-scripts/usr-lib-setup/setup:244
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:128
+#: ../initrd-scripts/usr-lib-setup/slackinstall:188
+msgid "FULL"
+msgstr "LENGKAP"
+
+#: ../initrd-scripts/usr-lib-setup/setup:244
+msgid "Install everything"
+msgstr "Instal semuanya"
+
+#: ../initrd-scripts/usr-lib-setup/setup:281
+msgid "REPLACE /etc/fstab?"
+msgstr "GANTI /etc/fstab?"
+
+#: ../initrd-scripts/usr-lib-setup/setup:282
+msgid "You already have an /etc/fstab on your install partition."
+msgstr "Anda sudah memiliki /etc/fstab pada partisi instalasi Anda."
+
+#: ../initrd-scripts/usr-lib-setup/setup:285
+msgid ""
+"If you were just adding software, you should probably keep your old "
+"/etc/fstab."
+msgstr "Jika Anda hanya menambahkan perangkat lunak, Anda sebaiknya mempertahankan /etc/fstab lama Anda."
+
+#: ../initrd-scripts/usr-lib-setup/setup:288
+msgid ""
+"If you've changed your partitioning scheme, you should use the new "
+"/etc/fstab."
+msgstr "Jika Anda telah mengubah skema partisi, Anda sebaiknya menggunakan /etc/fstab yang baru."
+
+#: ../initrd-scripts/usr-lib-setup/setup:291
+msgid "Do you want to replace your old /etc/fstab with the new one?"
+msgstr "Apakah Anda ingin mengganti /etc/fstab lama Anda dengan yang baru?"
+
+#: ../initrd-scripts/usr-lib-setup/setup:357
+#: ../initrd-scripts/usr-lib-setup/setup:364
+msgid "SALIX INSTALLATION IS COMPLETE"
+msgstr "INSTALASI SALIX SELESAI"
+
+#: ../initrd-scripts/usr-lib-setup/setup:358
+#: ../initrd-scripts/usr-lib-setup/setup:365
+msgid "Reboot now"
+msgstr "Reboot sekarang"
+
+#: ../initrd-scripts/usr-lib-setup/setup:359
+#: ../initrd-scripts/usr-lib-setup/setup:366
+msgid "Exit to command line"
+msgstr "Keluar ke command line"
+
+#: ../initrd-scripts/usr-lib-setup/setup:360
+msgid ""
+"System configuration and installation is complete. Please remove the "
+"installation disc. You can either select to reboot your system now or choose"
+" to exit the installation to the command line if you would like to do any "
+"manual tweaking."
+msgstr "Konfigurasi sistem dan instalasi selesai. Silakan keluarkan cakram instalasi. Anda dapat memilih untuk me-reboot sistem Anda sekarang atau memilih untuk keluar dari instalasi ke command line jika Anda ingin melakukan penyesuaian manual."
+
+#: ../initrd-scripts/usr-lib-setup/setup:367
+msgid ""
+"System configuration and installation is complete. You can either select to "
+"reboot your system now or choose to exit the installation to the command "
+"line if you would like to do any manual tweaking."
+msgstr "Konfigurasi sistem dan instalasi selesai. Anda dapat memilih untuk me-reboot sistem Anda sekarang atau memilih untuk keluar dari instalasi ke command line jika Anda ingin melakukan penyesuaian manual."
+
+#: ../initrd-scripts/usr-lib-setup/INCISO:19
+msgid "Setup has found an ISO image in the source directory:"
+msgstr "Setup telah menemukan image ISO di direktori sumber:"
+
+#: ../initrd-scripts/usr-lib-setup/INCISO:23
+msgid "Do you want to use this image as an installationsource?"
+msgstr "Apakah Anda ingin menggunakan image ini sebagai sumber instalasi?"
+
+#: ../initrd-scripts/usr-lib-setup/INCISO:28
+msgid "USE ISO IMAGE"
+msgstr "GUNAKAN IMAGE ISO"
+
+#: ../initrd-scripts/usr-lib-setup/INCISO:35
+msgid "Setup has found ISO images in the source directory."
+msgstr "Setup telah menemukan image ISO di direktori sumber."
+
+#: ../initrd-scripts/usr-lib-setup/INCISO:38
+msgid "Select an image if you want to use it as an installation source."
+msgstr "Pilih sebuah image jika Anda ingin menggunakannya sebagai sumber instalasi."
+
+#: ../initrd-scripts/usr-lib-setup/INCISO:54
+msgid "Mounting ISO image..."
+msgstr "Me-mount image ISO..."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:14
+msgid "SCANNING FOR CD or DVD DRIVE"
+msgstr "MEMINDAI DRIVE CD atau DVD"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:15
+msgid ""
+"Make sure the Salix disc is in your CD/DVD drive, and then press ENTER to "
+"begin the scanning process. Or, if you'd rather specify the device name "
+"manually (experts only), choose that option below."
+msgstr "Pastikan cakram Salix berada di drive CD/DVD Anda, lalu tekan ENTER untuk memulai proses pemindaian. Atau, jika Anda lebih memilih menentukan nama perangkat secara manual (khusus ahli), pilih opsi tersebut di bawah ini."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:20
+msgid "Scan for the CD or DVD drive (recommended)"
+msgstr "Pindai drive CD atau DVD (disarankan)"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:21
+msgid "Manually specify CD or DVD by device name"
+msgstr "Tentukan CD atau DVD secara manual berdasarkan nama perangkat"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:30
+msgid "MANUAL CD/DVD DEVICE SELECTION"
+msgstr "PEMILIHAN PERANGKAT CD/DVD MANUAL"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:31
+msgid ""
+"Please select your CD/DVD device from the list below.  If you don't see your"
+" device listed, choose 'custom'.  This will let you type in any device name."
+" (and if necessary, will create the device)"
+msgstr "Silakan pilih perangkat CD/DVD Anda dari daftar di bawah. Jika Anda tidak melihat perangkat Anda tercantum, pilih 'kustom'. Ini akan memungkinkan Anda mengetikkan nama perangkat apa pun (dan jika perlu, akan membuat perangkat tersebut)"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:36
+msgid "Type in the CD or DVD device to use"
+msgstr "Ketik perangkat CD atau DVD yang akan digunakan"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:37
+msgid "First CD/DVD drive"
+msgstr "Drive CD/DVD pertama"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:38
+msgid "Second CD/DVD drive"
+msgstr "Drive CD/DVD kedua"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:39
+msgid "Third CD/DVD drive"
+msgstr "Drive CD/DVD ketiga"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:40
+msgid "Fourth CD/DVD drive"
+msgstr "Drive CD/DVD keempat"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:41
+msgid "First parallel port ATAPI CD"
+msgstr "CD ATAPI port paralel pertama"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:42
+msgid "Second parallel port ATAPI CD"
+msgstr "CD ATAPI port paralel kedua"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:43
+msgid "Third parallel port ATAPI CD"
+msgstr "CD ATAPI port paralel ketiga"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:44
+msgid "Fourth parallel port ATAPI CD"
+msgstr "CD ATAPI port paralel keempat"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:45
+msgid "Non-IDE Aztech CD/DVD"
+msgstr "CD/DVD Aztech non-IDE"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:46
+msgid "Sony CDU-535 CD/DVD"
+msgstr "CD/DVD Sony CDU-535"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:47
+msgid "Non-IDE GoldStar CD/DVD"
+msgstr "CD/DVD GoldStar non-IDE"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:48
+msgid "Sony CDU-31a CD/DVD"
+msgstr "CD/DVD Sony CDU-31a"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:49
+msgid "Optics Storage CD/DVD"
+msgstr "CD/DVD Optics Storage"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:50
+msgid "Sanyo non-IDE CD/DVD"
+msgstr "CD/DVD Sanyo non-IDE"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:51
+msgid "Non-IDE Mitsumi drive 1"
+msgstr "Drive Mitsumi non-IDE 1"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:52
+msgid "Non-IDE Mitsumi drive 2"
+msgstr "Drive Mitsumi non-IDE 2"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:53
+msgid "Old non-IDE SoundBlaster CD/DVD"
+msgstr "CD/DVD SoundBlaster non-IDE lama"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:54
+msgid "Philips LMS CM-205 CD/DVD"
+msgstr "CD/DVD Philips LMS CM-205"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:55
+msgid "Philips LMS CM-206 CD/DVD"
+msgstr "CD/DVD Philips LMS CM-206"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:56
+msgid "Old non-IDE Mitsumi CD/DVD"
+msgstr "CD/DVD Mitsumi non-IDE lama"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:65
+msgid "ENTER CD/DVD DEVICE MANUALLY"
+msgstr "MASUKKAN PERANGKAT CD/DVD SECARA MANUAL"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:66
+msgid ""
+"Please enter the name of the CD/DVD device (such as /dev/hdc) that you wish "
+"to use to mount the Salix CD/DVD:"
+msgstr "Silakan masukkan nama perangkat CD/DVD (misalnya /dev/hdc) yang ingin Anda gunakan untuk me-mount CD/DVD Salix:"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:77
+msgid "MKNOD CD/DVD DEVICE"
+msgstr "MKNOD PERANGKAT CD/DVD"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:78
+#, sh-format
+msgid ""
+"There doesn't seem to be a device by the name of $DRIVE_FOUND in the /dev "
+"directory, so we will have to create it using the major and minor numbers "
+"for the device.  If you're using a bootdisk with a custom CD/DVD driver on "
+"it, you should be able to find these numbers in the documentation.  Also, "
+"see the 'devices.txt' file that comes with the Linux kernel source.  If you "
+"don't know the numbers, you'll have to hit Esc to abort. Enter the major and"
+" minor numbers for the new device, separated by one space:"
+msgstr "Tampaknya tidak ada perangkat bernama $DRIVE_FOUND di direktori /dev, jadi kita harus membuatnya menggunakan nomor major dan minor untuk perangkat tersebut. Jika Anda menggunakan bootdisk dengan driver CD/DVD kustom, Anda seharusnya dapat menemukan nomor-nomor ini di dokumentasinya. Lihat juga berkas 'devices.txt' yang disertakan bersama source kernel Linux. Jika Anda tidak mengetahui nomor-nomornya, Anda harus menekan Esc untuk membatalkan. Masukkan nomor major dan minor untuk perangkat baru, dipisahkan oleh satu spasi:"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:93
+msgid "MAKING DEVICE IN /dev"
+msgstr "MEMBUAT PERANGKAT DI /dev"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:98
+msgid "MKNOD FAILED"
+msgstr "MKNOD GAGAL"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:99
+msgid ""
+"Sorry, but the mknod command failed to make the device.  You'll need to go "
+"back and try selecting your source media again.  Press ENTER to abort the "
+"source media selection process."
+msgstr "Maaf, perintah mknod gagal membuat perangkat tersebut. Anda perlu kembali dan mencoba memilih media sumber Anda lagi. Tekan ENTER untuk membatalkan proses pemilihan media sumber."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:114
+#: ../initrd-scripts/usr-lib-setup/INSCD:131
+#: ../initrd-scripts/usr-lib-setup/INSCD:151
+msgid "SCANNING"
+msgstr "MEMINDAI"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:114
+msgid "Scanning for a CD/DVD drive containing a Salix disc..."
+msgstr "Memindai drive CD/DVD yang berisi cakram Salix..."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:131
+msgid ""
+"Scanning for a parallel port ATAPI CD/DVD drive containing a Salix disc..."
+msgstr "Memindai drive CD/DVD ATAPI port paralel yang berisi cakram Salix..."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:151
+msgid ""
+"No IDE/SCSI drive, so we will try scanning for CD drives on old proprietary interfaces, such as SoundBlaster pre-IDE CD drives, Sony CDU-31a, Sony 535, old Mitsumi pre-IDE, old Optics, etc.  For this scan to work at all, you'll need to be using a bootdisk that supports your CD drive.\n"
+"\n"
+"Please press ENTER to begin this last-chance scan for old, obsolete hardware."
+msgstr "Tidak ada drive IDE/SCSI, jadi kami akan mencoba memindai drive CD pada antarmuka proprietari lama, seperti drive CD SoundBlaster pra-IDE, Sony CDU-31a, Sony 535, Mitsumi pra-IDE lama, Optics lama, dll. Agar pemindaian ini berfungsi sama sekali, Anda harus menggunakan bootdisk yang mendukung drive CD Anda.\n\nSilakan tekan ENTER untuk memulai pemindaian kesempatan terakhir ini untuk perangkat keras lama yang usang."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:174
+msgid "CD/DVD DRIVE NOT FOUND"
+msgstr "DRIVE CD/DVD TIDAK DITEMUKAN"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:175
+msgid ""
+"A CD/DVD drive could not be found on any of the devices that were scanned.  "
+"Possible reasons include using a bootdisk or kernel that doesn't support "
+"your drive, failing to pass parameters needed by some drives to the kernel, "
+"not having the Salix disc in your CD/DVD drive, or using a drive connected "
+"to a Plug and Play soundcard (in this case, connecting the drive directly to"
+" the IDE interface often helps). Please make sure you are using the correct "
+"bootdisk for your hardware, consult the BOOTING file for possible "
+"information on forcing the detection of your drive, and then reattempt "
+"installation.  If all else fails, see FAQ.TXT for information about copying "
+"parts of this CD to your DOS partition and installing it from there."
+msgstr "Drive CD/DVD tidak dapat ditemukan pada perangkat mana pun yang dipindai. Kemungkinan alasannya meliputi penggunaan bootdisk atau kernel yang tidak mendukung drive Anda, gagal mengirimkan parameter yang diperlukan oleh beberapa drive ke kernel, cakram Salix tidak berada di drive CD/DVD Anda, atau menggunakan drive yang terhubung ke soundcard Plug and Play (dalam kasus ini, menghubungkan drive langsung ke antarmuka IDE sering membantu). Pastikan Anda menggunakan bootdisk yang benar untuk perangkat keras Anda, lihat berkas BOOTING untuk informasi yang mungkin tentang memaksa pendeteksian drive Anda, lalu coba ulang instalasi. Jika semua cara gagal, lihat FAQ.TXT untuk informasi tentang menyalin bagian-bagian CD ini ke partisi DOS Anda dan menginstalnya dari sana."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:187
+msgid ""
+"You will now be returned to the main menu.  If you want to try looking for "
+"the CD again, you may skip directly to the SOURCE menu selection."
+msgstr "Anda sekarang akan dikembalikan ke menu utama. Jika Anda ingin mencoba mencari CD lagi, Anda dapat langsung melewati ke pemilihan menu SOURCE."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:197
+msgid "CD/DVD DRIVE FOUND"
+msgstr "DRIVE CD/DVD DITEMUKAN"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:198
+#, sh-format
+msgid "A Salix disc was found in device $DRIVE_FOUND."
+msgstr "Cakram Salix ditemukan pada perangkat $DRIVE_FOUND."
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:201
+msgid "MOUNT ERROR"
+msgstr "KESALAHAN MOUNT"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:201
+#, sh-format
+msgid ""
+"There was an error attempting to mount the CD/DVD on $DRIVE_FOUND.  Maybe "
+"the device name is incorrect, the disc is not in the drive, or the kernel "
+"you are using does not support the device. (possibly an incorrect bootdisk) "
+"What would you like to do now?"
+msgstr "Terjadi kesalahan saat mencoba me-mount CD/DVD pada $DRIVE_FOUND. Mungkin nama perangkat salah, cakram tidak berada di drive, atau kernel yang Anda gunakan tidak mendukung perangkat tersebut. (mungkin bootdisk yang tidak tepat) Apa yang ingin Anda lakukan sekarang?"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:208
+msgid "Abort CD installation"
+msgstr "Batalkan instalasi CD"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:209
+msgid "Attempt to mount the CD/DVD device again"
+msgstr "Coba me-mount perangkat CD/DVD lagi"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:210
+msgid "Ignore the error and continue"
+msgstr "Abaikan kesalahan dan lanjutkan"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:222
+#, sh-format
+msgid "ATTEMPTING TO MOUNT CD/DVD on $DRIVE_FOUND"
+msgstr "MENCOBA ME-MOUNT CD/DVD pada $DRIVE_FOUND"
+
+#: ../initrd-scripts/usr-lib-setup/INSCD:223
+#, sh-format
+msgid "Attempting to mount your CD/DVD again with the following command:"
+msgstr "Mencoba me-mount CD/DVD Anda lagi dengan perintah berikut:"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:23
+msgid ""
+"Good! We're all set on the local end, but now we need to know where to find "
+"the software packages to install.  First, we need the IP address of the "
+"machine where the Salix sources are stored."
+msgstr "Bagus! Di sisi lokal semuanya sudah siap, tetapi sekarang kami perlu mengetahui di mana menemukan paket perangkat lunak untuk diinstal. Pertama, kami perlu alamat IP mesin tempat sumber Salix disimpan."
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:30
+#: ../initrd-scripts/usr-lib-setup/INSURL:73
+msgid ""
+"Since you're already running on the network, you should be able to use the "
+"hostname instead of an IP address if you wish."
+msgstr "Karena Anda sudah berjalan di jaringan, jika mau Anda seharusnya dapat menggunakan hostname alih-alih alamat IP."
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:35
+msgid "What is the IP address of your NFS server?"
+msgstr "Apa alamat IP server NFS Anda?"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:37
+msgid "ENTER IP ADDRESS OF NFS SERVER"
+msgstr "MASUKKAN ALAMAT IP SERVER NFS"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:46
+#: ../initrd-scripts/usr-lib-setup/INSSMB:47
+#: ../initrd-scripts/usr-lib-setup/INSURL:87
+msgid ""
+"There must be a directory on the server with the Salix packages and files "
+"arranged in a tree like the FTP site."
+msgstr "Harus ada direktori pada server yang berisi paket dan berkas Salix yang disusun dalam struktur seperti situs FTP."
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:50
+msgid ""
+"The installation script needs to know the name of the directory on your "
+"server that contains the series' subdirectories. For example, if your A "
+"series is found at /stuff/salix/a, then you would respond: /stuff/salix"
+msgstr "Skrip instalasi perlu mengetahui nama direktori pada server Anda yang berisi subdirektori seri. Sebagai contoh, jika seri A Anda berada di /stuff/salix/a, maka Anda akan menjawab: /stuff/salix"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:55
+#: ../initrd-scripts/usr-lib-setup/INSSMB:55
+#: ../initrd-scripts/usr-lib-setup/INSURL:97
+msgid "What is the Salix source directory?"
+msgstr "Apa direktori sumber Salix?"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:56
+#: ../initrd-scripts/usr-lib-setup/INSSMB:56
+#: ../initrd-scripts/usr-lib-setup/INSURL:98
+#: ../initrd-scripts/usr-lib-setup/INShd:123
+msgid "SELECT SOURCE DIRECTORY"
+msgstr "PILIH DIREKTORI SUMBER"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:65
+msgid "In the next screen you should watch for NFS mount errors."
+msgstr "Pada layar berikutnya Anda harus memperhatikan kesalahan mount NFS."
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:68
+msgid ""
+"If you see errors and you don't see your NFS server listed, then try setting"
+" up NFS again."
+msgstr "Jika Anda melihat kesalahan dan Anda tidak melihat server NFS Anda tercantum, maka coba atur NFS lagi."
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:71
+msgid "NFS MOUNT INFORMATION"
+msgstr "INFORMASI MOUNT NFS"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:80
+#, sh-format
+msgid "Mounting $REMOTE_PATH:"
+msgstr "Me-mount $REMOTE_PATH:"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:85
+msgid "Didn't work."
+msgstr "Tidak berhasil."
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:87
+msgid "Maybe you should check that the directory name is correct?"
+msgstr "Mungkin Anda harus memeriksa apakah nama direktorinya benar?"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:94
+msgid "Current NFS mounts:"
+msgstr "Mount NFS saat ini:"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:98
+msgid "Do you need to try setting up NFS again?"
+msgstr "Apakah Anda perlu mencoba mengatur NFS lagi?"
+
+#: ../initrd-scripts/usr-lib-setup/INSNFS:101
+#: ../initrd-scripts/usr-lib-setup/INSNFS:105
+msgid "NFS MOUNT RESULT"
+msgstr "HASIL MOUNT NFS"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:23
+msgid ""
+"Good! We're all set on the local end, but now we need to know where to find "
+"the software packages to install. First, we need the share address of the "
+"Samba server where the Salix sources are stored."
+msgstr "Bagus! Di sisi lokal semuanya sudah siap, tetapi sekarang kami perlu mengetahui di mana menemukan paket perangkat lunak untuk diinstal. Pertama, kami perlu alamat share server Samba tempat sumber Salix disimpan."
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:28
+msgid "Example share address:"
+msgstr "Contoh alamat share:"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:32
+msgid ""
+"Since you're already running on the network, you should be able to use the "
+"hostname instead of an IP address if you wish.\n"
+msgstr "Karena Anda sudah berjalan di jaringan, jika mau Anda seharusnya dapat menggunakan hostname alih-alih alamat IP.\n"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:37
+msgid "What is the share address of your Samba server?"
+msgstr "Apa alamat share server Samba Anda?"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:38
+msgid "ENTER SHARE ADDRESS OF SAMBA SERVER"
+msgstr "MASUKKAN ALAMAT SHARE SERVER SAMBA"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:50
+msgid ""
+"The installation script needs to know the name of the directory below your "
+"Samba share that contains the series subdirectories. For example, if your A "
+"series is found at /stuff/salix/a, then you would respond: /stuff/salix"
+msgstr "Skrip instalasi perlu mengetahui nama direktori di bawah share Samba Anda yang berisi subdirektori seri. Sebagai contoh, jika seri A Anda berada di /stuff/salix/a, maka Anda akan menjawab: /stuff/salix"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:65
+msgid "You should see no mount errors:"
+msgstr "Seharusnya Anda tidak melihat kesalahan mount:"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:67
+#, sh-format
+msgid "Mounting $REMOTE_SHARE ..."
+msgstr "Me-mount $REMOTE_SHARE ..."
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:73
+msgid "Mount failed."
+msgstr "Mount gagal."
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:78
+msgid "Mounted Samba share(s):"
+msgstr "Share Samba yang ter-mount:"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:85
+msgid "A Salix package tree was found! Ready to continue."
+msgstr "Struktur paket Salix ditemukan! Siap untuk melanjutkan."
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:89
+msgid "No Salix package tree found at the indicated path!"
+msgstr "Tidak ditemukan struktur paket Salix pada path yang ditentukan!"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:95
+msgid "Do you want to try setting up Samba again?"
+msgstr "Apakah Anda ingin mencoba mengatur Samba lagi?"
+
+#: ../initrd-scripts/usr-lib-setup/INSSMB:99
+#: ../initrd-scripts/usr-lib-setup/INSSMB:103
+msgid "MOUNT RESULT"
+msgstr "HASIL MOUNT"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:64
+msgid ""
+"Good! We're all set on the local end, but now we need to know where to find "
+"the software packages to install. First, we need the URL of the ftp or http "
+"server where the Salix sources are stored."
+msgstr "Bagus! Di sisi lokal semuanya sudah siap, tetapi sekarang kami perlu mengetahui di mana menemukan paket perangkat lunak untuk diinstal. Pertama, kami perlu URL server ftp atau http tempat sumber Salix disimpan."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:69
+msgid "URL examples are:"
+msgstr "Contoh URL adalah:"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:77
+msgid "What is the URL of your FTP/HTTP server?"
+msgstr "Apa URL server FTP/HTTP Anda?"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:78
+msgid "ENTER URL OF FTP/HTTP SERVER"
+msgstr "MASUKKAN URL SERVER FTP/HTTP"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:91
+msgid ""
+"The installation script needs to know the name of the directory on your "
+"server that contains the series subdirectories. For example, if your A "
+"series is found at /stuff/salix/a, then you would respond: /stuff/salix"
+msgstr "Skrip instalasi perlu mengetahui nama direktori pada server Anda yang berisi subdirektori seri. Sebagai contoh, jika seri A Anda berada di /stuff/salix/a, maka Anda akan menjawab: /stuff/salix"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:108
+msgid "In the next screen you should watch for possible errors."
+msgstr "Pada layar berikutnya Anda harus memperhatikan kemungkinan kesalahan."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:111
+msgid ""
+"First, we'll download the PACKAGES.TXT from the parent of the directory that you entered before (which should be the root of the remote Salix tree).  If that succeeds, then we use PACKAGES.TXT to reconstruct a local cache of the package tree (should take a minute or less on an average system).\n"
+"After that, we're all set to go!"
+msgstr "Pertama, kami akan mengunduh PACKAGES.TXT dari direktori induk yang Anda masukkan sebelumnya (yang seharusnya merupakan root dari struktur Salix jarak jauh). Jika itu berhasil, maka kami menggunakan PACKAGES.TXT untuk merekonstruksi cache lokal dari struktur paket (seharusnya memakan waktu satu menit atau kurang pada sistem rata-rata).\nSetelah itu, semuanya siap digunakan!"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:118
+msgid "Downloading PACKAGES.TXT at the Salix root starts after you press OK."
+msgstr "Pengunduhan PACKAGES.TXT pada root Salix dimulai setelah Anda menekan OK."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:120
+msgid ""
+"That file is several hundreds of KB in size so it may take some time to get "
+"here..."
+msgstr "Berkas tersebut berukuran beberapa ratus KB sehingga mungkin perlu waktu untuk sampai di sini..."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:122
+msgid "DOWNLOAD INFORMATION"
+msgstr "INFORMASI PENGUNDUHAN"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:131
+msgid "Downloading PACKAGES.TXT ..."
+msgstr "Mengunduh PACKAGES.TXT ..."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:136
+msgid "> Download failed. Going to try one directory lower."
+msgstr "> Pengunduhan gagal. Akan mencoba satu direktori lebih bawah."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:142
+msgid "> Download failed again."
+msgstr "> Pengunduhan gagal lagi."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:149
+msgid "A Salix 'PACKAGES.TXT' is available. Ready to continue!"
+msgstr "Salix 'PACKAGES.TXT' tersedia. Siap untuk melanjutkan!"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:154
+msgid "No file 'PACKAGES.TXT' was found. Wrong URL?"
+msgstr "Tidak ada berkas 'PACKAGES.TXT' yang ditemukan. URL salah?"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:159
+msgid "Do you want to try setting up FTP/HTTP again? "
+msgstr "Apakah Anda ingin mencoba mengatur FTP/HTTP lagi? "
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:162
+#: ../initrd-scripts/usr-lib-setup/INSURL:166
+msgid "DOWNLOAD RESULT"
+msgstr "HASIL PENGUNDUHAN"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:187
+#: ../initrd-scripts/usr-lib-setup/INSURL:227
+#: ../initrd-scripts/usr-lib-setup/INSURL:231
+msgid "INITIALIZING PACKAGE TREE"
+msgstr "MENGINISIALISASI STRUKTUR PAKET"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:188
+msgid "Setting up local cache for the FTP/HTTP server's package tree ...\n"
+msgstr "Menyiapkan cache lokal untuk struktur paket server FTP/HTTP ...\n"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:228
+#, sh-format
+msgid "processing ${TOTALP} Salix packages..."
+msgstr "memproses ${TOTALP} paket Salix..."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:232
+msgid ""
+"\n"
+"Retrieving tagfile information for the package tree ..."
+msgstr "\nMengambil informasi tagfile untuk struktur paket ..."
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:240
+msgid "REMOTE SERVER CONFIGURATION"
+msgstr "KONFIGURASI SERVER JARAK JAUH"
+
+#: ../initrd-scripts/usr-lib-setup/INSURL:241
+msgid "Failed to configure for installation from remote server."
+msgstr "Gagal mengonfigurasi untuk instalasi dari server jarak jauh."
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:13
+msgid "SCANNING FOR USB STICK"
+msgstr "MEMINDAI USB STICK"
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:14
+msgid ""
+"Make sure the USB stick containing the Salix package directory is inserted "
+"into a USB port, and then press ENTER to begin the scanning process."
+msgstr "Pastikan USB stick yang berisi direktori paket Salix telah dimasukkan ke port USB, lalu tekan ENTER untuk memulai proses pemindaian."
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:36
+msgid "NO REMOVABLE USB DEVICES FOUND"
+msgstr "TIDAK DITEMUKAN PERANGKAT USB LEPAS-PASANG"
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:37
+msgid ""
+"Sorry, but no removable USB devices could be found.  Exiting back to the top"
+" menu."
+msgstr "Maaf, tidak ditemukan perangkat USB lepas-pasang. Keluar kembali ke menu paling atas."
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:88
+msgid "NO SALIX DIRECTORY FOUND"
+msgstr "TIDAK DITEMUKAN DIREKTORI SALIX"
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:89
+msgid ""
+"Sorry, but a Salix directory could not be found on any USB devices. Exiting "
+"back to the top menu."
+msgstr "Maaf, direktori Salix tidak dapat ditemukan pada perangkat USB mana pun. Keluar kembali ke menu paling atas."
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:98
+msgid "USB PACKAGE SOURCE FOUND"
+msgstr "SUMBER PAKET USB DITEMUKAN"
+
+#: ../initrd-scripts/usr-lib-setup/INSUSB:99
+#, sh-format
+msgid "A Salix package directory was found on device $DRIVE_FOUND."
+msgstr "Direktori paket Salix ditemukan pada perangkat $DRIVE_FOUND."
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:17
+#: ../initrd-scripts/usr-lib-setup/INShd:17
+msgid "Setup failed to unmount a required directory:"
+msgstr "Setup gagal meng-unmount direktori yang diperlukan:"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:21
+msgid "Please reboot the machine and try again."
+msgstr "Silakan reboot mesin dan coba lagi."
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:24
+#: ../initrd-scripts/usr-lib-setup/INShd:23
+msgid "ERROR"
+msgstr "KESALAHAN"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:25
+#: ../initrd-scripts/usr-lib-setup/INShd:24
+msgid "REBOOT"
+msgstr "REBOOT"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:26
+#: ../initrd-scripts/usr-lib-setup/INShd:25
+msgid "CANCEL"
+msgstr "BATAL"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:40
+msgid ""
+"Please provide the path to a directory containing the contents (or an ISO "
+"image) of a Salix installation disc."
+msgstr "Silakan berikan path ke direktori yang berisi konten (atau image ISO) dari cakram instalasi Salix."
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:44
+msgid ""
+"Note: You may use any directory within the current filesystem except '/mnt' "
+"or '/var/log/mount' as these are required by setup."
+msgstr "Catatan: Anda dapat menggunakan direktori apa pun dalam filesystem saat ini kecuali '/mnt' atau '/var/log/mount' karena keduanya diperlukan oleh setup."
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:49
+msgid "SELECT A PRE-MOUNTED DIRECTORY"
+msgstr "PILIH DIREKTORI YANG SUDAH DI-MOUNT"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:50
+#: ../initrd-scripts/usr-lib-setup/INShd:124
+msgid "Browse"
+msgstr "Telusuri"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:63
+#: ../initrd-scripts/usr-lib-setup/INShd:137
+msgid "SELECT A DIRECTORY"
+msgstr "PILIH DIREKTORI"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:85
+msgid "The ISO image you specified is not valid:"
+msgstr "Image ISO yang Anda tentukan tidak valid:"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:89
+#: ../initrd-scripts/usr-lib-setup/INSdir:114
+#: ../initrd-scripts/usr-lib-setup/INShd:185
+msgid "Please check and try again."
+msgstr "Silakan periksa dan coba lagi."
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:91
+#: ../initrd-scripts/usr-lib-setup/INShd:168
+msgid "INVALID ISO IMAGE"
+msgstr "IMAGE ISO TIDAK VALID"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:92
+#: ../initrd-scripts/usr-lib-setup/INSdir:118
+#: ../initrd-scripts/usr-lib-setup/INShd:93
+#: ../initrd-scripts/usr-lib-setup/INShd:107
+#: ../initrd-scripts/usr-lib-setup/INShd:169
+#: ../initrd-scripts/usr-lib-setup/INShd:188
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:570
+msgid "OK"
+msgstr "OK"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:109
+#: ../initrd-scripts/usr-lib-setup/INShd:181
+msgid "The directory you specified is not valid:"
+msgstr "Direktori yang Anda tentukan tidak valid:"
+
+#: ../initrd-scripts/usr-lib-setup/INSdir:117
+#: ../initrd-scripts/usr-lib-setup/INShd:187
+msgid "INVALID SOURCE DIRECTORY"
+msgstr "DIREKTORI SUMBER TIDAK VALID"
+
+#: ../initrd-scripts/usr-lib-setup/INShd:20
+msgid "Please reboot the machine an try again."
+msgstr "Silakan reboot mesin dan coba lagi."
+
+#: ../initrd-scripts/usr-lib-setup/INShd:39
+msgid ""
+"Please specify which partition on your hard disk or USB stick contains the "
+"contents (or an ISO image) of a Salix installation disc."
+msgstr "Silakan tentukan partisi mana pada hard disk atau USB stick Anda yang berisi konten (atau image ISO) dari cakram instalasi Salix."
+
+#: ../initrd-scripts/usr-lib-setup/INShd:43
+msgid "Example:"
+msgstr "Contoh:"
+
+#: ../initrd-scripts/usr-lib-setup/INShd:45
+msgid "Note: Use the <Partitions> button to list available partitions."
+msgstr "Catatan: Gunakan tombol <Partitions> untuk menampilkan daftar partisi yang tersedia."
+
+#: ../initrd-scripts/usr-lib-setup/INShd:48
+msgid "SELECT HARD DISK PARTITION"
+msgstr "PILIH PARTISI HARD DISK"
+
+#: ../initrd-scripts/usr-lib-setup/INShd:49
+msgid "Partitions"
+msgstr "Partisi"
+
+#: ../initrd-scripts/usr-lib-setup/INShd:61
+msgid "PARTITIONS LIST"
+msgstr "DAFTAR PARTISI"
+
+#: ../initrd-scripts/usr-lib-setup/INShd:92
+msgid "MOUNT FAILURE"
+msgstr "MOUNT GAGAL"
+
+#: ../initrd-scripts/usr-lib-setup/INShd:106
+msgid "MOUNT SUCCESS"
+msgstr "MOUNT BERHASIL"
+
+#: ../initrd-scripts/usr-lib-setup/INShd:115
+msgid ""
+"Now please provide the path to a directory containing the contents (or an "
+"ISO image) of a Salix installation disc."
+msgstr "Sekarang silakan berikan path ke direktori yang berisi konten (atau image ISO) dari cakram instalasi Salix."
+
+#: ../initrd-scripts/usr-lib-setup/INShd:118
+msgid ""
+"Note: The path you enter must be relative to the mount point. So, "
+"'/var/log/mount/salix-xfce' should be entered as '/salix-xfce'."
+msgstr "Catatan: Path yang Anda masukkan harus relatif terhadap mount point. Jadi, '/var/log/mount/salix-xfce' harus dimasukkan sebagai '/salix-xfce'."
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:29
+#, sh-format
+msgid "Setting permissions on NTFS partition $DOS_PART"
+msgstr "Menetapkan izin pada partisi NTFS $DOS_PART"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:30
+#, sh-format
+msgid "SET SECURITY FOR NTFS PARTITION $DOS_PART"
+msgstr "ATUR KEAMANAN UNTUK PARTISI NTFS $DOS_PART"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:32
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:55
+#, sh-format
+msgid ""
+"Because users could go snooping through (or destroy, depending on the "
+"settings) your Windows partition, you should choose how much access would "
+"you like your non-root users to have to partition $DOS_PART.  The access "
+"level can range from no access at all, to read-only for everyone, to read-"
+"write access for every user on the machine.  A reasonable default (read-"
+"write for root only) is chosen, but you may set this any way that you like."
+msgstr "Karena pengguna dapat mengintip (atau merusak, bergantung pada pengaturan) partisi Windows Anda, Anda sebaiknya memilih seberapa besar akses yang Anda inginkan agar pengguna non-root Anda miliki terhadap partisi $DOS_PART. Tingkat akses dapat berkisar dari tanpa akses sama sekali, hingga hanya-baca untuk semua orang, hingga akses baca-tulis untuk setiap pengguna pada mesin ini. Default yang masuk akal (baca-tulis hanya untuk root) telah dipilih, tetapi Anda dapat mengaturnya sesuka Anda."
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:39
+msgid "Root has read/write access, users have no access (ntfs-3g)"
+msgstr "Root memiliki akses baca/tulis, pengguna tidak memiliki akses (ntfs-3g)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:40
+msgid "Everyone has read only access (built-in kernel ntfs driver)"
+msgstr "Semua orang memiliki akses hanya-baca (driver ntfs kernel bawaan)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:41
+msgid "Everyone has read access, but only root can write (ntfs-3g)"
+msgstr "Semua orang memiliki akses baca, tetapi hanya root yang dapat menulis (ntfs-3g)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:42
+msgid "All users can read/write to any file (ntfs-3g)"
+msgstr "Semua pengguna dapat membaca/menulis ke berkas apa pun (ntfs-3g)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:52
+#, sh-format
+msgid "Setting permissions on FAT partition $DOS_PART"
+msgstr "Menetapkan izin pada partisi FAT $DOS_PART"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:53
+#, sh-format
+msgid "SET SECURITY FOR FAT PARTITION $DOS_PART"
+msgstr "ATUR KEAMANAN UNTUK PARTISI FAT $DOS_PART"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:62
+msgid "Root has read/write access, users have no access"
+msgstr "Root memiliki akses baca/tulis, pengguna tidak memiliki akses"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:63
+msgid "Everyone has read only access"
+msgstr "Semua orang memiliki akses hanya-baca"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:64
+msgid "Everyone has read access, but only root can write"
+msgstr "Semua orang memiliki akses baca, tetapi hanya root yang dapat menulis"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:65
+msgid "All users can read/write to any file"
+msgstr "Semua pengguna dapat membaca/menulis ke berkas apa pun"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:94
+msgid "Setting up non-Linux partitions."
+msgstr "Menyiapkan partisi non-Linux."
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:95
+msgid "FAT or NTFS PARTITIONS DETECTED"
+msgstr "PARTISI FAT atau NTFS TERDETEKSI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:96
+msgid ""
+"Partitions of type FAT or NTFS (commonly used by DOS and Windows) have been "
+"found on your system.  Would you like to add these partitions to your "
+"/etc/fstab so that these partitions are visible from Linux?"
+msgstr "Partisi bertipe FAT atau NTFS (umumnya digunakan oleh DOS dan Windows) telah ditemukan pada sistem Anda. Apakah Anda ingin menambahkan partisi-partisi ini ke /etc/fstab agar partisi-partisi ini terlihat dari Linux?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:108
+msgid "Selecting non-Linux partitions."
+msgstr "Memilih partisi non-Linux."
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:110
+msgid "SELECT PARTITION TO ADD TO /etc/fstab"
+msgstr "PILIH PARTISI UNTUK DITAMBAHKAN KE /etc/fstab"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:114
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:444
+msgid "Continue"
+msgstr "Lanjutkan"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:116
+msgid ""
+"In order to make these partitions visible from Linux, we  need to add them "
+"to your /etc/fstab.  Please pick a partition to  add to /etc/fstab, or "
+"select '---' to continue with the installation  process."
+msgstr "Agar partisi-partisi ini terlihat dari Linux, kita perlu menambahkannya ke /etc/fstab. Silakan pilih partisi untuk ditambahkan ke /etc/fstab, atau pilih '---' untuk melanjutkan proses instalasi."
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:133
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:134
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:135
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:136
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:137
+msgid "done, continue with setup"
+msgstr "selesai, lanjutkan setup"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:151
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:220
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:471
+msgid "IN USE"
+msgstr "SEDANG DIGUNAKAN"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:176
+#, sh-format
+msgid "Selecting a location to mount $DOS_PART."
+msgstr "Memilih lokasi untuk me-mount $DOS_PART."
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:177
+#, sh-format
+msgid "PICK MOUNT POINT FOR $DOS_PART"
+msgstr "PILIH MOUNT POINT UNTUK $DOS_PART"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:178
+#, sh-format
+msgid ""
+"Now this partition must be mounted somewhere in your  directory tree.  "
+"Please enter the directory under which  you would like to put it.  For "
+"instance, you might want to  enter /fat-c or /fat-d or something similar.   "
+"NOTE: This partition will not actually be mounted until you reboot.   Where "
+"would you like to mount $DOS_PART?"
+msgstr "Sekarang partisi ini harus di-mount di suatu lokasi dalam struktur direktori Anda. Silakan masukkan direktori tempat Anda ingin meletakkannya. Misalnya, Anda mungkin ingin memasukkan /fat-c atau /fat-d atau yang serupa. CATATAN: Partisi ini sebenarnya tidak akan di-mount sampai Anda reboot. Di mana Anda ingin me-mount $DOS_PART?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:207
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:107
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:565
+msgid "Adding this information to your /etc/fstab:"
+msgstr "Menambahkan informasi ini ke /etc/fstab:"
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:210
+msgid "Finished setting up non-Linux partitions."
+msgstr "Selesai menyiapkan partisi non-Linux."
+
+#: ../initrd-scripts/usr-lib-setup/SeTDOS:211
+msgid "DONE ADDING FAT or NTFS PARTITIONS"
+msgstr "SELESAI MENAMBAHKAN PARTISI FAT atau NTFS"
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:40
+msgid "NO EFI SYSTEM PARTITION FOUND"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:41
+msgid ""
+"No EFI System Partition could be found, so the boot loader cannot be "
+"installed. An EFI System Partition is a FAT formatted partition with the "
+"partition type set to 'EFI System'. Create one using cfdisk, gdisk or "
+"parted, and then run setup again."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:74
+#, sh-format
+msgid "FORMAT EFI PARTITION ${PREFERRED_EFI_PARTITION}?"
+msgstr "FORMAT PARTISI EFI ${PREFERRED_EFI_PARTITION}?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:75
+#, sh-format
+msgid ""
+"An EFI System Partition was found on ${PREFERRED_EFI_PARTITION}, but it has "
+"not yet been formatted.  Would you like to format this partition?"
+msgstr "Partisi Sistem EFI ditemukan pada ${PREFERRED_EFI_PARTITION}, tetapi belum diformat. Apakah Anda ingin memformat partisi ini?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:83
+#, sh-format
+msgid "FORMATTING EFI PARTITION ${PREFERRED_EFI_PARTITION}"
+msgstr "MEMFORMAT PARTISI EFI ${PREFERRED_EFI_PARTITION}"
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:84
+#, sh-format
+msgid "Formatting EFI System Partition ${PREFERRED_EFI_PARTITION} as FAT32."
+msgstr "Memformat Partisi Sistem EFI ${PREFERRED_EFI_PARTITION} sebagai FAT32."
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:110
+msgid "Finished setting up EFI System Partition."
+msgstr "Selesai menyiapkan Partisi Sistem EFI."
+
+#: ../initrd-scripts/usr-lib-setup/SeTEFI:111
+msgid "EFI SYSTEM PARTITION RECOGNIZED"
+msgstr "PARTISI SISTEM EFI DIKENALI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:79
+msgid "DONE INSTALLING PACKAGES"
+msgstr "SELESAI MENGINSTAL PAKET"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:80
+msgid "Preparing to configure your new Linux system..."
+msgstr "Bersiap untuk mengonfigurasi sistem Linux baru Anda..."
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:154
+msgid "GRUB INSTALLATION FAILED"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:159
+msgid ""
+"The full log is in /var/log/setup/tmp/grub-install.log. You will need to "
+"install a boot loader manually, or your new system will not boot."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:173
+msgid ""
+"No EFI System Partition is mounted on /boot/efi, so GRUB cannot be "
+"installed."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:176
+msgid "Installing GRUB to the EFI System Partition..."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:180
+msgid "GRUB could not be installed to the EFI System Partition."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:209
+msgid "No disks were found to install GRUB to."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:214
+msgid "INSTALL GRUB"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:216
+msgid ""
+"Select the disk where GRUB will be installed (in the Master Boot Record). "
+"This is usually the disk that holds your root partition:"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:219
+msgid "(Do not install boot loader)"
+msgstr "(Jangan instal boot loader)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:230
+msgid "Installing GRUB to"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:233
+msgid "GRUB could not be installed to"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:249
+msgid "Creating the GRUB configuration file..."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:252
+msgid "The GRUB configuration file could not be created."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:297
+msgid "Loading locales..."
+msgstr "Memuat lokal..."
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:301
+msgid "Updating caches..."
+msgstr "Memperbarui cache..."
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:306
+msgid "Numlock configuration"
+msgstr "Konfigurasi Numlock"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:307
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:320
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:329
+msgid "Enabled"
+msgstr "Diaktifkan"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:307
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:320
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:329
+msgid "Disabled"
+msgstr "Dinonaktifkan"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:308
+msgid "Do you want to have numlock enabled or disabled on boot?"
+msgstr "Apakah Anda ingin numlock diaktifkan atau dinonaktifkan saat boot?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:319
+msgid "IBus configuration"
+msgstr "Konfigurasi IBus"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:322
+msgid ""
+"IBus is an input platform for Chinese, Japanese, Korean and many other "
+"languages. Do you want to have it enabled or disabled on boot?"
+msgstr "IBus adalah platform input untuk bahasa Tionghoa, Jepang, Korea, dan banyak bahasa lainnya. Apakah Anda ingin mengaktifkan atau menonaktifkannya saat boot?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:328
+msgid "SCIM configuration"
+msgstr "Konfigurasi SCIM"
+
+#: ../initrd-scripts/usr-lib-setup/SeTconfig:331
+msgid ""
+"SCIM is an input platform for Chinese, Japanese, Korean and many other "
+"languages. Do you want to have it enabled or disabled on boot?"
+msgstr "SCIM adalah platform input untuk bahasa Tionghoa, Jepang, Korea, dan banyak bahasa lainnya. Apakah Anda ingin mengaktifkan atau menonaktifkannya saat boot?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:21
+msgid "Go"
+msgstr "Jalankan"
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:22
+msgid "Exit"
+msgstr "Keluar"
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:23
+msgid "PARTITIONS EDITOR"
+msgstr "EDITOR PARTISI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:24
+msgid ""
+"Welcome to the Salix partition editor. Press <SPACE> to select a disk and "
+"select Go to start partitioning. If you don't want to alter the partition "
+"layout, select Exit."
+msgstr "Selamat datang di editor partisi Salix. Tekan <SPACE> untuk memilih disk dan pilih Jalankan untuk memulai partisi. Jika Anda tidak ingin mengubah tata letak partisi, pilih Keluar."
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:28
+msgid ""
+"NOTE: The GRUB boot loader needs an EFI System Partition on UEFI systems. On"
+" BIOS systems with a GPT partition table, it needs a small (1MB) BIOS boot "
+"partition instead."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:32
+msgid "You usually need at least 2 partitions:"
+msgstr "Biasanya Anda memerlukan setidaknya 2 partisi:"
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:33
+msgid "1 LINUX bootable partition (10GB minimum recommended)"
+msgstr "1 partisi Linux yang dapat di-boot (minimal 10GB disarankan)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTdisk:34
+msgid "1 SWAP partition (1GB minimum recommended)"
+msgstr "1 partisi SWAP (minimal 1GB disarankan)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTfull:15
+msgid "ERROR: TARGET PARTITION FULL"
+msgstr "KESALAHAN: PARTISI TARGET PENUH"
+
+#: ../initrd-scripts/usr-lib-setup/SeTfull:15
+msgid ""
+"Setup has detected that one or more of your target partitions has become "
+"full.  I'm sorry, but you will have to try installing again onto a partition"
+" or partitions with more free space.  You could also try selecting fewer "
+"packages to install.  Since there is no longer any space for setup to make "
+"its temporary files, this is an unrecoverable error.  Press control-alt-"
+"delete to reboot and try again.  Before doing that, you might want to switch"
+" to another console (Alt-F2) and use df (disk free utility) to see if you "
+"can get an idea of how to avoid this the next time around."
+msgstr "Setup telah mendeteksi bahwa satu atau lebih partisi target Anda telah penuh. Maaf, Anda harus mencoba menginstal lagi pada partisi atau partisi-partisi dengan ruang kosong lebih banyak. Anda juga dapat mencoba memilih lebih sedikit paket untuk diinstal. Karena tidak ada lagi ruang bagi setup untuk membuat berkas sementara, ini adalah kesalahan yang tidak dapat dipulihkan. Tekan control-alt-delete untuk reboot dan coba lagi. Sebelum melakukan itu, Anda mungkin ingin beralih ke konsol lain (Alt-F2) dan menggunakan df (utilitas disk free) untuk melihat apakah Anda bisa mendapatkan gambaran tentang cara menghindari ini lain kali."
+
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:18
+msgid "KEYBOARD MAP SELECTION"
+msgstr "PEMILIHAN KEYBOARD MAP"
+
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:21
+#, sh-format
+msgid ""
+"You may select one of the following keyboard maps.  If you do not select a "
+"keyboard map, $DefaultKeyMap is the current value.  Use the UP/DOWN arrow "
+"keys and PageUp/PageDown to scroll through the whole list of choices."
+msgstr "Anda dapat memilih salah satu dari keyboard map berikut. Jika Anda tidak memilih keyboard map, $DefaultKeyMap adalah nilai saat ini. Gunakan tombol panah ATAS/BAWAH dan PageUp/PageDown untuk menggulir seluruh daftar pilihan."
+
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:201
+msgid "Test keyboard map"
+msgstr "Uji keyboard map"
+
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:202
+msgid "Accept keymap"
+msgstr "Terima keymap"
+
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:203
+msgid "Reject keymap"
+msgstr "Tolak keymap"
+
+#: ../initrd-scripts/usr-lib-setup/SeTkeymap:204
+msgid ""
+"You may now test the new keyboard map by typing some text. You can accept "
+"the keyboard map or reject it and select another one. The installer only "
+"supports ASCII characters, so don't try any special characters here or use "
+"them during installation!"
+msgstr "Anda sekarang dapat menguji keyboard map baru dengan mengetik beberapa teks. Anda dapat menerima keyboard map atau menolaknya dan memilih yang lain. Penginstal hanya mendukung karakter ASCII, jadi jangan coba karakter khusus apa pun di sini atau gunakan karakter tersebut selama instalasi!"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:11
+msgid "Select Salix installation source."
+msgstr "Pilih sumber instalasi Salix."
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:12
+msgid "SOURCE MEDIA SELECTION"
+msgstr "PEMILIHAN MEDIA SUMBER"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:14
+msgid "Please select the media from which to install Salix Linux:"
+msgstr "Silakan pilih media untuk menginstal Salix Linux:"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:16
+msgid "Install from a Salix USB stick"
+msgstr "Instal dari USB stick Salix"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:17
+msgid "Install from a Salix CD or DVD"
+msgstr "Instal dari CD atau DVD Salix"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:18
+msgid "Install from a hard drive partition"
+msgstr "Instal dari partisi hard drive"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:19
+msgid "Install from a pre-mounted directory"
+msgstr "Instal dari direktori yang sudah di-mount"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:20
+msgid "Install from FTP/HTTP server"
+msgstr "Instal dari server FTP/HTTP"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:21
+msgid "Install from NFS (Network File System)"
+msgstr "Instal dari NFS (Network File System)"
+
+#: ../initrd-scripts/usr-lib-setup/SeTmedia:22
+msgid "Install from a Samba share"
+msgstr "Instal dari share Samba"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:105
+msgid ""
+"\n"
+"You will now get a chance to probe your network interfaces.\n"
+msgstr "\nAnda sekarang akan mendapat kesempatan untuk memeriksa antarmuka jaringan Anda.\n"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:108
+#: ../initrd-scripts/usr-lib-setup/SeTnet:121
+msgid "PROBING NETWORK DEVICES"
+msgstr "MEMERIKSA PERANGKAT JARINGAN"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:115
+msgid ""
+"\n"
+"Are you OK with the network interface which was detected? If not, select 'No' to get back to the network probe program. You can try to load another driver explicitly, by using 'P <driver_name>'.\n"
+"\n"
+"If you are satisfied, select 'Yes' to continue with network configuration."
+msgstr "\nApakah Anda setuju dengan antarmuka jaringan yang terdeteksi? Jika tidak, pilih 'Tidak' untuk kembali ke program pemeriksaan jaringan. Anda dapat mencoba memuat driver lain secara eksplisit dengan menggunakan 'P <driver_name>'.\n\nJika Anda sudah puas, pilih 'Ya' untuk melanjutkan konfigurasi jaringan."
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:137
+#: ../initrd-scripts/usr-lib-setup/SeTnet:293
+msgid "INITIALIZING NETWORK"
+msgstr "MENGINISIALISASI JARINGAN"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:138
+msgid ""
+"\n"
+"Waiting a few seconds for DHCP polling to settle ..."
+msgstr "\nMenunggu beberapa detik agar polling DHCP stabil ..."
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:161
+msgid ""
+"You're running off the hard drive filesystem. Is this machine currently running on the network you plan to install from? If so, we won't try to reconfigure your ethernet card.\n"
+"\n"
+"Are you up-and-running on the network?"
+msgstr "Anda menjalankan filesystem hard drive. Apakah mesin ini saat ini berjalan pada jaringan tempat Anda berencana melakukan instalasi? Jika ya, kami tidak akan mencoba mengonfigurasi ulang kartu ethernet Anda.\n\nApakah Anda sudah berjalan dan terhubung di jaringan?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:166
+#: ../initrd-scripts/usr-lib-setup/SeTnet:286
+msgid "NETWORK CONFIGURATION"
+msgstr "KONFIGURASI JARINGAN"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:175
+#, sh-format
+msgid ""
+"\n"
+"I can configure your network interface $ENET_DEVICE fully automatically using DHCP. If you want this, please select 'yes'.\n"
+"\n"
+"If you select 'no' instead, then you will be able to assign the IP address, netmask and gateway manually.\n"
+msgstr "\nSaya dapat mengonfigurasi antarmuka jaringan $ENET_DEVICE Anda secara otomatis sepenuhnya menggunakan DHCP. Jika Anda menginginkan ini, silakan pilih 'ya'.\n\nJika Anda memilih 'tidak', Anda akan dapat menetapkan alamat IP, netmask, dan gateway secara manual.\n"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:182
+msgid "DHCP CONFIGURATION"
+msgstr "KONFIGURASI DHCP"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:207
+msgid ""
+"\n"
+"You will need to enter the IP address you wish to assign to this machine. Example: 111.112.113.114\n"
+"\n"
+"What is your IP address?"
+msgstr "\nAnda perlu memasukkan alamat IP yang ingin Anda tetapkan ke mesin ini. Contoh: 111.112.113.114\n\nApa alamat IP Anda?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:215
+msgid "ASSIGN IP ADDRESS"
+msgstr "TETAPKAN ALAMAT IP"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:224
+msgid ""
+"\n"
+"Now we need to know your netmask. Typically this will be 255.255.255.0 but this can be different depending on your local setup.\n"
+"\n"
+"What is your netmask?"
+msgstr "\nSekarang kami perlu mengetahui netmask Anda. Biasanya 255.255.255.0 tetapi ini bisa berbeda bergantung pada pengaturan lokal Anda.\n\nApa netmask Anda?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:233
+msgid "ASSIGN NETMASK"
+msgstr "TETAPKAN NETMASK"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:242
+msgid "Do you have a gateway?"
+msgstr "Apakah Anda memiliki gateway?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:253
+msgid "ASSIGN GATEWAY ADDRESS"
+msgstr "TETAPKAN ALAMAT GATEWAY"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:254
+msgid ""
+"\n"
+"What is the IP address for your gateway?"
+msgstr "\nApa alamat IP untuk gateway Anda?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:274
+#, sh-format
+msgid ""
+"\n"
+"This is the proposed network configuration for $ENET_DEVICE - If this is OK, then select 'Yes'.\n"
+"If this is not OK and you want to configure again, select 'No'.\n"
+"\n"
+"* IP Address: $LOCAL_IPADDR\n"
+"* Netmask:    $LOCAL_NETMASK"
+msgstr "\nIni adalah konfigurasi jaringan yang diusulkan untuk $ENET_DEVICE - Jika ini sudah OK, maka pilih 'Ya'.\nJika ini tidak OK dan Anda ingin mengonfigurasi lagi, pilih 'Tidak'.\n\n* Alamat IP: $LOCAL_IPADDR\n* Netmask:    $LOCAL_NETMASK"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:294
+#, sh-format
+msgid ""
+"\n"
+"Configuring your network interface $ENET_DEVICE ..."
+msgstr "\nMengonfigurasi antarmuka jaringan $ENET_DEVICE ..."
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:331
+msgid "FETCHING CONFIGURATION"
+msgstr "MENGAMBIL KONFIGURASI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTnet:332
+#, sh-format
+msgid ""
+"\n"
+"Attempting to fetch a remote configuration file using $PROTO ..."
+msgstr "\nMencoba mengambil berkas konfigurasi jarak jauh menggunakan $PROTO ..."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:28
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:47
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:68
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:93
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:118
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:143
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:166
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:185
+msgid "FORMATTING"
+msgstr "MEMFORMAT"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:29
+#, sh-format
+msgid "Formatting $ArG1 with filesystem f2fs."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:30
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size: $SIZE \n"
+"Filesystem type: f2fs"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:48
+#, sh-format
+msgid "Formatting $ArG1 with filesystem btrfs."
+msgstr "Memformat $ArG1 dengan filesystem btrfs."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:49
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size in 1K blocks: $SIZE \n"
+"Filesystem type: btrfs"
+msgstr "Memformat $ArG1\nUkuran dalam blok 1K: $SIZE \nTipe filesystem: btrfs"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:69
+#, sh-format
+msgid "Formatting $ArG1 with filesystem ext2."
+msgstr "Memformat $ArG1 dengan filesystem ext2."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:70
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size in 1K blocks: $SIZE\n"
+"Filesystem type: ext2"
+msgstr "Memformat $ArG1\nUkuran dalam blok 1K: $SIZE\nTipe filesystem: ext2"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:94
+#, sh-format
+msgid "Formatting $ArG1 with filesystem ext3."
+msgstr "Memformat $ArG1 dengan filesystem ext3."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:95
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size in 1K blocks: $SIZE\n"
+"Filesystem type: ext3"
+msgstr "Memformat $ArG1\nUkuran dalam blok 1K: $SIZE\nTipe filesystem: ext3"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:119
+#, sh-format
+msgid "Formatting $ArG1 with filesystem ext4."
+msgstr "Memformat $ArG1 dengan filesystem ext4."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:120
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size in 1K blocks: $SIZE\n"
+"Filesystem type: ext4"
+msgstr "Memformat $ArG1\nUkuran dalam blok 1K: $SIZE\nTipe filesystem: ext4"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:144
+#, sh-format
+msgid "Formatting $ArG1 with filesystem jfs."
+msgstr "Memformat $ArG1 dengan filesystem jfs."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:145
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size in 1K blocks: $SIZE\n"
+"Filesystem type: jfs"
+msgstr "Memformat $ArG1\nUkuran dalam blok 1K: $SIZE\nTipe filesystem: jfs"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:167
+#, sh-format
+msgid "Formatting $ArG1 with filesystem reiserfs."
+msgstr "Memformat $ArG1 dengan filesystem reiserfs."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:168
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size in 1K blocks: $SIZE\n"
+"Filesystem type: reiserfs"
+msgstr "Memformat $ArG1\nUkuran dalam blok 1K: $SIZE\nTipe filesystem: reiserfs"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:186
+#, sh-format
+msgid "Formatting $ArG1 with filesystem xfs."
+msgstr "Memformat $ArG1 dengan filesystem xfs."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:187
+#, sh-format
+msgid ""
+"Formatting $ArG1\n"
+"Size in 1K blocks: $SIZE\n"
+"Filesystem type: xfs"
+msgstr "Memformat $ArG1\nUkuran dalam blok 1K: $SIZE\nTipe filesystem: xfs"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:213
+msgid "on"
+msgstr "pada"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:223
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:224
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:225
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:226
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:227
+msgid "done adding partitions, continue with setup"
+msgstr "selesai menambahkan partisi, lanjutkan dengan setup"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:234
+#, sh-format
+msgid "Do you want to format Linux partition ${ArG1}?"
+msgstr "Apakah Anda ingin memformat partisi Linux ${ArG1}?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:235
+#, sh-format
+msgid "FORMAT PARTITION $ArG1"
+msgstr "FORMAT PARTISI $ArG1"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:235
+#, sh-format
+msgid ""
+"If this partition has not been formatted, you should format it.  NOTE: This "
+"will erase all data on it.  Would you like to format this partition?"
+msgstr "Jika partisi ini belum diformat, Anda sebaiknya memformatnya. CATATAN: Ini akan menghapus semua data di dalamnya. Apakah Anda ingin memformat partisi ini?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:239
+msgid "Quick format with no bad block checking"
+msgstr "Format cepat tanpa pemeriksaan bad block"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:240
+msgid "Slow format that checks for bad blocks"
+msgstr "Format lambat yang memeriksa bad block"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:241
+msgid "No, do not format this partition"
+msgstr "Tidak, jangan format partisi ini"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:254
+msgid "Ext2 is the traditional Linux file system and is fast and stable."
+msgstr "Ext2 adalah filesystem Linux tradisional dan cepat serta stabil."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:257
+msgid "Ext3 is the journaling version of the Ext2 filesystem."
+msgstr "Ext3 adalah versi journaling dari filesystem Ext2."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:261
+msgid "Ext4 is the successor to the ext3 filesystem. "
+msgstr "Ext4 adalah penerus filesystem ext3. "
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:265
+msgid ""
+"ReiserFS is a journaling filesystem that stores all files and filenames in a"
+" balanced tree structure."
+msgstr "ReiserFS adalah filesystem journaling yang menyimpan semua berkas dan nama berkas dalam struktur pohon seimbang."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:268
+msgid "Btrfs is a B-tree copy-on-write filesystem."
+msgstr "Btrfs adalah filesystem copy-on-write B-tree."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:271
+msgid "F2FS is a Flash-Friendly File System."
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:276
+msgid ""
+"JFS is IBM's Journaled Filesystem, currently used in IBM enterprise servers."
+msgstr "JFS adalah Journaled Filesystem milik IBM, saat ini digunakan pada server enterprise IBM."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:279
+msgid "XFS is SGI's journaling filesystem that originated on IRIX."
+msgstr "XFS adalah filesystem journaling milik SGI yang berasal dari IRIX."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:283
+#, sh-format
+msgid "SELECT FILESYSTEM FOR $ArG1 "
+msgstr "PILIH FILESYSTEM UNTUK $ArG1 "
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:285
+#, sh-format
+msgid "Partition $ArG1 will be formatted."
+msgstr "Partisi $ArG1 akan diformat."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:289
+msgid ""
+"Please select the type of filesystem to use for the specified device.  Here "
+"are descriptions of the available filesystems:"
+msgstr "Silakan pilih tipe filesystem yang akan digunakan untuk perangkat yang ditentukan. Berikut deskripsi filesystem yang tersedia:"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:294
+msgid "Standard Linux Ext2 Filesystem"
+msgstr "Filesystem Linux Ext2 Standar"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:297
+msgid "Ext3 Journaling Filesystem"
+msgstr "Filesystem Journaling Ext3"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:300
+msgid "Ext4 Journaling Filesystem"
+msgstr "Filesystem Journaling Ext4"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:303
+msgid "IBM's Journaled Filesystem"
+msgstr "Journaled Filesystem milik IBM"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:306
+msgid "ReiserFS Journaling Filesystem"
+msgstr "Filesystem Journaling ReiserFS"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:309
+msgid "Btrfs Copy-on-Write B-tree Filesystem"
+msgstr "Filesystem Copy-on-Write B-tree Btrfs"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:312
+msgid "Flash-Friendly File System"
+msgstr ""
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:315
+msgid "SGI's Journaling Filesystem"
+msgstr "Filesystem Journaling milik SGI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:345
+msgid "Setting up root Linux partition."
+msgstr "Menyiapkan partisi Linux root."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:347
+msgid "Select Linux installation partition:"
+msgstr "Pilih partisi instalasi Linux:"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:351
+msgid "Cancel"
+msgstr "Batal"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:353
+msgid ""
+"Please select a partition from the following list to use for your root (/) "
+"Linux partition."
+msgstr "Silakan pilih partisi dari daftar berikut untuk digunakan sebagai partisi Linux root (/)."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:438
+msgid "Setting up other Linux partitions."
+msgstr "Menyiapkan partisi Linux lainnya."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:440
+msgid "Select other Linux partitions for /etc/fstab"
+msgstr "Pilih partisi Linux lain untuk /etc/fstab"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:446
+#, sh-format
+msgid ""
+"You seem to have more than one partition tagged as type Linux.  You may use "
+"these to distribute your Linux system across more than one partition.  "
+"Currently, you have $ROOT_DEVICE mounted as your / partition.  You might "
+"want to mount directories such as /home or /usr/local on separate "
+"partitions.  You should not try to mount /etc, /sbin, or /bin on their own "
+"partitions since they contain utilities needed to bring the system up and "
+"mount partitions.  Also, do not reuse a partition that you've already "
+"entered before.  Please select one of the Linux partitions listed below, or "
+"if you're done, hit <Continue>."
+msgstr "Tampaknya Anda memiliki lebih dari satu partisi yang ditandai bertipe Linux. Anda dapat menggunakannya untuk menyebarkan sistem Linux Anda ke lebih dari satu partisi. Saat ini, Anda memiliki $ROOT_DEVICE yang di-mount sebagai partisi /. Anda mungkin ingin me-mount direktori seperti /home atau /usr/local pada partisi terpisah. Anda sebaiknya tidak mencoba me-mount /etc, /sbin, atau /bin pada partisi tersendiri karena direktori tersebut berisi utilitas yang diperlukan untuk menyalakan sistem dan me-mount partisi. Selain itu, jangan gunakan kembali partisi yang sudah Anda masukkan sebelumnya. Silakan pilih salah satu partisi Linux yang tercantum di bawah, atau jika Anda sudah selesai, tekan <Continue>."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:481
+#, sh-format
+msgid "Partition $NEXT_PARTITION will not be reformatted."
+msgstr "Partisi $NEXT_PARTITION tidak akan diformat ulang."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:486
+#, sh-format
+msgid "Partition $NEXT_PARTITION will be formatted with $NEXT_SYS_TYPE."
+msgstr "Partisi $NEXT_PARTITION akan diformat dengan $NEXT_SYS_TYPE."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:525
+#, sh-format
+msgid "SELECT MOUNT POINT FOR $NEXT_PARTITION"
+msgstr "PILIH MOUNT POINT UNTUK $NEXT_PARTITION"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:526
+#, sh-format
+msgid ""
+"OK, now you need to specify where you want the new partition mounted.  For example, if you want to put it under /usr/local, then respond:  /usr/local\n"
+"Where would you like to mount $NEXT_PARTITION?"
+msgstr "OK, sekarang Anda perlu menentukan di mana Anda ingin partisi baru di-mount. Misalnya, jika Anda ingin meletakkannya di bawah /usr/local, maka jawab: /usr/local\nDi mana Anda ingin me-mount $NEXT_PARTITION?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:568
+msgid "Finished setting up Linux partitions."
+msgstr "Selesai menyiapkan partisi Linux."
+
+#: ../initrd-scripts/usr-lib-setup/SeTpartitions:569
+msgid "DONE ADDING LINUX PARTITIONS TO /etc/fstab"
+msgstr "SELESAI MENAMBAHKAN PARTISI LINUX KE /etc/fstab"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:26
+msgid "NO SWAP SPACE DETECTED"
+msgstr "TIDAK ADA RUANG SWAP YANG TERDETEKSI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:26
+msgid ""
+"You have not created a swap partition with Linux fdisk.  Do you want to "
+"continue installing without one? "
+msgstr "Anda belum membuat partisi swap dengan Linux fdisk. Apakah Anda ingin melanjutkan instalasi tanpa swap? "
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:30
+msgid "ABORTING INSTALLATION"
+msgstr "MEMBATALKAN INSTALASI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:30
+msgid "Create a swap partition with Linux fdisk, and then try this again."
+msgstr "Buat partisi swap dengan Linux fdisk, lalu coba lagi."
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:39
+#: ../initrd-scripts/usr-lib-setup/SeTswap:79
+msgid "Setting up swap partitions."
+msgstr "Menyiapkan partisi swap."
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:41
+msgid "SWAP SPACE DETECTED"
+msgstr "RUANG SWAP TERDETEKSI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:43
+msgid ""
+"Salix Setup has detected one or more swap partitions on your system.  These "
+"partitions have been preselected to be set up as swap space.  If there are "
+"any swap partitions that you do not wish to use with this installation, "
+"please unselect them with the up and down arrows and spacebar.  If you wish "
+"to use all of them (this is recommended), simply hit the ENTER key."
+msgstr "Setup Salix telah mendeteksi satu atau lebih partisi swap pada sistem Anda. Partisi-partisi tersebut telah dipilih sebelumnya untuk disiapkan sebagai ruang swap. Jika ada partisi swap yang tidak ingin Anda gunakan untuk instalasi ini, silakan batalkan pilihannya dengan tombol panah atas dan bawah serta tombol spasi. Jika Anda ingin menggunakan semuanya (disarankan), cukup tekan tombol ENTER."
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:56
+#, sh-format
+msgid "Linux swap partition, ${PARTSIZE}"
+msgstr "Partisi swap Linux, ${PARTSIZE}"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:80
+msgid "CHECK SWAP PARTITIONS FOR BAD BLOCKS?"
+msgstr "PERIKSA PARTISI SWAP UNTUK BAD BLOCK?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:81
+msgid ""
+"Salix Setup will now prepare your system's swap space.  When formatting swap"
+" partitions with mkswap you may also check them for bad blocks.  This is not"
+" the default since nearly all modern hard drives check themselves for bad "
+"blocks anyway.  Would you like to check for bad blocks while running mkswap?"
+msgstr "Setup Salix sekarang akan menyiapkan ruang swap sistem Anda. Saat memformat partisi swap dengan mkswap, Anda juga dapat memeriksanya untuk bad block. Ini bukan default karena hampir semua hard drive modern memeriksa bad block sendiri. Apakah Anda ingin memeriksa bad block saat menjalankan mkswap?"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:101
+#, sh-format
+msgid "Activating swap partition ${swappartition}:"
+msgstr "Mengaktifkan partisi swap ${swappartition}:"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:117
+msgid ""
+"Your swapspace has been configured. This information   will be added to your"
+" /etc/fstab:"
+msgstr "Ruang swap Anda telah dikonfigurasi. Informasi ini akan ditambahkan ke /etc/fstab:"
+
+#: ../initrd-scripts/usr-lib-setup/SeTswap:122
+msgid "SWAP SPACE CONFIGURED"
+msgstr "RUANG SWAP DIKONFIGURASI"
+
+#: ../initrd-scripts/usr-lib-setup/SeTusers:9
+msgid "User setup"
+msgstr "Setup pengguna"
+
+#: ../initrd-scripts/usr-lib-setup/SeTusers:10
+msgid ""
+"You will now be presented with some dialogs so that you can create one or "
+"more user accounts in your new system."
+msgstr "Anda sekarang akan melihat beberapa dialog agar Anda dapat membuat satu atau lebih akun pengguna pada sistem baru Anda."
+
+#: ../initrd-scripts/usr-lib-setup/SeTusers:13
+msgid ""
+"The first user you will create, will be able to run commands as a privileged"
+" user through sudo. Any other user will not be able to run commands with "
+"sudo unless you add them to the wheel group."
+msgstr "Pengguna pertama yang Anda buat akan dapat menjalankan perintah sebagai pengguna berhak istimewa melalui sudo. Pengguna lainnya tidak akan dapat menjalankan perintah dengan sudo kecuali Anda menambahkan mereka ke grup wheel."
+
+#: ../initrd-scripts/usr-lib-setup/SeTusers:17
+msgid "The root user is disabled by default."
+msgstr "Pengguna root dinonaktifkan secara default."
+
+#: ../initrd-scripts/usr-lib-setup/slackinstall:55
+msgid "FTP/HTTP DOWNLOAD FAILURE"
+msgstr "KEGAGALAN PENGUNDUHAN FTP/HTTP"
+
+#: ../initrd-scripts/usr-lib-setup/slackinstall:77
+#, sh-format
+msgid "installpkg error #$ArG1"
+msgstr "kesalahan installpkg #$ArG1"
+
+#: ../initrd-scripts/usr-lib-setup/slackinstall:78
+#, sh-format
+msgid ""
+"There was a fatal error attempting to install $ArG2.  The package may be "
+"corrupt, the installation media may be bad, or something else has caused the"
+" package to be unable to be read without error.  You may hit enter to "
+"continue if you wish, but if this is an important required package then your"
+" installation may not work as-is."
+msgstr "Terjadi kesalahan fatal saat mencoba menginstal $ArG2. Paket mungkin rusak, media instalasi mungkin bermasalah, atau hal lain telah menyebabkan paket tidak dapat dibaca tanpa kesalahan. Anda dapat menekan enter untuk melanjutkan jika Anda mau, tetapi jika ini adalah paket penting yang diperlukan, maka instalasi Anda mungkin tidak akan berfungsi apa adanya."
+
+#: ../initrd-scripts/usr-lib-setup/slackinstall:115
+msgid "Installing package set:"
+msgstr "Menginstal set paket:"
+
+#: ../initrd-scripts/usr-lib-setup/slackinstall:125
+#: ../initrd-scripts/usr-lib-setup/slackinstall:137
+#: ../initrd-scripts/usr-lib-setup/slackinstall:148
+#: ../initrd-scripts/usr-lib-setup/slackinstall:164
+#: ../initrd-scripts/usr-lib-setup/slackinstall:176
+#: ../initrd-scripts/usr-lib-setup/slackinstall:192
+#: ../initrd-scripts/usr-lib-setup/slackinstall:205
+#: ../initrd-scripts/usr-lib-setup/slackinstall:218
+#: ../initrd-scripts/usr-lib-setup/slackinstall:229
+msgid "Installing:"
+msgstr "Menginstal:"
