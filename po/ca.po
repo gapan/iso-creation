@@ -1111,7 +1111,7 @@ msgstr "AFEGIR PARTICIONS FAT o NTFS: FET"
 
 #: ../initrd-scripts/usr-lib-setup/SeTEFI:40
 msgid "NO EFI SYSTEM PARTITION FOUND"
-msgstr ""
+msgstr "NO S'HA DETECTAT CAP PARTICIÓ DE SISTEMA EFI"
 
 #: ../initrd-scripts/usr-lib-setup/SeTEFI:41
 msgid ""
@@ -1120,6 +1120,10 @@ msgid ""
 "partition type set to 'EFI System'. Create one using cfdisk, gdisk or "
 "parted, and then run setup again."
 msgstr ""
+"No s'ha trobat cap partició de sistema EFI, així que no es pot instal·lar el "
+"carregador d'arrencada. Una partició de sistema EFI és una partició amb "
+"format FAT i amb el tipus de partició establert a «EFI System». Creeu-ne una "
+"amb cfdisk, gdisk o parted i després torneu a executar setup."
 
 #: ../initrd-scripts/usr-lib-setup/SeTEFI:74
 #, sh-format
@@ -1161,41 +1165,48 @@ msgstr "Preparació per configurar el vostre nou sistema Linux..."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:154
 msgid "GRUB INSTALLATION FAILED"
-msgstr ""
+msgstr "LA INSTAL·LACIÓ DE GRUB HA FALLAT"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:159
 msgid ""
 "The full log is in /var/log/setup/tmp/grub-install.log. You will need to "
 "install a boot loader manually, or your new system will not boot."
 msgstr ""
+"El registre complet és a /var/log/setup/tmp/grub-install.log. Haureu "
+"d'instal·lar manualment un carregador d'arrencada, o el vostre nou sistema "
+"no arrencarà."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:173
 msgid ""
 "No EFI System Partition is mounted on /boot/efi, so GRUB cannot be "
 "installed."
 msgstr ""
+"No hi ha cap partició de sistema EFI muntada a /boot/efi, així que no es pot "
+"instal·lar GRUB."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:176
 msgid "Installing GRUB to the EFI System Partition..."
-msgstr ""
+msgstr "S'instal·la GRUB a la partició de sistema EFI..."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:180
 msgid "GRUB could not be installed to the EFI System Partition."
-msgstr ""
+msgstr "No s'ha pogut instal·lar GRUB a la partició de sistema EFI."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:209
 msgid "No disks were found to install GRUB to."
-msgstr ""
+msgstr "No s'ha trobat cap disc on instal·lar GRUB."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:214
 msgid "INSTALL GRUB"
-msgstr ""
+msgstr "INSTAL·LA GRUB"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:216
 msgid ""
 "Select the disk where GRUB will be installed (in the Master Boot Record). "
 "This is usually the disk that holds your root partition:"
 msgstr ""
+"Seleccioneu el disc on s'instal·larà GRUB (al registre d'arrencada "
+"principal, MBR). Normalment és el disc que conté la vostra partició arrel:"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:219
 msgid "(Do not install boot loader)"
@@ -1203,19 +1214,19 @@ msgstr "(No instal·lis un carregador d'arrencada)"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:230
 msgid "Installing GRUB to"
-msgstr ""
+msgstr "S'instal·la GRUB a"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:233
 msgid "GRUB could not be installed to"
-msgstr ""
+msgstr "No s'ha pogut instal·lar GRUB a"
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:249
 msgid "Creating the GRUB configuration file..."
-msgstr ""
+msgstr "Es crea el fitxer de configuració de GRUB..."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:252
 msgid "The GRUB configuration file could not be created."
-msgstr ""
+msgstr "No s'ha pogut crear el fitxer de configuració de GRUB."
 
 #: ../initrd-scripts/usr-lib-setup/SeTconfig:297
 msgid "Loading locales..."
@@ -1290,6 +1301,9 @@ msgid ""
 " BIOS systems with a GPT partition table, it needs a small (1MB) BIOS boot "
 "partition instead."
 msgstr ""
+"NOTA: El carregador d'arrencada GRUB necessita una partició de sistema EFI "
+"als sistemes UEFI. En canvi, en sistemes BIOS amb una taula de particions "
+"GPT necessita una petita partició d'arrencada BIOS (d'1 MB)."
 
 #: ../initrd-scripts/usr-lib-setup/SeTdisk:32
 msgid "You usually need at least 2 partitions:"
@@ -1527,7 +1541,7 @@ msgstr "ES FORMATA"
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:29
 #, sh-format
 msgid "Formatting $ArG1 with filesystem f2fs."
-msgstr ""
+msgstr "Es formata $ArG1 amb el sistema de fitxers f2fs."
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:30
 #, sh-format
@@ -1536,6 +1550,9 @@ msgid ""
 "Size: $SIZE \n"
 "Filesystem type: f2fs"
 msgstr ""
+"Es formata $ArG1\n"
+"Mida: $SIZE \n"
+"Tipus de sistema de fitxers: f2fs"
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:48
 #, sh-format
@@ -1693,7 +1710,7 @@ msgstr "Btrfs és un sistema de fitxers d'arbre-B de còpia en escriptura."
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:271
 msgid "F2FS is a Flash-Friendly File System."
-msgstr ""
+msgstr "F2FS és un sistema de fitxers amigable amb la memòria flash."
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:276
 msgid ""
@@ -1746,7 +1763,7 @@ msgstr "Sistema de fitxers d'arbre-B de còpia en escriptura Btrfs"
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:312
 msgid "Flash-Friendly File System"
-msgstr ""
+msgstr "Sistema de fitxers amigable amb la memòria flash"
 
 #: ../initrd-scripts/usr-lib-setup/SeTpartitions:315
 msgid "SGI's Journaling Filesystem"
