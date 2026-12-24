@@ -2,6 +2,7 @@ LibRaw
 ModemManager
 NetworkManager
 SDL2
+aom
 atkmm
 atril
 babl
@@ -12,7 +13,9 @@ boost
 bsddb3
 cairomm
 catfish
+cfitsio
 claws-mail
+dav1d
 depfinder
 djvulibre
 engrampa
@@ -55,6 +58,7 @@ libcaca
 libcdaudio
 libcuefile
 libdca
+libde265
 libdv
 libdvdnav
 libdvdread
