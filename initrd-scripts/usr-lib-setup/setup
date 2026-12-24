@@ -250,6 +250,9 @@ installation for any specific purpose."`
 "`gettext 'CORE'`" "`gettext "Install a minimal console system"`" 2> $TMP/SeTpmode
   MODE=`cat $TMP/SeTpmode`
   fi
+  # SeTconfig reads the mode from this file, so always write it, even if
+  # no menu was shown.
+  echo "$MODE" > $TMP/SeTpmode
   ### Installation mode menu end ###
 
   if [ -r $TMP/SeTCDdev ]; then # only try to remount media if it's a CD/DVD
