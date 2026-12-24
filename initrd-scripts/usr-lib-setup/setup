@@ -205,8 +205,10 @@ swap partition(s)."`
   SRCPATH=`cat $TMP/SeTDS`
   ### Installation mode menu start ###
   # Temporarily disabling the mode selection, allowing only FULL.
-  MODE="`gettext 'FULL'`"
-  if false && [ ! -d $SRCPATH/full ]; then
+  # To re-enable it, remove the "if true" branch and turn the elif into an if.
+  if true; then
+    MODE="`gettext 'FULL'`"
+  elif [ ! -d $SRCPATH/full ]; then
     if [ ! -d $SRCPATH/basic ]; then
       MODE="`gettext 'CORE'`"
     else
