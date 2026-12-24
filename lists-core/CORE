@@ -26,6 +26,7 @@ crda
 cryptsetup
 curl
 cyrus-sasl
+daemon
 db48
 dbus
 dbus-glib
