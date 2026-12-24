@@ -344,5 +344,5 @@ chroot $T_PX /usr/sbin/keyboardsetup -k $MAPCODE -n $numstate -i $ibusstate -s $
 /usr/lib/setup/SeTusers
 
 # Choose repo
-chroot $T_PX /usr/sbin/reposetup -l -n
+#chroot $T_PX /usr/sbin/reposetup -l -n
 
