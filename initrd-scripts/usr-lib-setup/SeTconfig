@@ -313,8 +313,6 @@ fi
 
 # If ibus is installed, ask if it should be running by default
 ibusstate="off"
-# If scim is installed, ask if it should be running by default
-scimstate="off"
 if [ -f $T_PX/etc/profile.d/ibus.sh ]; then
 	dialog --title "`gettext "IBus configuration"`" \
 	--yes-label "`gettext "Enabled"`" --no-label "`gettext "Disabled"`" \
@@ -324,21 +322,12 @@ if [ -f $T_PX/etc/profile.d/ibus.sh ]; then
 	if [ $retval -eq 0 ]; then
 		ibusstate="on"
 	fi
-elif [ -f $T_PX/etc/profile.d/scim.sh ]; then
-	dialog --title "`gettext "SCIM configuration"`" \
-	--yes-label "`gettext "Enabled"`" --no-label "`gettext "Disabled"`" \
-	--defaultno \
-	--yesno "`gettext "SCIM is an input platform for Chinese, Japanese, Korean and many other languages. Do you want to have it enabled or disabled on boot?"`" 0 0
-	retval=$?
-	if [ $retval -eq 0 ]; then
-		scimstate="on"
-	fi
 fi
 
 # Set keymap and numlock on installed system
-MAPCODE=`echo $MAPNAME|sed "s/.map//"`
+MAPCODE=`echo $MAPNAME|sed "s/\.map$//"`
 [ "$MAPCODE" == "" ] && MAPCODE="us"
-chroot $T_PX /usr/sbin/keyboardsetup -k $MAPCODE -n $numstate -i $ibusstate -s $scimstate -z
+chroot $T_PX /usr/sbin/keyboardsetup -k $MAPCODE -n $numstate -i $ibusstate -z
 
 # Create new users
 /usr/lib/setup/SeTusers
